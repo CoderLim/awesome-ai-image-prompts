@@ -143,6 +143,8 @@ For collector exports follow [the local review workflow](docs/prompthero-review-
 
 Use [the local image reviewer](docs/local-image-review.md) via `npm run review:images` (optional `-- --queue /absolute/path/to/V3.jsonl`). The explicitly owner-requested local-only reviewer writes `data/review/exclusions.json`. Keep this durable input separate from source shards; build and future import plans honor exclusions across exact post/prompt components. Do not silently reset it during sync. Raw records remain for audit. Rebuild and check after changing exclusions; retaining an item is not visual or rights approval. Do not commit private queues, image caches or credentials.
 
+Owner-supplied cases added manually at the owner's request are featured by default. Add each new case ID to `data/review/featured.json` as part of the same import, without removing existing selections; honor any explicit owner instruction not to feature a case and later manual unfeature decisions. Rebuild and check after the import. This default does not apply to automated or third-party collection batches.
+
 README featured previews use `data/review/featured.json`: null keeps legacy auto-selection until the first manual pick; an array is authoritative, including an empty array. Local reviewer can feature/unfeature existing and pending cases; rendering includes only currently visible canonical gallery cases, with no auto-fill in manual mode. Preserve selection order across both galleries in one grid (cap 30), category navigation and the three-column README layout. Rebuild both READMEs after changing selections. Do not reset featured choices during sync.
 
 ## Template-level duplicate policy
