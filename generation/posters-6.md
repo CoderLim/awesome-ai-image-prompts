@@ -6,6 +6,22 @@
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
+<a id="sipteaandcoffee-2051547841521479822"></a>
+
+## Pink fashion magazine cover portrait
+
+<a href="https://pbs.twimg.com/media/HHiP43ubAAAjG3a.jpg"><img src="https://pbs.twimg.com/media/HHiP43ubAAAjG3a.jpg" width="480" alt="Source example"></a>
+
+**Prompt**
+
+```text
+{ "style": "high-end fashion editorial, luxury magazine cover", "subject": { "type": "young American woman", "appearance": { "hair": "long blonde hair, soft waves", "skin": "smooth, radiant, natural glow", "expression": "playful pout, slightly looking aside", "makeup": "minimal glam, glossy lips, subtle blush" }, "outfit": "pink satin off-shoulder crop top with matching high-waist skirt", "accessories": "small gold hoop earrings, delicate necklace with red heart pendant" }, "composition": { "framing": "mid-length portrait, centered", "pose": "standing, holding objects in both hands", "left_hand": "glass bottle with red liquid labeled 'Cherry Sparkling Soda'", "right_hand": "bouquet of fresh red roses wrapped in kraft paper with ribbon", "background": "clean white studio backdrop", "layout": "magazine cover layout with strong negative space for typography" }, "typography": { "masthead": "ALLURE", "masthead_style": "large serif font, bold, red color, top center", "subtext": [ "FASHION & LIFESTYLE MAGAZINE", "SUMMER 2024 ISSUE" ], "cover_lines": [ "FRESH PERSPECTIVE", "GOOD THINGS AHEAD", "CONFIDENCE IS YOUR BEST ACCESSORY", "SWEET DAYS AHEAD", "100% GOOD MOOD" ], "style": "clean editorial typography, all text in red, modern fashion magazine layout" }, "lighting": { "type": "studio lighting", "quality": "soft diffused light", "direction": "front-facing with slight side highlights", "effect": "even skin tones, subtle shadows, glossy fabric highlights" }, "color_palette": { "primary": ["red", "white"], "accents": ["gold", "green"], "mood": "bold, fresh, confident, romantic" }, "details": { "props": "glass bottle with label, realistic roses bouquet", "textures": "silky fabric, glass reflections, natural skin detail", "finish": "ultra-realistic, sharp focus, high resolution" }, "camera": { "type": "DSLR", "lens": "85mm portrait lens", "aperture": "f/2.8", "depth_of_field": "shallow", "focus": "sharp on face and product" }, "aspect_ratio": "2:3", "quality": "8k, ultra-detailed, professional editorial finish" }
+```
+
+By [@sipteaandcoffee](https://x.com/sipteaandcoffee/status/2051547841521479822)
+
+---
+
 <a id="sipteaandcoffee-2064424561622634711"></a>
 
 ## Argentina football uniform campaign poster

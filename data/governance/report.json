@@ -1,31 +1,31 @@
 {
-  "total": 2169,
-  "visible": 1721,
+  "total": 2170,
+  "visible": 1722,
   "hidden": 448,
-  "approved": 1720,
+  "approved": 1721,
   "pending": 1,
   "rejected": 448,
-  "published": 1720,
-  "canonical": 1721,
+  "published": 1721,
+  "canonical": 1722,
   "duplicateExcluded": 62,
   "duplicateExcludedFromGallery": 32,
-  "uniqueCases": 2107,
+  "uniqueCases": 2108,
   "galleryGroups": {
     "reference": 199,
-    "generation": 1521
+    "generation": 1522
   },
   "types": {
-    "generation": 1683,
+    "generation": 1684,
     "editing": 37
   },
   "inputModes": {
     "reference-to-image": 165,
-    "text-to-image": 1367,
+    "text-to-image": 1368,
     "unknown": 154,
     "image-editing": 34
   },
   "categories": {
-    "generation/posters": 133,
+    "generation/posters": 134,
     "generation/illustrations": 215,
     "editing/restyle": 19,
     "generation/creative-art": 251,
@@ -49,11 +49,11 @@
   },
   "confidence": {
     "medium": 745,
-    "high": 1183,
+    "high": 1184,
     "low": 241
   },
   "flags": {
-    "rights-review": 2157,
+    "rights-review": 2158,
     "manual-excluded": 411,
     "input-mode-review": 237,
     "duplicate-candidate:same-prompt-prefix": 51,

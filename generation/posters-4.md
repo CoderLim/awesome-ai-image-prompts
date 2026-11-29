@@ -310,19 +310,19 @@ By [@HustleXR](https://x.com/HustleXR/status/2093206386012230000)
 
 ---
 
-<a id="prompthero-0be23a4fd11"></a>
+<a id="manual-autumn-persimmon-paper-collage"></a>
 
-## Street Race v3
+## Autumn Persimmon Botanical Fiber Paper Collage Poster
 
-<a href="https://cdn.prompthero.com/7rmlaj6hydlrs7ife3kcl86qjg9q-dreamshaper-5-baked-vae-street-race-v3.png"><img src="https://cdn.prompthero.com/7rmlaj6hydlrs7ife3kcl86qjg9q-dreamshaper-5-baked-vae-street-race-v3.png" width="480" alt="After"></a>
+<a href="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/autumn-persimmon-paper-collage.png"><img src="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/autumn-persimmon-paper-collage.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-Masterpiece, Best Quality Action Movie poster of (supercars, muscle cars and hotrods) racing through a cyberpunk city at night, at insane high speeds making them barely visible, Rainy conditions, streaking motion blur, action shot, bokeh, extreme detail, cinematic lighting, auto racing (In style of Fast and Furious, Bullet, Tokyo Drift) . 8k, UHD, HDR, RAW Shot, candid cinema, studio, 35mm, color graded portra 400 film, remarkable color, (ultra realistic), shot with cinematic camera, FujiFilm XT3.
+設計一張9:16直式現代東方編輯美學海報，主題「秋日曬柿」。 整體採用東方植物纖維手工紙拼貼藝術（Botanical Fiber Paper Collage Art），以大面積不規則、半透明的植物纖維手工紙色塊層層拼貼，透過疊合、圍合、穿插與暖米白留白構築抽象場域。 紙張需有清晰天然纖維網絡、細密葉脈般紋理、自然撕裂邊緣、薄透啞光與半透明疊層感，畫面乾淨、輕盈、通透、克制。 主色為暖赭橙、琥珀黃、灰橄欖綠、暖米白，少量深栗棕點綴，低飽和、溫潤、靜謐，呈現深秋日光下自然成熟的色彩層次。 以抽象紙塊與負空間圍合出一處隱於秋山深處的微型山村庭院。柿樹枝條依附在紙塊邊緣與留白交界處自然延伸，枝頭懸掛少量圓潤的橙紅色柿子，落葉零星散佈於紙張疊層之間。 安排兩位身著素色棉麻衣裳的村民，一位俯身將削好皮的柿子整齊擺放在竹製曬架上，另一位正在木架旁懸掛成串的柿子。可少量加入藤編竹籃、木凳、粗陶罐與盛滿成熟柿子的竹篩。 人物與道具僅佔畫面2%–5%，形成巨大抽象紙塊與微縮勞作場景之間的尺度反差。保留約四成暖米白留白，遠看是秋日色彩與抽象形態，近看是充滿生活氣息的山村故事。 文字採用疏朗細宋體排版，墨黑色，小而精緻，帶有當代東方出版物設計感，可搭配一枚極小朱紅印章。 排入文字： 主標題「秋山藏甜」 副標題「一柿一秋，歲月生香」 短句「曬一院人間暖意」「藏半季山野清甜」 不虛構日期、地點。 避免傳統商業國風海報、厚重水彩、寫實山村風景、粗書法字、大比例人物與過度裝飾。強調天然植物纖維的材質美感、抽象紙塊的空間構成，以及微縮生活場景所帶來的詩意與故事感。
 ```
 
-By [@ScArecrow23](https://prompthero.com/prompt/0be23a4fd11-dreamshaper-5-baked-vae-street-race-v3)
+By [Owner-supplied](https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/autumn-persimmon-paper-collage.png)
 
 ---
 

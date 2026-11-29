@@ -21092,6 +21092,30 @@
     },
     "visible": true
   },
+  "manual-autumn-persimmon-paper-collage": {
+    "type": "generation",
+    "category": "posters",
+    "inputMode": "text-to-image",
+    "confidence": "high",
+    "reason": "reviewed-owner-supplied",
+    "tags": [
+      "watercolor",
+      "typography",
+      "multi-panel"
+    ],
+    "quality": {
+      "status": "metadata-complete",
+      "score": 5,
+      "flags": [
+        "rights-review"
+      ],
+      "imageAvailability": "unchecked",
+      "imagePromptMatch": "unchecked",
+      "reproduction": "untested",
+      "rights": "pending-review"
+    },
+    "visible": true
+  },
   "manual-beijing-whimsical-travel-illustration": {
     "type": "generation",
     "category": "travel",
