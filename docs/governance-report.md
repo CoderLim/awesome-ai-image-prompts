@@ -2,10 +2,10 @@
 
 Generated from source JSON. Classification is heuristic and provisional; completeness is not aesthetic quality. Public display depends only on content review status (`approved` / `pending` / `rejected`). Source-license clearance is not a publication gate; manual image review is optional quality/featured curation.
 
-- Source cases: 2170
-- Unique cases: 2108
-- Canonical cases: 1722
-- Approved / published: 1721
+- Source cases: 2171
+- Unique cases: 2109
+- Canonical cases: 1723
+- Approved / published: 1722
 - Pending review: 1
 - Rejected / withheld: 448
 - Duplicate records excluded: 62 (32 previously visible)
@@ -14,7 +14,7 @@ Generated from source JSON. Classification is heuristic and provisional; complet
 ## Gallery groups (approved)
 
 - reference: 199
-- generation: 1522
+- generation: 1523
 
 ## Internal operation classification
 
@@ -39,13 +39,13 @@ Generated from source JSON. Classification is heuristic and provisional; complet
 | generation/portraits | 706 |
 | generation/posters | 134 |
 | generation/products | 41 |
-| generation/travel | 61 |
+| generation/travel | 62 |
 | generation/ui-mockups | 10 |
 
 ## Input modes (approved)
 
 - reference-to-image: 165
-- text-to-image: 1368
+- text-to-image: 1369
 - unknown: 154
 - image-editing: 34
 
@@ -62,7 +62,7 @@ Generated from source JSON. Classification is heuristic and provisional; complet
 - missing-image-url: 3
 - missing-original-post-url: 180
 - missing-original-prompt: 2
-- rights-review: 2158
+- rights-review: 2159
 
 ## Withheld cases
 

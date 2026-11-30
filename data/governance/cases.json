@@ -21142,6 +21142,35 @@
     },
     "visible": true
   },
+  "manual-hengshui-watercolor-impressions": {
+    "type": "generation",
+    "category": "travel",
+    "inputMode": "text-to-image",
+    "confidence": "high",
+    "reason": "reviewed-owner-supplied",
+    "tags": [
+      "cinematic",
+      "photorealistic",
+      "watercolor",
+      "3d",
+      "minimalist",
+      "editorial",
+      "vintage",
+      "typography"
+    ],
+    "quality": {
+      "status": "metadata-complete",
+      "score": 5,
+      "flags": [
+        "rights-review"
+      ],
+      "imageAvailability": "unchecked",
+      "imagePromptMatch": "unchecked",
+      "reproduction": "untested",
+      "rights": "pending-review"
+    },
+    "visible": true
+  },
   "manual-leaf-carving-storytelling": {
     "type": "generation",
     "category": "creative-art",

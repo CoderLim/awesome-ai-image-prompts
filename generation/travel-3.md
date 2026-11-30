@@ -6,6 +6,22 @@
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
+<a id="prompthero-289466f3660"></a>
+
+## minimalist sci-fi, solitary figure in tattered clo\.\.\.
+
+<a href="https://cdn.prompthero.com/dzg81p661t20xg19f1wxlw3razdm-flux-flux-11-pro-ultra-minimalist-sci-fi-solitary-figure-in-tattered-cloak-stands-atop-barren-hill-holding-glowing-energy-staff-silhouetted-against-vast-starfield.png"><img src="https://cdn.prompthero.com/dzg81p661t20xg19f1wxlw3razdm-flux-flux-11-pro-ultra-minimalist-sci-fi-solitary-figure-in-tattered-cloak-stands-atop-barren-hill-holding-glowing-energy-staff-silhouetted-against-vast-starfield.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+minimalist sci-fi, solitary figure in tattered cloak stands atop barren hill, holding glowing energy staff, silhouetted against vast starfield, empty planet surface stretches to horizon, single figure centered, stark landscape, expansive sky, stark contrasts, clean lines, negative space, minimalism, wide angle view, distant stars and nebulae in background, rocky outcropping and figure in foreground, night, thin hazy atmosphere, foreboding mood, rim lighting blue and white stark shadows lighting, monochromatic color palette
+```
+
+[Source](https://prompthero.com/prompt/289466f3660-flux-flux-11-pro-ultra-minimalist-sci-fi-solitary-figure-in-tattered-cloak-stands-atop-barren-hill-holding-glowing-energy-staff-silhouetted-against-vast-starfield)
+
+---
+
 <a id="prompthero-449482c0bc0"></a>
 
 ## high-resolution photography, upper-body compositio\.\.\.
