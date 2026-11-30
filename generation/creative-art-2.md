@@ -198,6 +198,22 @@ By [CoderLim](https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/dat
 
 ---
 
+<a id="manual-poetic-desert-oil-painting"></a>
+
+## Poetic Semi-Abstract Landscape Oil Painting — Solitary Desert Smoke
+
+<a href="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/poetic-desert-oil-painting.png"><img src="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/poetic-desert-oil-painting.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+创作一幅具有极高艺术品质、诗意表达与视觉感染力的浪漫主义半抽象意象风景油画。 **创作场景：【大漠孤烟直】** ### 1. 核心艺术风格 Poetic Abstract Landscape Painting, Romantic Impressionism, Expressive Palette Knife Painting, Contemporary Fine Art, Selective Impasto Oil Painting. 融合浪漫主义风景绘画、当代半抽象艺术、表现主义调色刀油画与诗意意象美学。 作品不以精确描绘自然景观为目的，而是通过色彩、光影、空间、形状与颜料肌理，表达自然景观带给人的情绪、记忆与想象。 在具象与抽象之间建立优雅而自然的平衡。 远观具有完整的风景意象、空间纵深和情绪感染力，近观则能够欣赏独立的色彩构成、自由笔触与丰富的油画材料语言。 整体呈现成熟艺术家创作的画廊级原创油画，而非普通风景插画、摄影滤镜或油画质感特效。 ### 2. 场景理解与诗意表达 深入理解指定场景的核心意象、情绪氛围、自然特征与潜在叙事。 如果场景来自古诗词、文学作品或富有象征意义的描述，应优先捕捉其中最重要的视觉意象与精神内涵，而非简单堆砌相关景物。 提炼1–3个最具表现力的核心视觉元素，并围绕这些元素组织整个画面。 适当简化、舍弃或抽象化次要景物，避免过多装饰性元素干扰主题。 不机械添加人物、飞鸟、船只、树木、建筑或其他视觉点缀。只有当这些元素能够强化场景意境、空间尺度或诗意叙事时，才自然地融入画面。 让绘画技法服务于场景的情绪表达，而不是让场景成为展示绘画技法的载体。 ### 3. 艺术构成与空间布局 采用具有现代艺术构成意识的自由、不对称风景构图。 根据场景特点灵活安排天空、陆地、水域、山脉、植物及其他景观之间的面积比例，不套用固定的地平线位置或传统风景画构图。 通过大面积色彩形状、视觉重心、方向性笔触、虚实对比和负空间建立画面的整体秩序。 强调宏大自然与微小细节之间的尺度反差。 允许大面积天空、水面、原野、薄雾或其他自然空间保持简洁、空灵、宁静，形成富有呼吸感的视觉留白。 局部景观可以具有清晰的辨识度，其余区域允许轮廓自然消解、边缘破碎、形状融合，甚至转化为独立的抽象色块。 避免将每一处色彩和笔触都明确对应到具体物体。 让画面既是一个具有诗意的自然世界，也是一件独立成立的抽象艺术作品。 ### 4. 高级色彩构成 根据场景的季节、时间、自然环境与情绪，智能建立具有艺术表现力的色彩体系。 整体色彩柔和、克制、丰富而通透，强调冷暖色彩之间微妙而富有张力的关系。 优先使用具有天然矿物颜料质感的色彩，例如： 雾霾蓝、深海蓝、灰青绿、鼠尾草绿、岩石灰、灰紫色、奶油白、暖米色、蜜桃橙、珊瑚粉、琥珀金、赭石色及陶土红。 不要求同时使用所有颜色，应根据场景选择适合的主色、辅助色与少量强调色。 采用大面积主导色彩建立整体氛围，以少量纯净、明亮的色彩形成视觉焦点，并通过深沉、克制的暗色建立空间深度和视觉重量。 允许冷暖色彩在局部自然碰撞、交叠、渗透和融合，形成充满绘画性的破碎色彩关系。 低饱和但不灰浊，柔和但不失力量，丰富但不杂乱。 避免全画面明度接近、统一灰色滤镜、浑浊的颜色混合、过度饱和与机械式渐变。 ### 5. 选择性调色刀厚涂技法 采用真实油画材料与富有表现力的选择性调色刀厚涂技法。 强调颜料厚度、笔触大小、肌理密度与表现方式之间的变化。 大部分画面应由相对平静、宽阔、简洁的色彩区域构成，可使用薄涂、柔和叠色、轻微刮擦与低密度笔触。 仅在最需要强化视觉张力、表现光线、塑造景观结构或建立艺术焦点的局部区域，使用大胆而富有雕塑感的厚重油彩。 局部呈现： - 宽阔、不规则的调色刀刮涂。 - 自然堆积的立体油画颜料。 - 富有方向性的颜料拖拽与刮擦。 - 破碎、锋利与柔软相互交替的色块边缘。 - 多层色彩自然覆盖与局部露底。 - 大面积抽象颜料形状与少量精细笔触之间的对比。 - 真实、不规则且具有偶然性的手工绘画痕迹。 让颜料的厚薄与笔触方向参与空间塑造、光影表现和情绪传递。 厚涂区域与平静色彩区域之间形成鲜明而自然的对比。 避免全画面均匀厚涂、重复刮刀纹理、过度凸起的颜料、浮雕式表面以及机械覆盖整幅作品的油画肌理。 ### 6. 疏密节奏与虚实关系 将绘画中的克制、留白、疏密、虚实与视觉节奏作为重要的艺术原则。 建立清晰的视觉主次关系，使复杂区域与简洁区域、厚重区域与轻盈区域、清晰轮廓与模糊边缘形成自然交替。 让视觉焦点附近拥有适当的细节、色彩对比或独特笔触，其余区域逐渐减弱信息密度。 适当保留大面积低细节的安静空间，使观者的视线能够自由移动、停留和休息。 不需要填满每一个角落，不需要让所有景观同样清晰，也不需要让每一处笔触都具有强烈的存在感。 通过有意识的省略与不完整表达，赋予画面更多想象空间和艺术感染力。 ### 7. 光影与空气感 根据场景选择最具表现力的自然光线，例如晨曦、夕阳、黄昏、月光、薄雾、阴天漫射光或雨后微光。 光线不是附加在景观上的特效，而是通过颜料色彩、明度变化、冷暖关系与边缘处理自然呈现。 利用局部明亮的暖色、深邃的冷色阴影、破碎的光线色块与柔和的空气透视营造诗意氛围。 远景轻盈、含蓄、朦胧，必要时可以自然融入天空或周围环境。 近景不必完全清晰，可以通过抽象色彩构成与自由笔触表现空间的延伸。 若场景包含水面，使用具有节奏感的横向色块与破碎反光表现流动、静谧或波光，而非摄影般精确的镜面倒影。 避免人工光晕、夸张光效、过度锐化、强烈HDR效果与不自然的电影式照明。 ### 8. 整体艺术意境 根据指定场景呈现相应的情绪，例如宁静、辽阔、孤独、自由、浪漫、苍茫、温暖、神秘或深沉。 画面具有自然的诗意、含蓄的叙事、丰富的色彩关系以及成熟艺术作品特有的克制感。 强调自然景观的精神气质，而不是景物数量与写实细节。 让观者首先感受到画面的情绪与意境，其次发现景观中的故事，最后欣赏颜料、笔触与抽象艺术构成的细节。 整幅作品应具有自然的不完美、艺术创作的偶然性、手工绘画的生命力以及值得长时间凝视的视觉魅力。 ### 9. 输出要求 3:4竖幅构图，高分辨率，画廊级艺术品质，完整的原创油画作品。 画面自然延伸至画布边缘，无文字、无水印、无签名、无边框、无装饰画框。 避免摄影写实、3D渲染、卡通插画、普通数字风景插画、透明水彩效果、全画面均匀厚涂、机械重复纹理、过度细节、僵硬构图、灰浊色彩以及缺乏视觉主次的复杂画面。
+```
+
+By [CoderLim](https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/poetic-desert-oil-painting.png)
+
+---
+
 <a id="prompthero-0b1e8c269a2"></a>
 
 ## \{ &quot;scene&quot;: \{ &quot;setting&quot;: &quot;inside a swirling t\.\.\.
@@ -307,22 +323,6 @@ In a surreal dance of delicate movement, the ethereal beauty is captured in this
 ```
 
 By [@JBlack16062205](https://prompthero.com/prompt/1ceb45671a9-stable-diffusion-xl-base-09-in-a-surreal-dance-of-delicate-movement-the-ethereal-beauty-is-captured-in-this-portrait-of-a-midair-dancer-the)
-
----
-
-<a id="prompthero-1decc195dba"></a>
-
-## The Last Guardian: Capt\. Kate
-
-<a href="https://cdn.prompthero.com/6ilyyio9c02vkxbz1fevzt8u52fk-stable-diffusion-15-the-last-guardian-capt-kate.jpg"><img src="https://cdn.prompthero.com/6ilyyio9c02vkxbz1fevzt8u52fk-stable-diffusion-15-the-last-guardian-capt-kate.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-Photo of a female soldier in post-apocalyptic setting, dystopian era, cinematic shot, dramatic lighting, cinematic noise, movie-like photography, prominent shadows
-```
-
-By [@abyishot](https://prompthero.com/prompt/1decc195dba-stable-diffusion-15-the-last-guardian-capt-kate)
 
 ---
 

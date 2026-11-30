@@ -6,6 +6,22 @@
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
+<a id="prompthero-f14a71bd2e8"></a>
+
+## image d&\#39;une personne enveloppée dans un matériau s\.\.\.
+
+<a href="https://cdn.prompthero.com/ewm7yqt26md3ionf1qp9uvhiadku-flux-flux-11-pro-image-dune-personne-enveloppe-dans-un-matriau-semblable-un-linceul-semble-fusionner-avec-lair-qui-lentoure-contraste-lev-entre-le.jpg"><img src="https://cdn.prompthero.com/ewm7yqt26md3ionf1qp9uvhiadku-flux-flux-11-pro-image-dune-personne-enveloppe-dans-un-matriau-semblable-un-linceul-semble-fusionner-avec-lair-qui-lentoure-contraste-lev-entre-le.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+image d'une personne enveloppée dans un matériau semblable à un linceul, semble fusionner avec l'air qui l'entoure, contraste élevé entre le fond sombre et la texture lumineuse et éclatante du matériau pour donner une sensation d'émergence ou de transformation, nuances monochromes pour rehausser l'atmosphère mystérieuse et intense --ar 9:16 --style rawPhoto of a ultra realistic sailing ship, dramatic light, pale sunrise, cinematic lighting, battered, low angle, trending on artstation, 4k, hyper realistic, focused, extreme details, unreal engine 5, cinematic, masterpiece, art by studio ghibli, intricate artwork by john william turner
+```
+
+[Source](https://prompthero.com/prompt/f14a71bd2e8-flux-flux-11-pro-image-dune-personne-enveloppe-dans-un-matriau-semblable-un-linceul-semble-fusionner-avec-lair-qui-lentoure-contraste-lev-entre-le)
+
+---
+
 <a id="prompthero-f40b518f307"></a>
 
 ## futuristic man in a sleek tactical suit, vibrant d\.\.\.

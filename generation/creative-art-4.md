@@ -6,6 +6,22 @@
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
+<a id="prompthero-5aacd7954b7"></a>
+
+## A hyper-realistic close-up photograph of a profess\.\.\.
+
+<a href="https://cdn.prompthero.com/unxpehqy6trwmt0hizjhy43x40-flux2-a-hyper-realistic-close-up-photograph-of-a-professional-motorcycle-racer-in-profile-head-bowed-slightly-downward-in-a-moment.jpeg"><img src="https://cdn.prompthero.com/unxpehqy6trwmt0hizjhy43x40-flux2-a-hyper-realistic-close-up-photograph-of-a-professional-motorcycle-racer-in-profile-head-bowed-slightly-downward-in-a-moment.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A hyper-realistic close-up photograph of a professional motorcycle racer in profile, head bowed slightly downward in a moment of focus. The rider is wearing a glossy, brightly colored racing helmet featuring a complex geometric design in vibrant yellow, electric blue, orange, and neon lime green. Visible branding includes the 'AGV' logo and a green Monster Energy claw print on the side of the helmet. The rider wears a dark navy blue leather racing suit with white sponsor patches and textured fabric details. The background is a deep, solid black, creating a high-contrast studio effect that highlights the sheen of the helmet and the texture of the leather. Shot on a telephoto lens, sharp focus, 8k resolution
+```
+
+[Source](https://prompthero.com/prompt/5aacd7954b7-flux2-a-hyper-realistic-close-up-photograph-of-a-professional-motorcycle-racer-in-profile-head-bowed-slightly-downward-in-a-moment)
+
+---
+
 <a id="prompthero-5db81489467"></a>
 
 ## hyper detailed masterpiece photography of a clown \.\.\.
@@ -307,22 +323,6 @@ cinematic and photorealistic image of an epic fantasy battle scene in a vibrant,
 ```
 
 [Source](https://prompthero.com/prompt/8ce35e00cc7-stable-diffusion-xl-base-09-cinematic-and-photorealistic-image-of-an-epic-fantasy-battle-scene-in-a-vibrant-yet-desaturated-forest-the-scene-features-a)
-
----
-
-<a id="prompthero-08dce1b8d2d"></a>
-
-## &quot;An enchanting illustration featuring a young girl\.\.\.
-
-<a href="https://cdn.prompthero.com/7l9vo7vtlqg4mhebl024kwn9a05x-flux-flux-11-pro-an-enchanting-illustration-featuring-a-young-girl-with-delicate-features-and-large-green-eyes-wearing-a-textured-orange-patterned-headscarf.jpg"><img src="https://cdn.prompthero.com/7l9vo7vtlqg4mhebl024kwn9a05x-flux-flux-11-pro-an-enchanting-illustration-featuring-a-young-girl-with-delicate-features-and-large-green-eyes-wearing-a-textured-orange-patterned-headscarf.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-"An enchanting illustration featuring a young girl with delicate features and large green eyes, wearing a textured, orange-patterned headscarf and a matching cloak with cracks resembling aged paint. She rests her chin on her hand in a contemplative pose, gazing thoughtfully at a small, vibrant yellow bird perched on a wooden railing. The background consists of a muted, artistic blue-toned textured wall with abstract, faded shapes resembling an ancient mural. The scene exudes a blend of whimsy, nostalgia, and fantasy, with fine details and a soft painterly quality. The word 'MORGANA written at the top right corner, possibly indicating the source or creator of the artwork.
-```
-
-[Source](https://prompthero.com/prompt/08dce1b8d2d-flux-flux-11-pro-an-enchanting-illustration-featuring-a-young-girl-with-delicate-features-and-large-green-eyes-wearing-a-textured-orange-patterned-headscarf)
 
 ---
 

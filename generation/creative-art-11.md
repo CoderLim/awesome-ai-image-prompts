@@ -6,6 +6,22 @@
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
+<a id="prompthero-dc44e44d414"></a>
+
+## photorealistic, detailed flying debris,a bulk fema\.\.\.
+
+<a href="https://cdn.prompthero.com/x00ae8u94yy2re5a6iw7asgy9opn-dalle-3-photorealistic-detailed-flying-debrisa-bulk-female-warrior-in-halo-spartan-armor-fighting-strongly-an-army-of-aliens-perfect-fit-body.jpg"><img src="https://cdn.prompthero.com/x00ae8u94yy2re5a6iw7asgy9opn-dalle-3-photorealistic-detailed-flying-debrisa-bulk-female-warrior-in-halo-spartan-armor-fighting-strongly-an-army-of-aliens-perfect-fit-body.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+photorealistic, detailed flying debris,a bulk female warrior in halo spartan armor fighting strongly an army of aliens, perfect fit body, purple aura fire around her, body dynamic epic action pose, bladerunner city street ruined background, trending on artstation, extreme details, cinematic, surreal, manga, anime, intricate details, very detailed and intricate armor, octane render, dynamic epic action pose
+```
+
+[Source](https://prompthero.com/prompt/dc44e44d414-dalle-3-photorealistic-detailed-flying-debrisa-bulk-female-warrior-in-halo-spartan-armor-fighting-strongly-an-army-of-aliens-perfect-fit-body)
+
+---
+
 <a id="prompthero-decac8256df"></a>
 
 ## A DEMONIAC ​​CAT WITH RED EYES AND AN EVIL LOOK, W\.\.\.
@@ -307,22 +323,6 @@ girl of the future using a food vendor machine, futuristic design, electronic ar
 ```
 
 [Source](https://prompthero.com/prompt/f7ee784e445-flux-flux-11-pro-girl-of-the-future-using-a-food-vendor-machine-futuristic-design-electronic-artwork-manga-character-techno-noir-animated-drawing-vintage)
-
----
-
-<a id="prompthero-f14a71bd2e8"></a>
-
-## image d&\#39;une personne enveloppée dans un matériau s\.\.\.
-
-<a href="https://cdn.prompthero.com/ewm7yqt26md3ionf1qp9uvhiadku-flux-flux-11-pro-image-dune-personne-enveloppe-dans-un-matriau-semblable-un-linceul-semble-fusionner-avec-lair-qui-lentoure-contraste-lev-entre-le.jpg"><img src="https://cdn.prompthero.com/ewm7yqt26md3ionf1qp9uvhiadku-flux-flux-11-pro-image-dune-personne-enveloppe-dans-un-matriau-semblable-un-linceul-semble-fusionner-avec-lair-qui-lentoure-contraste-lev-entre-le.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-image d'une personne enveloppée dans un matériau semblable à un linceul, semble fusionner avec l'air qui l'entoure, contraste élevé entre le fond sombre et la texture lumineuse et éclatante du matériau pour donner une sensation d'émergence ou de transformation, nuances monochromes pour rehausser l'atmosphère mystérieuse et intense --ar 9:16 --style rawPhoto of a ultra realistic sailing ship, dramatic light, pale sunrise, cinematic lighting, battered, low angle, trending on artstation, 4k, hyper realistic, focused, extreme details, unreal engine 5, cinematic, masterpiece, art by studio ghibli, intricate artwork by john william turner
-```
-
-[Source](https://prompthero.com/prompt/f14a71bd2e8-flux-flux-11-pro-image-dune-personne-enveloppe-dans-un-matriau-semblable-un-linceul-semble-fusionner-avec-lair-qui-lentoure-contraste-lev-entre-le)
 
 ---
 

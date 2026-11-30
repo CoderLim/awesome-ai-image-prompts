@@ -6,6 +6,22 @@
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
+<a id="prompthero-62889b9d244"></a>
+
+## A stylized 3D-rendered sculpture of a chubby, cart\.\.\.
+
+<a href="https://cdn.prompthero.com/clib9qb0l8b84yk000k67p0i0js2-sora-v1-a-stylized-3d-rendered-sculpture-of-a-chubby-cartoonish-cat-standing-upright-on-a-circular-base-the-model-has-smooth.png"><img src="https://cdn.prompthero.com/clib9qb0l8b84yk000k67p0i0js2-sora-v1-a-stylized-3d-rendered-sculpture-of-a-chubby-cartoonish-cat-standing-upright-on-a-circular-base-the-model-has-smooth.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A stylized 3D-rendered sculpture of a chubby, cartoonish cat standing upright on a circular base. The model has smooth, clay-like texture and visible quad polygon topology, giving it a wireframe overlay look. The cat has a serene, closed-eye expression, small ears, and a thick tail. Rendered with a neutral gray material on a black background, suitable for digital modeling or character design showcase.
+```
+
+By [@chorlo](https://prompthero.com/prompt/62889b9d244-sora-v1-a-stylized-3d-rendered-sculpture-of-a-chubby-cartoonish-cat-standing-upright-on-a-circular-base-the-model-has-smooth)
+
+---
+
 <a id="prompthero-93393b24262"></a>
 
 ## The angel stands upon the jagged peak of a celesti\.\.\.
@@ -307,22 +323,6 @@ dark haired woman is standing in front of orange light, in glossy transparent pl
 ```
 
 [Source](https://prompthero.com/prompt/ade84d9f7bc-stable-diffusion-2-base-dark-haired-woman-is-standing-in-front-of-orange-light-in-glossy-transparent-plastic-futuristic-raincoat-short-hair-volumetric-lighting)
-
----
-
-<a id="prompthero-af8b127ccfc"></a>
-
-## Japanese Oni Mask
-
-<a href="https://cdn.prompthero.com/4z0p2alxmw75kkujrkbx39yt5o9r-stable-diffusion-xl-base-09-japanese-oni-mask.jpg"><img src="https://cdn.prompthero.com/4z0p2alxmw75kkujrkbx39yt5o9r-stable-diffusion-xl-base-09-japanese-oni-mask.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-<lora:Battle Armor Weapons:1.0> <lora:Fantasia:1.0> a nightmarish appearance of the evil ((mask)), Japanese Oni culture , portrait view, highly detailed, 8k, Hyperrealistic, splash art, concept art, mid shot, intricately detailed, color depth, dramatic, 2/3 face angle, side light, colorful background
-```
-
-By [@Atheist](https://prompthero.com/prompt/af8b127ccfc-stable-diffusion-xl-base-09-japanese-oni-mask)
 
 ---
 

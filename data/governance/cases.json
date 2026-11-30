@@ -21195,6 +21195,30 @@
     },
     "visible": true
   },
+  "manual-poetic-desert-oil-painting": {
+    "type": "generation",
+    "category": "creative-art",
+    "inputMode": "text-to-image",
+    "confidence": "high",
+    "reason": "reviewed-owner-supplied",
+    "tags": [
+      "photorealistic",
+      "watercolor",
+      "3d"
+    ],
+    "quality": {
+      "status": "metadata-complete",
+      "score": 5,
+      "flags": [
+        "rights-review"
+      ],
+      "imageAvailability": "unchecked",
+      "imagePromptMatch": "unchecked",
+      "reproduction": "untested",
+      "rights": "pending-review"
+    },
+    "visible": true
+  },
   "prompthero-0acd2996dd5": {
     "type": "generation",
     "category": "travel",

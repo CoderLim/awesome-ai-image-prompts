@@ -6,6 +6,22 @@
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
+<a id="prompthero-813d5748793"></a>
+
+## Photo of a ultra realistic floating Eyeball outsid\.\.\.
+
+<a href="https://cdn.prompthero.com/qh8ufc4irf59s6iobtwxbq75vlyv-flux-flux-11-pro-photo-of-a-ultra-realistic-floating-eyeball-outside-of-head-dramatic-light-pale-sunrise-cinematic-lighting-battered-low-angle-trending.jpg"><img src="https://cdn.prompthero.com/qh8ufc4irf59s6iobtwxbq75vlyv-flux-flux-11-pro-photo-of-a-ultra-realistic-floating-eyeball-outside-of-head-dramatic-light-pale-sunrise-cinematic-lighting-battered-low-angle-trending.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Photo of a ultra realistic floating Eyeball outside of head, dramatic light, pale sunrise, cinematic lighting, battered, low angle, trending on artstation, 4k, hyper realistic, focused, extreme details, unreal engine 5, cinematic, masterpiece, art by studio ghibli, intricate artwork by john william turner
+```
+
+[Source](https://prompthero.com/prompt/813d5748793-flux-flux-11-pro-photo-of-a-ultra-realistic-floating-eyeball-outside-of-head-dramatic-light-pale-sunrise-cinematic-lighting-battered-low-angle-trending)
+
+---
+
 <a id="prompthero-832b65761c4"></a>
 
 ## A cosy rainy-night street in Tokyo, a small ramen \.\.\.
@@ -307,22 +323,6 @@ Photo of a ultra realistic portrait Legolas from the lort of the rings, dramatic
 ```
 
 [Source](https://prompthero.com/prompt/36069beb49c-dreamshaper-7-photo-of-a-ultra-realistic-portrait-legolas-from-the-lort-of-the-rings-dramatic-light-pale-sunrise-cinematic-lighting-battered)
-
----
-
-<a id="prompthero-62889b9d244"></a>
-
-## A stylized 3D-rendered sculpture of a chubby, cart\.\.\.
-
-<a href="https://cdn.prompthero.com/clib9qb0l8b84yk000k67p0i0js2-sora-v1-a-stylized-3d-rendered-sculpture-of-a-chubby-cartoonish-cat-standing-upright-on-a-circular-base-the-model-has-smooth.png"><img src="https://cdn.prompthero.com/clib9qb0l8b84yk000k67p0i0js2-sora-v1-a-stylized-3d-rendered-sculpture-of-a-chubby-cartoonish-cat-standing-upright-on-a-circular-base-the-model-has-smooth.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-A stylized 3D-rendered sculpture of a chubby, cartoonish cat standing upright on a circular base. The model has smooth, clay-like texture and visible quad polygon topology, giving it a wireframe overlay look. The cat has a serene, closed-eye expression, small ears, and a thick tail. Rendered with a neutral gray material on a black background, suitable for digital modeling or character design showcase.
-```
-
-By [@chorlo](https://prompthero.com/prompt/62889b9d244-sora-v1-a-stylized-3d-rendered-sculpture-of-a-chubby-cartoonish-cat-standing-upright-on-a-circular-base-the-model-has-smooth)
 
 ---
 

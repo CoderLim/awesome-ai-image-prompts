@@ -6,6 +6,22 @@
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
+<a id="prompthero-1decc195dba"></a>
+
+## The Last Guardian: Capt\. Kate
+
+<a href="https://cdn.prompthero.com/6ilyyio9c02vkxbz1fevzt8u52fk-stable-diffusion-15-the-last-guardian-capt-kate.jpg"><img src="https://cdn.prompthero.com/6ilyyio9c02vkxbz1fevzt8u52fk-stable-diffusion-15-the-last-guardian-capt-kate.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Photo of a female soldier in post-apocalyptic setting, dystopian era, cinematic shot, dramatic lighting, cinematic noise, movie-like photography, prominent shadows
+```
+
+By [@abyishot](https://prompthero.com/prompt/1decc195dba-stable-diffusion-15-the-last-guardian-capt-kate)
+
+---
+
 <a id="prompthero-1e4d0006699"></a>
 
 ## fear, brutal composition showing the terror of war\.\.\.
@@ -307,22 +323,6 @@ A futuristic photoshoot showcasing an advanced, alien full armor, suspended and 
 ```
 
 [Source](https://prompthero.com/prompt/5a22ca50a20-midjourney-61-a-futuristic-photoshoot-showcasing-an-advanced-alien-full-armor-suspended-and-displayed-with-vibrant-crisscrossing-thick-mooring-straps-that-dominate)
-
----
-
-<a id="prompthero-5aacd7954b7"></a>
-
-## A hyper-realistic close-up photograph of a profess\.\.\.
-
-<a href="https://cdn.prompthero.com/unxpehqy6trwmt0hizjhy43x40-flux2-a-hyper-realistic-close-up-photograph-of-a-professional-motorcycle-racer-in-profile-head-bowed-slightly-downward-in-a-moment.jpeg"><img src="https://cdn.prompthero.com/unxpehqy6trwmt0hizjhy43x40-flux2-a-hyper-realistic-close-up-photograph-of-a-professional-motorcycle-racer-in-profile-head-bowed-slightly-downward-in-a-moment.jpeg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-A hyper-realistic close-up photograph of a professional motorcycle racer in profile, head bowed slightly downward in a moment of focus. The rider is wearing a glossy, brightly colored racing helmet featuring a complex geometric design in vibrant yellow, electric blue, orange, and neon lime green. Visible branding includes the 'AGV' logo and a green Monster Energy claw print on the side of the helmet. The rider wears a dark navy blue leather racing suit with white sponsor patches and textured fabric details. The background is a deep, solid black, creating a high-contrast studio effect that highlights the sheen of the helmet and the texture of the leather. Shot on a telephoto lens, sharp focus, 8k resolution
-```
-
-[Source](https://prompthero.com/prompt/5aacd7954b7-flux2-a-hyper-realistic-close-up-photograph-of-a-professional-motorcycle-racer-in-profile-head-bowed-slightly-downward-in-a-moment)
 
 ---
 
