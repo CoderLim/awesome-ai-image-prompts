@@ -6,6 +6,22 @@
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
+<a id="manual-vintage-city-travel-poster"></a>
+
+## Vintage City Travel Poster — Retro Architectural Collage
+
+<a href="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/vintage-city-travel-poster.png"><img src="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/vintage-city-travel-poster.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+VINTAGE CITY TRAVEL POSTER | RETRO ILLUSTRATED ARCHITECTURAL COLLAGE Create a stunning, highly detailed vintage European travel poster celebrating [中国 上海], inspired by mid-century European tourism advertisements, classic screen printing, and nostalgic hand-illustrated travel artwork. 1. MAIN COMPOSITION & TYPOGRAPHY - Feature the city name in enormous, bold, hand-painted vintage lettering across the upper portion. - Use expressive retro typography in warm cream or ivory, with subtle distressed ink texture. - Place the lettering against a rich, vibrant red background. - Add a curved decorative brushstroke beneath the city name. 2. ICONIC LANDMARKS Showcase several instantly recognizable landmarks and architectural attractions of [CITY / LOCATION], arranged in an imaginative, layered architectural collage. - Include the city's most famous monuments, historic buildings, squares, fountains, and architectural symbols. - Position the landmarks at different depths and scales to create a visually rich composition. - Preserve recognizable architectural details, silhouettes, facades, columns, windows, statues, and decorative elements. - Make the landmarks the central focus of the artwork. 3. FOREGROUND & LOCAL CHARACTER Add charming local details that give the poster its identity: - A vintage automobile associated with the era. - Traditional street lamps and decorative street furniture. - Outdoor cafés with umbrellas, tables, and chairs. - Small trees, flowering branches, and decorative greenery. - Local statues, fountains, and subtle cultural elements. 4. ARTISTIC STYLE & COLOR PALETTE Use an authentic retro illustrated travel-poster aesthetic: - Hand-drawn black ink outlines. - Vintage lithographic and screen-printing textures. - Slightly imperfect ink registration. - Bold, flat color blocks with minimal shading. - Warm cream, vivid crimson red, golden yellow, and deep charcoal black. - Subtle aged paper grain and distressed print imperfections. - Charming 1950s–1960s European tourism poster atmosphere. 5. LAYOUT & PRINT FINISH - Vertical 2:3 poster composition. - Richly illustrated, tightly arranged architectural details. - Balanced visual hierarchy with large typography at the top and landmarks filling the center. - Cream-colored vintage paper border. - Crisp hand-illustrated details with an authentic antique print finish. - Premium collectible travel-art aesthetic. IMPORTANT: Make the city immediately recognizable through its actual landmarks and local architectural identity. Avoid generic buildings, modern photorealism, 3D rendering, gradients, contemporary graphic design, and photographic elements. FINAL RESULT: A beautiful, nostalgic, richly detailed vintage travel poster that looks like an original collectible European tourism advertisement from the golden age of travel.
+```
+
+By [CoderLim](https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/vintage-city-travel-poster.png)
+
+---
+
 <a id="prompthero-0be23a4fd11"></a>
 
 ## Street Race v3
@@ -307,22 +323,6 @@ Comic book cover illustration, full body shot of a white-haired nun, smoking, kn
 ```
 
 [Source](https://prompthero.com/prompt/d221b18ce0c-midjourney-niji-v6-the-last-cigarette)
-
----
-
-<a id="prompthero-d864fb91e32"></a>
-
-## VOGUE magazine cover featuring a mesmerizing woman\.\.\.
-
-<a href="https://cdn.prompthero.com/4zcci8ahqkeh4nzje638tix0q8m7-flux-dev-vogue-magazine-cover-featuring-a-mesmerizing-woman-wrapped-in-a-swirling-vortex-of-stripes-the-lines-twist-and-spiral-around.png"><img src="https://cdn.prompthero.com/4zcci8ahqkeh4nzje638tix0q8m7-flux-dev-vogue-magazine-cover-featuring-a-mesmerizing-woman-wrapped-in-a-swirling-vortex-of-stripes-the-lines-twist-and-spiral-around.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-VOGUE magazine cover featuring a mesmerizing woman wrapped in a swirling vortex of stripes. The lines twist and spiral around her, blending her figure into the dynamic, surreal pattern. Her face is calm, partially hidden within the hypnotic waves of stripes, creating an otherworldly, ethereal look. The VOGUE logo in bold at the top, metallic and striking against the abstract design. Cover highlights include: "The Power of Stripes: Fashion’s Bold New Look" "Surreal Glamour: Art Meets Style" "Infinite Patterns: Breaking the Rules of Design"
-```
-
-[Source](https://prompthero.com/prompt/d864fb91e32-flux-dev-vogue-magazine-cover-featuring-a-mesmerizing-woman-wrapped-in-a-swirling-vortex-of-stripes-the-lines-twist-and-spiral-around)
 
 ---
 

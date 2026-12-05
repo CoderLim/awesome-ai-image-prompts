@@ -6,6 +6,22 @@
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
+<a id="prompthero-d864fb91e32"></a>
+
+## VOGUE magazine cover featuring a mesmerizing woman\.\.\.
+
+<a href="https://cdn.prompthero.com/4zcci8ahqkeh4nzje638tix0q8m7-flux-dev-vogue-magazine-cover-featuring-a-mesmerizing-woman-wrapped-in-a-swirling-vortex-of-stripes-the-lines-twist-and-spiral-around.png"><img src="https://cdn.prompthero.com/4zcci8ahqkeh4nzje638tix0q8m7-flux-dev-vogue-magazine-cover-featuring-a-mesmerizing-woman-wrapped-in-a-swirling-vortex-of-stripes-the-lines-twist-and-spiral-around.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+VOGUE magazine cover featuring a mesmerizing woman wrapped in a swirling vortex of stripes. The lines twist and spiral around her, blending her figure into the dynamic, surreal pattern. Her face is calm, partially hidden within the hypnotic waves of stripes, creating an otherworldly, ethereal look. The VOGUE logo in bold at the top, metallic and striking against the abstract design. Cover highlights include: "The Power of Stripes: Fashion’s Bold New Look" "Surreal Glamour: Art Meets Style" "Infinite Patterns: Breaking the Rules of Design"
+```
+
+[Source](https://prompthero.com/prompt/d864fb91e32-flux-dev-vogue-magazine-cover-featuring-a-mesmerizing-woman-wrapped-in-a-swirling-vortex-of-stripes-the-lines-twist-and-spiral-around)
+
+---
+
 <a id="sipteaandcoffee-2051547841521479822"></a>
 
 ## Pink fashion magazine cover portrait
