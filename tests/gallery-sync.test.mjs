@@ -43,7 +43,14 @@ test('real source export publishes approved cases only with cleared publicationS
   assert.equal(report.published,report.approved);
   for(const r of result.records){
     assert.equal(r.author.publicationStatus,'cleared');
-    assert.equal(r.prompt,byId.get(r.id).prompt.original);
+    const rawRecord=byId.get(r.id), v=rawRecord.sourceMeta?.ownerSuppliedExamples?.displayVariant;
+    assert.equal(r.prompt,(v?.prompt??rawRecord.prompt).original);
+    if(v){
+      assert.deepEqual(r.media,v.sourcePreview.images.map(m=>({type:'image',role:m.role,originalUrl:m.url})));
+      assert.equal(r.author.name,rawRecord.provenance.originalSource.author);
+      assert.equal(r.model,v.model);
+      assert.match(r.author.modifications,/owner-supplied English prompt variant/);
+    }
     assert.equal(r.media_type,'image');
     assert(r.media.length);
   }

@@ -102,3 +102,20 @@ test('durable first-pass decisions are content-bound and exclusions take precede
  assert.equal(reviewStatus(govern([{...r,prompt:{original:'Changed prompt'}}],[],approvals).rows[0]),'pending');
  assert.equal(reviewStatus(govern([r],[{id:r.id,keys:['id:'+r.id]}],approvals).rows[0]),'rejected');
 });
+
+
+test('approved display variant changes presentation without mutating source or governance',()=>{
+ const raw=make('variant','Create a creative poster from an uploaded photo','Original');
+ const v={title:{en:'New title'},prompt:{original:'Owner-supplied English wording'},sourcePreview:{images:[{url:'https://example.com/new.png',role:'output'}]},model:'ChatGPT Image'};
+ raw.sourceMeta={review:{qualityStatus:'recommended'},ownerSuppliedExamples:{displayVariant:v}};
+ const g=govern([raw]);const view=galleryView(g.rows,{generation:['posters'],editing:[]},{publicOnly:true});
+ assert.equal(view.rows.length,1);
+ assert.equal(view.rows[0].prompt.original,v.prompt.original);
+ assert.deepEqual(view.rows[0].sourcePreview,v.sourcePreview);
+ assert.equal(view.rows[0].sourceMeta.model,v.model);
+ assert.deepEqual(view.rows[0].provenance,raw.provenance);
+ assert.equal(g.rows[0].prompt.original,raw.prompt.original);
+ assert.deepEqual(g.rows[0].sourcePreview,raw.sourcePreview);
+ assert.equal(g.rows[0].title.en,'Original');
+ assert.equal(reviewStatus(g.rows[0]),'approved');
+});

@@ -53,7 +53,9 @@ export function exportGallery(root = '.') {
         name: o.author ?? null, sourceUrl: source, rights: r.rights,
         // Consumer (AI Photo Editor) still filters on publicationStatus=cleared.
         publicationStatus: 'cleared',
-        modifications: 'Original prompt retained; thumbnail resized/re-encoded',
+        modifications: r.sourceMeta?.ownerSuppliedExamples?.displayVariant
+          ? 'Original template attribution retained; owner-supplied English prompt variant and ChatGPT output examples; thumbnail resized/re-encoded'
+          : 'Original prompt retained; thumbnail resized/re-encoded',
       },
       source_url: source, featured: ranks.has(r.id) ? 1 : 0, featured_rank: ranks.get(r.id) ?? null,
     });

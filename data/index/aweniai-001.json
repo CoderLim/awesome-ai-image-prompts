@@ -554,7 +554,31 @@
             "sha256": "2d63f35be3f47b97462b209879eb8985bad43724fc9ec47dc5c24e001e983267"
           }
         ],
-        "verification": "Actual ChatGPT outputs; both SHA-256 matched after Adobe transfer. Original source and source previews unchanged."
+        "verification": "Actual ChatGPT outputs; both SHA-256 matched after Adobe transfer. Original source and source previews unchanged.",
+        "displayVariant": {
+          "title": {
+            "en": "Second World — Interactive Photo Collage",
+            "zh": "连续场景第二世界"
+          },
+          "prompt": {
+            "original": "Using the uploaded photograph, create a vertical fan-art poster with an aspect ratio of 3:4, themed around a “second world.”\n\nMaintain a strict 1:1 ratio between the top and bottom halves.\n\nIn the top half, preserve the original photograph as faithfully as possible. Do not change the subject, the person’s movements, spatial relationships, colors, or natural light and shadows. If necessary, crop only to maintain the aspect ratio.\n\nFor the bottom half, use warm, natural ivory paper as the background, leaving plenty of space.\n\nHowever, do not simply use the standard template of “torn paper + a tiny person.”\n\nBefore generating anything, take time to study the photograph carefully.\n\n1. Find the most distinctive visual structure in the photograph\n\nDo not simply identify the photograph’s theme or subject. Pay attention to distinctive visual structures such as ripples on the water, roads, reflections, layers of clouds, tree branches, streaks of light, shadows, building outlines, a person’s movements, and mountain ridgelines.\n\n2. Ask yourself\n\n“If this structure in the photograph could become something I could actually touch, use, or change, what would be the most natural form for it to take?”\n\nFrom there, discover the “second world” that exists only in this photograph.\n\nPulling, pushing, parting, entering, scooping up, measuring, repairing, spreading out, flattening, climbing, connecting, gathering……\n\nThese are some possible changes, but do not mechanically repeat the same action.\n\n3. Give meaning to the shape of the photograph’s cutout itself\n\nDo not casually use the usual irregular outline of torn paper.\n\nWater might become a small body of water, light might become something you can borrow, and a road might extend farther ahead. Clouds and tree branches may also create new spatial relationships.\n\nAlways derive specific ideas from the photograph itself.\n\n4. If necessary, add 0–3 minimalist, black, hand-drawn line-art figures\n\nThe tiny people are not decorations; they are figures who actually use the space within the “second world.”\n\nDo not simply have them stand beside something and pose. Have them interact with the physical structures in the photograph.\n\nIf the original photograph already features striking human movement, you do not need to add any new figures.\n\n5. Add a short handwritten English narration that fits the events taking place in the photograph\n\nKeep it natural and light, with a touch of humor or a narrative quality.\n\nDo not turn it into a self-help quote, and do not repeat stock phrases like “Same... different.”\n\nPosition the text according to the available space and the direction of movement, rather than fixing it in a particular spot.\n\n【Overall style】\n\nRealistic photograph + ivory paper + minimalist black line-art doodles.\n\nKeep the result clean, bright, and understated, with a subtle handmade collage feel and the atmosphere of an independent magazine.\n\n【What to avoid】\n\n・Designs that look like commercial advertisements\n・Complex illustrations\n・Too many tiny people\n・Standard torn-paper templates\n・Repeating the same action\n・Adding decorations such as leaves or stars purely for appearance\n・Arbitrarily changing the original photograph’s colors or reworking its content\n【The most important principle】\nDo not decorate the photograph; understand it first.\nThen discover another world that may have existed within it all along.\nThe ideal result is one that makes viewers feel:\n“Ah, so this photograph could have been seen this way all along.”"
+          },
+          "sourcePreview": {
+            "images": [
+              {
+                "url": "https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/second-world-red-maple.png",
+                "role": "output"
+              },
+              {
+                "url": "https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/second-world-autumn-path.png",
+                "role": "output"
+              }
+            ],
+            "promptExcerpt": "Using the uploaded photograph, create a vertical fan-art poster with an aspect ratio of 3:4, themed ",
+            "excerptTruncated": true
+          },
+          "model": "ChatGPT Image"
+        }
       }
     }
   },

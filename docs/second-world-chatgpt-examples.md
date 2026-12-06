@@ -1,6 +1,6 @@
 # Second World — ChatGPT examples / 连续场景第二世界
 
-Supplement to the existing canonical case `aweniai-2107854564477358562` ([source prompt](https://x.com/AWENIAI/status/2107854564477358562)). The English wording below was supplied by the repository owner; its authorship and rights are unverified. It is a closely related template, not a separate gallery case or a verified translation of the source. The examples were generated in ChatGPT on 2026-12-06 from two separate owner-supplied photos. The original photos are not included here. The generated upper sections are not pixel-identical to their inputs and the 1:1 split is approximate, especially in the maple example.
+Current public display variant of the existing canonical case `aweniai-2107854564477358562` ([source prompt](https://x.com/AWENIAI/status/2107854564477358562)). The English wording below was supplied by the repository owner; its authorship and rights are unverified. It is a closely related template, not a separate gallery case or a verified translation of the source. The original collected prompt and source images remain unchanged in the original case record. The red maple is the current cover, followed by the autumn path. The examples were generated in ChatGPT on 2026-12-06 from two separate owner-supplied photos. The original photos are not included here. The generated upper sections are not pixel-identical to their inputs and the 1:1 split is approximate, especially in the maple example.
 
 ## Generated examples
 

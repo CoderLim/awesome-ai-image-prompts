@@ -153,12 +153,19 @@ export function reviewStatus(r){
  return 'pending';
 }
 
+// Owner-approved display variants leave original source evidence and governance intact.
+export function displayVariant(r){
+ const v=r.sourceMeta?.ownerSuppliedExamples?.displayVariant;
+ if(!v)return r;
+ return {...r,title:v.title,prompt:v.prompt,sourcePreview:v.sourcePreview,models:[v.model],
+  sourceMeta:{...r.sourceMeta,model:v.model}};
+}
 // Presentation taxonomy: all image-conditioned prompts belong to one gallery.
 export function galleryView(rows,taxonomy,{publicOnly=false}={}){
  const galleryType=r=>r.type==='editing'||r.inputMode==='image-editing'||r.inputMode==='reference-to-image'?'reference':'generation';
  let list=rows.filter(r=>r.visible);
  if(publicOnly)list=list.filter(r=>reviewStatus(r)==='approved');
- return {rows:list.map(r=>({...r,operationType:r.type,type:galleryType(r),reviewStatus:reviewStatus(r)})),taxonomy:{generation:taxonomy.generation,reference:[...new Set([...taxonomy.generation,...taxonomy.editing])]}};
+ return {rows:list.map(r=>({...displayVariant(r),operationType:r.type,type:galleryType(r),reviewStatus:reviewStatus(r)})),taxonomy:{generation:taxonomy.generation,reference:[...new Set([...taxonomy.generation,...taxonomy.editing])]}};
 }
 
 export function governanceFiles(result){

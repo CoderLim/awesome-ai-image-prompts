@@ -62,8 +62,8 @@ Browse image generation and reference image generation prompts from original com
 
 <table><tr>
 <td width="33%" valign="top" align="center"><a href="generation/portraits-2.md#evolink-portraits-case-31"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-image-2-5-prompts/assets/media/2103789227981045760.jpg" width="230" alt="Source example"></a><br><a href="generation/portraits-2.md#evolink-portraits-case-31"><strong>Pop-Through Calendar Birthday Portrait</strong></a></td>
-<td width="33%" valign="top" align="center"><a href="reference/creative-art.md#aweniai-2107854564477358562"><img src="https://pbs.twimg.com/media/HUCaEzdaQAAFvh-.jpg" width="230" alt="Source example"></a><br><a href="reference/creative-art.md#aweniai-2107854564477358562"><strong>连续场景第二世界</strong></a></td>
 <td width="33%" valign="top" align="center"><a href="reference/posters.md#aweniai-2105661058765770857"><img src="https://pbs.twimg.com/media/HTjPb2taEAAu2oX.jpg" width="230" alt="Source example"></a><br><a href="reference/posters.md#aweniai-2105661058765770857"><strong>橡胶印章旅行海报</strong></a></td>
+<td width="33%" valign="top" align="center"><a href="reference/illustrations.md#aweniai-2108180883320823867"><img src="https://pbs.twimg.com/media/HUHDLSBbgAALbmc.jpg" width="230" alt="Source example"></a><br><a href="reference/illustrations.md#aweniai-2108180883320823867"><strong>超大物件扁平几何插画</strong></a></td>
 </tr></table>
 
 ## Browse by category
