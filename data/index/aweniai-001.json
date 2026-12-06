@@ -535,6 +535,26 @@
         "classificationMethod": "owner-directed-collector-import",
         "inputMode": "reference-to-image",
         "category": "creative-art"
+      },
+      "ownerSuppliedExamples": {
+        "date": "2026-12-06",
+        "model": "ChatGPT Image",
+        "promptPath": "docs/second-world-chatgpt-examples.md",
+        "relationship": "same-template-owner-supplied-English-variant",
+        "rights": "unknown",
+        "images": [
+          {
+            "path": "data/media/manual/second-world-autumn-path.png",
+            "role": "output",
+            "sha256": "1d11bb3e9da05d18966d5871f3b3b41f895d3556cabe040939c076a3e1c8a3ce"
+          },
+          {
+            "path": "data/media/manual/second-world-red-maple.png",
+            "role": "output",
+            "sha256": "2d63f35be3f47b97462b209879eb8985bad43724fc9ec47dc5c24e001e983267"
+          }
+        ],
+        "verification": "Actual ChatGPT outputs; both SHA-256 matched after Adobe transfer. Original source and source previews unchanged."
       }
     }
   },
