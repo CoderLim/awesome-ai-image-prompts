@@ -86,6 +86,22 @@ By [@AIwithkhan](https://x.com/AIwithkhan/status/2061305471492096301)
 
 ---
 
+<a id="manual-long-exposure-ribbon-poster"></a>
+
+## Long-Exposure Color Ribbon Diptych Poster
+
+<a href="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/long-exposure-ribbon-poster.png"><img src="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/long-exposure-ribbon-poster.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+以我上传的照片为参考，制作一张 3:4 竖版海报，上下各约一半。上半幅保留原照的机位、构图和光线，画面清晰。下半幅延续同一个人、同一套衣服和同一个动作。眼睛、笑容、手势或关键道具保留细节，发梢、衣摆和背景逐渐柔化。从服饰、道具和环境反光中选两到三种主色，让色带沿风向、动作或反光方向延伸。用宽窄、浓淡不同的色带做出长曝光感。动作附近保留浓色和轮廓，远处渐淡，融进浅色背景。允许少量拖影掠过衣料和前景，在五官、手指和主道具旁控制模糊。在下半幅浅色留白写「[标题]」和「[短副标题]」，主副标题你来生成。主标题用纤细斜体，位置随人物重心调整。左下写「Lim设计」，右下写「CoderLim Design」。
+```
+
+By [CoderLim](https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/long-exposure-ribbon-poster.png)
+
+---
+
 <a id="manual-poetic-vintage-halftone-poster"></a>
 
 ## Poetic Vintage Halftone Poster
