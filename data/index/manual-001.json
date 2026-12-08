@@ -613,5 +613,80 @@
         "verification": "Actual ChatGPT output; SHA-256 matched after Adobe transfer. Original canonical prompt, source previews and featured selection unchanged. See promptPath for complete variant and output limitations."
       }
     }
+  },
+  {
+    "id": "manual-miniature-christmas-city-travel-poster",
+    "title": {
+      "en": "Miniature Christmas City Travel Poster",
+      "zh": "圣诞微缩城市旅行海报"
+    },
+    "type": "generation",
+    "category": "posters",
+    "inputMode": "text-to-image",
+    "status": "index-only",
+    "prompt": {
+      "original": "Create a beautifully detailed miniature Christmas world inspired by [石家庄]. Feature its most recognisable landmark, famous location or architectural symbol as the central focal point. Surround it with charming streets, festive decorations, glowing windows, Christmas markets and beautifully illuminated surroundings.\n\nPLACE IDENTITY\n\nIncorporate authentic elements that make [PLACE NAME] instantly recognisable:\n\n* Famous landmarks and distinctive architecture.\n* Local culture, traditions and regional details.\n* Authentic buildings, streets and landscapes.\n* Traditional festive customs where applicable.\n* Subtle regional or national flag details.\n* Tiny people enjoying the Christmas atmosphere.\n\nCHRISTMAS ELEMENTS\n\nInclude beautifully decorated Christmas trees, golden fairy lights, wrapped presents, vintage ornaments, red ribbons, snowflakes, wreaths, glowing lanterns, festive shop windows and charming Christmas market stalls.\n\nEDITORIAL DESIGN\n\nAt the top, write the destination name in elegant vintage typography:\n\n“CHRISTMAS IN [PLACE NAME]”\n\nAdd a delicate handwritten subtitle:\n\n“A Little Winter Magic From [PLACE NAME]”\n\nInclude vintage postcard stamps, handwritten travel notes and subtle aged-paper textures.\n\nART STYLE\n\nExquisite hand-painted vintage Christmas travel illustration, nostalgic collectible postcard aesthetic, delicate watercolor and colored-pencil textures, intricate architectural details, charming miniature storytelling, warm golden lighting, gentle snowfall and sophisticated festive atmosphere.\n\nUse a unique colour palette inspired by the destination, blending its local identity with elegant Christmas colours.\n\nFINAL PRESENTATION\n\nPremium vintage Christmas travel poster, beautifully balanced editorial composition, rich details, authentic landmarks, visually captivating and nostalgic.\n\nFORMAT: Full-screen vertical 9:16 smartphone wallpaper, high resolution, edge-to-edge artwork, no borders, no empty margins, no distorted landmarks, no generic fantasy architecture."
+    },
+    "media": [],
+    "models": [
+      "ChatGPT Image"
+    ],
+    "sourcePreview": {
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/christmas-in-shijiazhuang.png",
+          "role": "output"
+        }
+      ],
+      "promptExcerpt": "Create a beautifully detailed miniature Christmas world inspired by [石家庄]. Feature its most recognis",
+      "excerptTruncated": true
+    },
+    "provenance": {
+      "originalSource": {
+        "platform": "manual",
+        "author": "CoderLim",
+        "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/christmas-in-shijiazhuang.png",
+        "postId": null,
+        "publishedAt": "2026-12-08",
+        "verification": "owner-supplied"
+      },
+      "collectedFrom": [
+        {
+          "sourceId": "manual",
+          "mode": "manual-owner-supplied",
+          "snapshotSha256": "3f7191b08309ae80122f65608fcaeac5f679315e26d5d5941470f3d4ca1a0842",
+          "repository": "CoderLim/awesome-ai-image-prompts",
+          "ref": "main",
+          "path": "data/media/manual/christmas-in-shijiazhuang.png",
+          "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/christmas-in-shijiazhuang.png",
+          "collectedAt": "2026-12-08T00:59:55.266Z"
+        }
+      ]
+    },
+    "rights": {
+      "prompt": "unknown",
+      "media": "unknown"
+    },
+    "sourceMeta": {
+      "model": "ChatGPT Image",
+      "textReview": "complete",
+      "visualReview": "pending",
+      "pairing": "owner-supplied-output",
+      "imageVerification": "Actual ChatGPT output for Shijiazhuang; SHA-256 matched after Adobe transfer. Illustrative composite of regional landmarks and imagined festivities, not a geographically accurate scene. Public HTTP unchecked until published. Original prompt preserved verbatim, including city placeholders.",
+      "review": {
+        "qualityStatus": "recommended",
+        "classificationConfidence": "high",
+        "classificationMethod": "owner-directed-import",
+        "inputMode": "text-to-image",
+        "category": "posters"
+      },
+      "publicationReview": {
+        "reviewer": "Owner-directed direct import",
+        "duplicate": {
+          "status": "cleared",
+          "evidence": "Exact normalized prompt and ID scan across 2175 records found no match; Christmas world and postcard phrase search found no matching template. Existing vintage city travel poster uses flat retro lithographic collage, distinct from this snowy festive watercolor miniature scene."
+        }
+      }
+    }
   }
 ]

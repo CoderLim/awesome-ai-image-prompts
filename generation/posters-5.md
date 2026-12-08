@@ -6,6 +6,22 @@
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
+<a id="manual-miniature-christmas-city-travel-poster"></a>
+
+## Miniature Christmas City Travel Poster
+
+<a href="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/christmas-in-shijiazhuang.png"><img src="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/christmas-in-shijiazhuang.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Create a beautifully detailed miniature Christmas world inspired by [石家庄]. Feature its most recognisable landmark, famous location or architectural symbol as the central focal point. Surround it with charming streets, festive decorations, glowing windows, Christmas markets and beautifully illuminated surroundings. PLACE IDENTITY Incorporate authentic elements that make [PLACE NAME] instantly recognisable: * Famous landmarks and distinctive architecture. * Local culture, traditions and regional details. * Authentic buildings, streets and landscapes. * Traditional festive customs where applicable. * Subtle regional or national flag details. * Tiny people enjoying the Christmas atmosphere. CHRISTMAS ELEMENTS Include beautifully decorated Christmas trees, golden fairy lights, wrapped presents, vintage ornaments, red ribbons, snowflakes, wreaths, glowing lanterns, festive shop windows and charming Christmas market stalls. EDITORIAL DESIGN At the top, write the destination name in elegant vintage typography: “CHRISTMAS IN [PLACE NAME]” Add a delicate handwritten subtitle: “A Little Winter Magic From [PLACE NAME]” Include vintage postcard stamps, handwritten travel notes and subtle aged-paper textures. ART STYLE Exquisite hand-painted vintage Christmas travel illustration, nostalgic collectible postcard aesthetic, delicate watercolor and colored-pencil textures, intricate architectural details, charming miniature storytelling, warm golden lighting, gentle snowfall and sophisticated festive atmosphere. Use a unique colour palette inspired by the destination, blending its local identity with elegant Christmas colours. FINAL PRESENTATION Premium vintage Christmas travel poster, beautifully balanced editorial composition, rich details, authentic landmarks, visually captivating and nostalgic. FORMAT: Full-screen vertical 9:16 smartphone wallpaper, high resolution, edge-to-edge artwork, no borders, no empty margins, no distorted landmarks, no generic fantasy architecture.
+```
+
+By [CoderLim](https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/christmas-in-shijiazhuang.png)
+
+---
+
 <a id="manual-vintage-city-travel-poster"></a>
 
 ## Vintage City Travel Poster — Retro Architectural Collage
@@ -307,22 +323,6 @@ A striking, high-contrast cinematic photo-style vertical collage that captures t
 ```
 
 By [@Atheist](https://prompthero.com/prompt/c511549e2cd-sd-xl-v10-refiner-vae-fix-los-angeles)
-
----
-
-<a id="prompthero-d221b18ce0c"></a>
-
-## «The last cigarette»
-
-<a href="https://cdn.prompthero.com/pvy94eb4e5lm46iongspwxuinlxx-midjourney-niji-v6-the-last-cigarette.jpg"><img src="https://cdn.prompthero.com/pvy94eb4e5lm46iongspwxuinlxx-midjourney-niji-v6-the-last-cigarette.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-Comic book cover illustration, full body shot of a white-haired nun, smoking, knees up, apathetic on dark background, from above, perspective, detail, epic, comic book cover, hot, cool pose --ar 4:5 --personalize br5db1d --stylize 700 --niji 6
-```
-
-[Source](https://prompthero.com/prompt/d221b18ce0c-midjourney-niji-v6-the-last-cigarette)
 
 ---
 

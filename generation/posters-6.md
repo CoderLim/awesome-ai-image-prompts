@@ -6,6 +6,22 @@
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
+<a id="prompthero-d221b18ce0c"></a>
+
+## «The last cigarette»
+
+<a href="https://cdn.prompthero.com/pvy94eb4e5lm46iongspwxuinlxx-midjourney-niji-v6-the-last-cigarette.jpg"><img src="https://cdn.prompthero.com/pvy94eb4e5lm46iongspwxuinlxx-midjourney-niji-v6-the-last-cigarette.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Comic book cover illustration, full body shot of a white-haired nun, smoking, knees up, apathetic on dark background, from above, perspective, detail, epic, comic book cover, hot, cool pose --ar 4:5 --personalize br5db1d --stylize 700 --niji 6
+```
+
+[Source](https://prompthero.com/prompt/d221b18ce0c-midjourney-niji-v6-the-last-cigarette)
+
+---
+
 <a id="prompthero-d864fb91e32"></a>
 
 ## VOGUE magazine cover featuring a mesmerizing woman\.\.\.
