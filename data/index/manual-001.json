@@ -596,6 +596,21 @@
           "status": "cleared",
           "evidence": "Exact normalized prompt scan across 2174 existing records found no match. Highest trigram candidates and related split poster designs use typography cutouts or torn-paper displacement, distinct from long-exposure ribbons."
         }
+      },
+      "ownerSuppliedExamples": {
+        "date": "2026-12-08",
+        "model": "ChatGPT Image",
+        "promptPath": "docs/afterglow-diptych-chatgpt-example.md",
+        "relationship": "same-template-owner-supplied-soft-afterglow-variant",
+        "rights": "unknown",
+        "images": [
+          {
+            "path": "data/media/manual/golden-hour-afterglow-diptych.png",
+            "role": "output",
+            "sha256": "feeae214150b74e23801ae7da6c8bb5ff84ccaf9b9c3ff6c2f26fea6b34dc510"
+          }
+        ],
+        "verification": "Actual ChatGPT output; SHA-256 matched after Adobe transfer. Original canonical prompt, source previews and featured selection unchanged. See promptPath for complete variant and output limitations."
       }
     }
   }
