@@ -1,8 +1,14 @@
 # AI 图片生成与编辑提示词
 
-[English](README.md) · [来源](SOURCES.md)
+![Prompts](https://img.shields.io/badge/prompts-1727-blue)
 
-共 1727 个可浏览案例。参考图生成包含风格转换、换装等基于输入图的任务；普通图片生成暂含输入要求待确认的案例。每个案例默认展示一张原始效果图，仅来源明确的编辑前后对比保留两张。完整提示词以可复制的单行代码块展示，原始格式保留在 JSON 中。案例未独立复现。
+一个不局限于单一模型的 AI 图片提示词精选库，收录 1727 个可浏览案例，涵盖图片生成、照片编辑、人像、插画、产品摄影、海报、角色设计及参考图创作。通过原始示例图浏览案例、复制完整提示词，并查看创作者及来源。
+
+**[在线体验 AI Photo Editor](https://getaiphotoeditor.com/?utm_source=github&utm_medium=repository&utm_campaign=awesome-ai-image-prompts)** · [English](README.md) · [分类浏览](#分类浏览) · [来源](SOURCES.md) · [贡献指南](CONTRIBUTING.md)
+
+> 示例图来自原始来源及项目维护者提供的案例，并非每个提示词均经过独立复现。不同模型的生成效果可能不同。普通图片生成暂含输入要求待确认的案例；参考图生成包含图片编辑与基于参考图的创作。
+
+## 精选提示词
 
 <table><tr>
 <td width="33%" valign="top" align="center"><a href="generation/posters.md#evolink-advertising-case-188"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-image-2-5-prompts/assets/media/2100585068490309632.jpg" width="230" alt="Source example"></a><br><a href="generation/posters.md#evolink-advertising-case-188"><strong>Nike Orange Sports Poster</strong></a></td>
@@ -105,8 +111,15 @@
 - [object replacement](reference/object-replacement.md) (1)
 - [composition](reference/composition.md) (7)
 
+## 使用方法
+
+1. 按创作目标浏览分类，选择合适的提示词。
+2. 从代码块复制完整原始提示词。
+3. 如需参考图，先上传图片，再使用你选择的 AI 图像模型尝试生成。
+4. 根据主体、风格、构图与模型特点调整提示词；实际效果可能因模型而异。
+
 ## Sources and use
 
-[Source attribution](SOURCES.md) · [Content policy](docs/content-policy.md) · [Governance report](docs/governance-report.md) · [linuxdo](https://linux.do/) · [Try AI Photo Editor](https://getaiphotoeditor.com/)
+[Source attribution](SOURCES.md) · [Content policy](docs/content-policy.md) · [Governance report](docs/governance-report.md) · [linuxdo](https://linux.do/) · [Try AI Photo Editor](https://getaiphotoeditor.com/?utm_source=github&utm_medium=repository&utm_campaign=awesome-ai-image-prompts)
 
 JSON is the source of truth. Markdown is generated with `npm run build`.

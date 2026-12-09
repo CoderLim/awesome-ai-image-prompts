@@ -63,3 +63,18 @@ test('manual README features replace automatic previews, preserve order and cate
  assert.equal((capped.match(/<table>/g)??[]).length,10);
  assert.equal((capped.match(/https:\/\/example\.com\/f\d+\.jpg/g)??[]).length,30);
 });
+
+test('README describes the model-independent library and retains the selected gallery',()=>{
+ const rows=merge(parse(source,'docs/gallery-part-1.md',sha,fixture));
+ const out=render([],rows,{generation:['portraits']},[rows[0].id]);
+ for(const name of ['README.md','README.zh-CN.md']){
+  assert(out[name].includes('utm_campaign=awesome-ai-image-prompts'));
+  assert(out[name].includes('prompts-1-blue'));
+  assert(out[name].includes('generation/portraits.md#'+rows[0].id));
+  assert.equal((out[name].match(/<td width="33%"/g)??[]).length,1);
+  assert(!out[name].includes('<sub>'));
+ }
+ assert(out['README.md'].includes('model-independent'));
+ assert(out['README.md'].includes('\n## How to Use\n\n'));
+ assert(out['README.zh-CN.md'].includes('\n## 使用方法\n\n'));
+});
