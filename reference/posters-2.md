@@ -86,6 +86,22 @@ By [@AIwithkhan](https://x.com/AIwithkhan/status/2061305471492096301)
 
 ---
 
+<a id="manual-landmark-photo-vector-split-poster"></a>
+
+## Landmark Photo and Vector Illustration Split Poster
+
+<a href="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/landmark-photo-vector-split-poster.png"><img src="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/landmark-photo-vector-split-poster.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A vertical split-composition artwork featuring a realistic photograph of a famous landmark in the upper half that smoothly fades into a clean off-white textured background in the lower half, where a smaller stylized flat vector-style illustration of the same landmark sits centered with crisp dark outlines, warm terracotta and sunset tones, teal accents, stylized clouds, small dotted grid patterns, and decorative water waves below, presented with balanced negative space and zero watermarks, signatures, or text.
+```
+
+By [CoderLim](https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/landmark-photo-vector-split-poster.png)
+
+---
+
 <a id="manual-long-exposure-ribbon-poster"></a>
 
 ## Long-Exposure Color Ribbon Diptych Poster

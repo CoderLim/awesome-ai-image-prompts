@@ -21171,6 +21171,29 @@
     },
     "visible": true
   },
+  "manual-landmark-photo-vector-split-poster": {
+    "type": "generation",
+    "category": "posters",
+    "inputMode": "reference-to-image",
+    "confidence": "high",
+    "reason": "reviewed-owner-supplied",
+    "tags": [
+      "multi-panel",
+      "reference-image"
+    ],
+    "quality": {
+      "status": "metadata-complete",
+      "score": 5,
+      "flags": [
+        "rights-review"
+      ],
+      "imageAvailability": "unchecked",
+      "imagePromptMatch": "unchecked",
+      "reproduction": "untested",
+      "rights": "pending-review"
+    },
+    "visible": true
+  },
   "manual-leaf-carving-storytelling": {
     "type": "generation",
     "category": "creative-art",

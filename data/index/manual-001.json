@@ -688,5 +688,80 @@
         }
       }
     }
+  },
+  {
+    "id": "manual-landmark-photo-vector-split-poster",
+    "title": {
+      "en": "Landmark Photo and Vector Illustration Split Poster",
+      "zh": "地标实景与扁平插画双联海报"
+    },
+    "type": "generation",
+    "category": "posters",
+    "inputMode": "reference-to-image",
+    "status": "index-only",
+    "prompt": {
+      "original": "A vertical split-composition artwork featuring a realistic photograph of a famous landmark in the upper half that smoothly fades into a clean off-white textured background in the lower half, where a smaller stylized flat vector-style illustration of the same landmark sits centered with crisp dark outlines, warm terracotta and sunset tones, teal accents, stylized clouds, small dotted grid patterns, and decorative water waves below, presented with balanced negative space and zero watermarks, signatures, or text."
+    },
+    "media": [],
+    "models": [
+      "ChatGPT Image"
+    ],
+    "sourcePreview": {
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/landmark-photo-vector-split-poster.png",
+          "role": "output"
+        }
+      ],
+      "promptExcerpt": "A vertical split-composition artwork featuring a realistic photograph of a famous landmark in the up",
+      "excerptTruncated": true
+    },
+    "provenance": {
+      "originalSource": {
+        "platform": "manual",
+        "author": "CoderLim",
+        "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/landmark-photo-vector-split-poster.png",
+        "postId": null,
+        "publishedAt": "2026-12-09",
+        "verification": "owner-supplied"
+      },
+      "collectedFrom": [
+        {
+          "sourceId": "manual",
+          "mode": "manual-owner-supplied",
+          "snapshotSha256": "b56f4b2add3e02266684aaca057c6105b259b7638ae3c4832665e8b3e5a51d36",
+          "repository": "CoderLim/awesome-ai-image-prompts",
+          "ref": "main",
+          "path": "data/media/manual/landmark-photo-vector-split-poster.png",
+          "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/landmark-photo-vector-split-poster.png",
+          "collectedAt": "2026-12-09T11:36:01.224Z"
+        }
+      ]
+    },
+    "rights": {
+      "prompt": "unknown",
+      "media": "unknown"
+    },
+    "sourceMeta": {
+      "model": "ChatGPT Image",
+      "textReview": "complete",
+      "visualReview": "pending",
+      "pairing": "owner-supplied-output",
+      "imageVerification": "Actual ChatGPT output of the snowy white arch bridge reference photo. Original generated PNG; SHA-256 matched after Adobe transfer. Public HTTP unchecked until published.",
+      "review": {
+        "qualityStatus": "recommended",
+        "classificationConfidence": "high",
+        "classificationMethod": "owner-directed-import",
+        "inputMode": "reference-to-image",
+        "category": "posters"
+      },
+      "publicationReview": {
+        "reviewer": "Owner-directed direct import",
+        "duplicate": {
+          "status": "cleared",
+          "evidence": "Exact normalized prompt and ID scan across 2176 records found no matches; distinctive phrases split composition, same landmark and decorative water waves returned only an unrelated fashion campaign."
+        }
+      }
+    }
   }
 ]
