@@ -21265,6 +21265,33 @@
     },
     "visible": true
   },
+  "manual-photo-pastel-crayon-doodle-split-poster": {
+    "type": "generation",
+    "category": "posters",
+    "inputMode": "reference-to-image",
+    "confidence": "high",
+    "reason": "reviewed-owner-supplied",
+    "tags": [
+      "3d",
+      "editorial",
+      "vintage",
+      "identity-preserving",
+      "multi-panel",
+      "reference-image"
+    ],
+    "quality": {
+      "status": "metadata-complete",
+      "score": 5,
+      "flags": [
+        "rights-review"
+      ],
+      "imageAvailability": "unchecked",
+      "imagePromptMatch": "unchecked",
+      "reproduction": "untested",
+      "rights": "pending-review"
+    },
+    "visible": true
+  },
   "manual-poetic-desert-oil-painting": {
     "type": "generation",
     "category": "creative-art",

@@ -763,5 +763,80 @@
         }
       }
     }
+  },
+  {
+    "id": "manual-photo-pastel-crayon-doodle-split-poster",
+    "title": {
+      "en": "Photo and Pastel Crayon Doodle Split Poster",
+      "zh": "实景照片与粉彩蜡笔涂鸦双联海报"
+    },
+    "type": "generation",
+    "category": "posters",
+    "inputMode": "reference-to-image",
+    "status": "index-only",
+    "prompt": {
+      "original": "Please turn each uploaded photo into its own high-quality design poster. Do not collage multiple photos together; always output them individually, one at a time. The overall format should be a vertical 3:4 composition, and the upper and lower areas must be in a strict 1:1 height ratio, each occupying 50% of the full frame.\n\nPlace the original photo in the upper half, preserving the subject’s identity, structure, pose, realistic texture, natural light and shadow, and the atmosphere of the original colors. Apply only light color grading so the result has the refined texture of an art magazine, an independent publication, or exhibition visuals. You may naturally extend the surrounding background to fit the aspect ratio, but do not stretch, distort, or alter the subject.\n\nIn the lower half, first understand the most memorable theme in the original photo, the relationships between subjects, the flow of structure, the emotion, and the visual metaphors, then recompose it as a pastel-crayon-style doodle illustration that draws on a vintage paper texture. Do not faithfully reproduce what appears in the photo one element at a time, or turn every element into an illustration as it is. Keep only the contours, poses, directions, and points of visual memory that most symbolize the original subject, and through omission, simplification, light exaggeration, and recomposition, make the connection to the photo above immediately felt.\n\nFor the main subject, use hand-drawn contour lines in a chalk or crayon style with a coarse grain. The lines should be somewhat thick, with a relaxed, dry touch, incorporating powdery grain, breaks and fading, slight wavering, and contours that are not fully closed. The ends of the lines should have a naturally rounded shape. Inside the subject, add only a very small amount of pastel color areas, simple grid patterns, stripes, polka dots, and rough paint marks, expressing the structure with a minimum of information. Realistic volume and detailed rendering are not needed.\n\nFor the small motifs around it, use the same line treatment as the main subject. However, simplify them further into doodle-like symbols that can be recognized in one or a few strokes. Stars, flowers, plants, everyday objects, elements suggesting the surrounding environment, and abstract symbols should be simple, naive, open, and not fully closed. Center them on a single contour line, and keep the color fill to a very small amount. Do not draw them like elaborate icons, stickers, or standalone small illustrations.\n\nIn the composition, value the relationship between the small stamp-like motifs and the generous negative space. Place them freely according to the direction, proportions, and visual center of gravity of the subject itself. Off-center placement, placement toward the edges of the frame, floating arrangements, and partial cropping are all possible. Form a loose yet clear visual unity through the main subject and a very small number of doodle motifs, and deliberately leave the remaining space empty. Treat the negative space itself as a primary compositional element, and through the contrast of blank and drawn areas, density and dispersion, large and small, and asymmetrical relationships, create a sense of breathing room, distance, and quiet pause. Prioritize deliberately leaving things undrawn over drawing too much.\n\nFor the background, always use a very pale, bright, clean paper color. Suitable options include cream white, ivory white, pale off-white, apricot-tinted white, very pale gray-white, or a near-white paper color naturally adjusted to the overall color temperature of the original photo. Keep the paper fibers and grain to only a very slight presence, and avoid tipping too far into brown, yellow, or gray, or giving an aged impression. Set the background brightness clearly higher than the subject’s contour lines and color areas, so that the crayon outlines, small symbols, and text are all clearly visible. Do not let the background and the drawn areas blend together and become indistinct.\n\nFor the color palette, extract 2–4 colors from the upper photo that are the most vivid, approachable, and emblematic of the photo’s appeal, and adjust them into bright, soft pastel crayon colors. Naturally incorporate light hues such as peach pink, apricot orange, cream yellow, mint green, sky blue, and pale lavender. For the main contour lines, prioritize clearly defined colors against the background, such as coral pink, soft blue, blue-green, warm orange, pale purple, or a slightly deeper cream tone. For the small motifs, partially repeat these colors so the whole has a sense of unity. Maintain the contrast of a pale background, clear colored outlines, and a very small amount of soft color areas, and make the visual bright, soothing, relaxed, and warm with everyday life. Avoid dark muted colors, muddy browns, heavy Morandi colors, low contrast, fluorescent colors, and cheap candy colors.\n\nInclude only a small amount of text, and the language is not limited. Freely draw short phrases and fragments of words from the subject, actions, emotions, memories, metaphors, and so on. Use a typeface that is thin and spacious, with a slight unevenness in letter spacing or the characteristic print misalignment of an old typewriter. For the text color, use a gray-brown, soft black, dark blue-gray, or a deep color that harmonizes with the subject’s colors—clear yet not overly stimulating—and ensure sufficient readability even on the pale paper. Scatter the text naturally through the negative space, forming an editorial layout integrated with the subject and the doodle motifs. Do not use a fixed title template.\n\nOverall, finish it as a refined, soothing visual composed of a very pale paper surface, crayon outlines with a coarse grain, a small amount of pastel color, minimal doodle motifs, a small placed subject, and generous artistic negative space.\n\nMost importantly, the main subject and the small motifs should stand out clearly against the pale paper, while combining a relaxed atmosphere, innocence, gentleness, and the compositional beauty of mature editorial design.\n\nAvoid dark kraft paper, dark brown backgrounds, low-contrast outlines, treatments in which the background and subject blend together and become indistinct, overly precise outlines, realistic illustration, complex small icons, compositions that fill the negative space, smooth vector rendering, 3D-style textures, and a commercial template feel."
+    },
+    "media": [],
+    "models": [
+      "ChatGPT Image"
+    ],
+    "sourcePreview": {
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/photo-pastel-crayon-doodle-split-poster.png",
+          "role": "output"
+        }
+      ],
+      "promptExcerpt": "Please turn each uploaded photo into its own high-quality design poster. Do not collage multiple pho",
+      "excerptTruncated": true
+    },
+    "provenance": {
+      "originalSource": {
+        "platform": "manual",
+        "author": "CoderLim",
+        "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/photo-pastel-crayon-doodle-split-poster.png",
+        "postId": null,
+        "publishedAt": "2026-12-10",
+        "verification": "owner-supplied"
+      },
+      "collectedFrom": [
+        {
+          "sourceId": "manual",
+          "mode": "manual-owner-supplied",
+          "snapshotSha256": "da8d7fcfb63d1250048e7f6b579cb3248d6bc28f116474af6b396c723fde004e",
+          "repository": "CoderLim/awesome-ai-image-prompts",
+          "ref": "main",
+          "path": "data/media/manual/photo-pastel-crayon-doodle-split-poster.png",
+          "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/photo-pastel-crayon-doodle-split-poster.png",
+          "collectedAt": "2026-12-10T14:29:46.913Z"
+        }
+      ]
+    },
+    "rights": {
+      "prompt": "unknown",
+      "media": "unknown"
+    },
+    "sourceMeta": {
+      "model": "ChatGPT Image",
+      "textReview": "complete",
+      "visualReview": "pending",
+      "pairing": "owner-supplied-output",
+      "imageVerification": "Actual ChatGPT-generated lotus root salad split poster. Original PNG transferred via Adobe; SHA-256 verified. Public HTTP unchecked until published.",
+      "review": {
+        "qualityStatus": "recommended",
+        "classificationConfidence": "high",
+        "classificationMethod": "owner-directed-import",
+        "inputMode": "reference-to-image",
+        "category": "posters"
+      },
+      "publicationReview": {
+        "reviewer": "Owner-directed direct import",
+        "duplicate": {
+          "status": "cleared",
+          "evidence": "Exact normalized prompt and ID checked against 2177 records. Distinctive crayon-style and equal-height phrases found no equivalent template; existing landmark vector split poster has a materially different illustration style and subject scope."
+        }
+      }
+    }
   }
 ]

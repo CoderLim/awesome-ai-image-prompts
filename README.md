@@ -1,8 +1,8 @@
 # Awesome AI Image Prompts
 
-![Prompts](https://img.shields.io/badge/prompts-1728-blue)
+![Prompts](https://img.shields.io/badge/prompts-1729-blue)
 
-A curated, model-independent collection of 1728 AI image prompts with visual examples for image generation and photo editing. Explore creative prompts for portraits, illustrations, product photography, posters, character design, and reference-image transformations. Browse categories, copy full prompts, and discover original creators and sources.
+A curated, model-independent collection of 1729 AI image prompts with visual examples for image generation and photo editing. Explore creative prompts for portraits, illustrations, product photography, posters, character design, and reference-image transformations. Browse categories, copy full prompts, and discover original creators and sources.
 
 **[Try AI Photo Editor](https://getaiphotoeditor.com/?utm_source=github&utm_medium=repository&utm_campaign=awesome-ai-image-prompts)** · [中文](README.zh-CN.md) · [Browse prompts](#browse-by-category) · [Sources](SOURCES.md) · [Contributing](CONTRIBUTING.md)
 
@@ -94,7 +94,7 @@ A curated, model-independent collection of 1728 AI image prompts with visual exa
 - [portraits](reference/portraits.md) (53)
 - [illustrations](reference/illustrations.md) (22)
 - [products](reference/products.md) (4)
-- [posters](reference/posters.md) (32)
+- [posters](reference/posters.md) (33)
 - [characters](reference/characters.md) (21)
 - [architecture](reference/architecture.md) (1)
 - [infographics](reference/infographics.md) (2)

@@ -1,8 +1,8 @@
 # AI 图片生成与编辑提示词
 
-![Prompts](https://img.shields.io/badge/prompts-1728-blue)
+![Prompts](https://img.shields.io/badge/prompts-1729-blue)
 
-一个不局限于单一模型的 AI 图片提示词精选库，收录 1728 个可浏览案例，涵盖图片生成、照片编辑、人像、插画、产品摄影、海报、角色设计及参考图创作。通过原始示例图浏览案例、复制完整提示词，并查看创作者及来源。
+一个不局限于单一模型的 AI 图片提示词精选库，收录 1729 个可浏览案例，涵盖图片生成、照片编辑、人像、插画、产品摄影、海报、角色设计及参考图创作。通过原始示例图浏览案例、复制完整提示词，并查看创作者及来源。
 
 **[在线体验 AI Photo Editor](https://getaiphotoeditor.com/?utm_source=github&utm_medium=repository&utm_campaign=awesome-ai-image-prompts)** · [English](README.md) · [分类浏览](#分类浏览) · [来源](SOURCES.md) · [贡献指南](CONTRIBUTING.md)
 
@@ -94,7 +94,7 @@
 - [portraits](reference/portraits.md) (53)
 - [illustrations](reference/illustrations.md) (22)
 - [products](reference/products.md) (4)
-- [posters](reference/posters.md) (32)
+- [posters](reference/posters.md) (33)
 - [characters](reference/characters.md) (21)
 - [architecture](reference/architecture.md) (1)
 - [infographics](reference/infographics.md) (2)
