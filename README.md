@@ -6,6 +6,8 @@ A curated, model-independent collection of 1729 AI image prompts with visual exa
 
 **[Try AI Photo Editor](https://getaiphotoeditor.com/?utm_source=github&utm_medium=repository&utm_campaign=awesome-ai-image-prompts)** · [中文](README.zh-CN.md) · [Browse prompts](#browse-by-category) · [Sources](SOURCES.md) · [Contributing](CONTRIBUTING.md)
 
+Related project: [Awesome Nano Banana 3 Prompts](https://github.com/CoderLim/awesome-nano-banana-3-prompts) — prompts and examples to explore with Nano Banana 3.
+
 > Examples come from original sources and owner-supplied cases, not independent reproduction of every prompt. Results may vary between image models. Image Generation also includes cases whose input requirements are not yet confirmed; Reference Image Generation includes image editing and reference-based creation.
 
 ## Featured Prompts
