@@ -6,6 +6,8 @@
 
 **[在线体验 AI Photo Editor](https://getaiphotoeditor.com/?utm_source=github&utm_medium=repository&utm_campaign=awesome-ai-image-prompts)** · [English](README.md) · [分类浏览](#分类浏览) · [来源](SOURCES.md) · [贡献指南](CONTRIBUTING.md)
 
+相关项目：[Awesome Nano Banana 3 Prompts](https://github.com/CoderLim/awesome-nano-banana-3-prompts) — 可用于探索 Nano Banana 3 的提示词和案例。
+
 > 示例图来自原始来源及项目维护者提供的案例，并非每个提示词均经过独立复现。不同模型的生成效果可能不同。普通图片生成暂含输入要求待确认的案例；参考图生成包含图片编辑与基于参考图的创作。
 
 ## 精选提示词
