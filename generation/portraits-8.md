@@ -1,331 +1,331 @@
 # portraits
 
-[← Home](../README.md) · Page 8 / 33
+[← Home](../README.md) · Page 8 / 30
 
-[1](portraits.md) · [2](portraits-2.md) · [3](portraits-3.md) · [4](portraits-4.md) · [5](portraits-5.md) · [6](portraits-6.md) · [7](portraits-7.md) · **8** · [9](portraits-9.md) · [10](portraits-10.md) · [11](portraits-11.md) · [12](portraits-12.md) · [13](portraits-13.md) · [14](portraits-14.md) · [15](portraits-15.md) · [16](portraits-16.md) · [17](portraits-17.md) · [18](portraits-18.md) · [19](portraits-19.md) · [20](portraits-20.md) · [21](portraits-21.md) · [22](portraits-22.md) · [23](portraits-23.md) · [24](portraits-24.md) · [25](portraits-25.md) · [26](portraits-26.md) · [27](portraits-27.md) · [28](portraits-28.md) · [29](portraits-29.md) · [30](portraits-30.md) · [31](portraits-31.md) · [32](portraits-32.md) · [33](portraits-33.md)
+[1](portraits.md) · [2](portraits-2.md) · [3](portraits-3.md) · [4](portraits-4.md) · [5](portraits-5.md) · [6](portraits-6.md) · [7](portraits-7.md) · **8** · [9](portraits-9.md) · [10](portraits-10.md) · [11](portraits-11.md) · [12](portraits-12.md) · [13](portraits-13.md) · [14](portraits-14.md) · [15](portraits-15.md) · [16](portraits-16.md) · [17](portraits-17.md) · [18](portraits-18.md) · [19](portraits-19.md) · [20](portraits-20.md) · [21](portraits-21.md) · [22](portraits-22.md) · [23](portraits-23.md) · [24](portraits-24.md) · [25](portraits-25.md) · [26](portraits-26.md) · [27](portraits-27.md) · [28](portraits-28.md) · [29](portraits-29.md) · [30](portraits-30.md)
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
-<a id="prompthero-4a4f641f974"></a>
+<a id="prompthero-7ff1b7cb2a1"></a>
 
-## Girl in dystopic clothing
+## A highly detailed, photorealistic, cinematic verti\.\.\.
 
-<a href="https://cdn.prompthero.com/4ooowx11qrl68nyxklbxar8n0uyb-stable-diffusion-15-girl-in-dystopic-clothing.png"><img src="https://cdn.prompthero.com/4ooowx11qrl68nyxklbxar8n0uyb-stable-diffusion-15-girl-in-dystopic-clothing.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-A upper body Portrait of a young woman, skinny, abs, flat chest, small breasts, dirty, tattoo,scratches, wearing Apparel made from recycled materials found in wastelands . Inside an oppressive government building, sterile white fluorescent lights cast harsh shadows on cold concrete walls adorned with propaganda posters., realistic, photo-realistic, 8k, highly detailed, full length frame, High detail RAW color art, diffused soft lighting, shallow depth of field, sharp focus, hyperrealism, cinematic lighting <lora:PostApocalypticV1:0.8>
-```
-
-By [@AkiraS](https://prompthero.com/prompt/4a4f641f974-stable-diffusion-15-girl-in-dystopic-clothing)
-
----
-
-<a id="prompthero-4a40a5b8210"></a>
-
-## A beautiful woman, slender, tribal meets bohemian,\.\.\.
-
-<a href="https://cdn.prompthero.com/ncqtxskdwcrkmczzieb9oivdwv4v-stable-diffusion-xl-base-09-a-beautiful-woman-slender-tribal-meets-bohemian-tattoos-piercing-bohemian-jewelry-modern-textured-peeling-wall-in-background-graphite-raw-gritty.png"><img src="https://cdn.prompthero.com/ncqtxskdwcrkmczzieb9oivdwv4v-stable-diffusion-xl-base-09-a-beautiful-woman-slender-tribal-meets-bohemian-tattoos-piercing-bohemian-jewelry-modern-textured-peeling-wall-in-background-graphite-raw-gritty.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/guh4uhe8x4g86qclfvqkbyx16w-hero-10-a-highly-detailed-photorealistic-cinematic-vertical-medium-close-up-shot-of-a-stunning-young-east-asian-woman-captured-with-a.jpeg"><img src="https://cdn.prompthero.com/guh4uhe8x4g86qclfvqkbyx16w-hero-10-a-highly-detailed-photorealistic-cinematic-vertical-medium-close-up-shot-of-a-stunning-young-east-asian-woman-captured-with-a.jpeg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-A beautiful woman, slender, tribal meets bohemian, tattoos, piercing, bohemian jewelry, modern, textured peeling wall in background, graphite, raw, gritty, dirty, mix of colors & materials, intricate, detailed, fashion photography
+A highly detailed, photorealistic, cinematic vertical medium-close-up shot of a stunning young east asian woman captured with a raw, vintage 35mm flash-photography aesthetic in a dark, intimate setting. Shot Angle & Pose: The image is captured from a slightly high-angle, close-up perspective, giving it the intimate, spontaneous feel of a candid snapshot or selfie. She leans forward playfully, pushing her right shoulder slightly inward. She tilts her head up and to the side, gazing directly into the lens with a sultry, confident, and magnetic expression. Her lips are softly parted in a relaxed, subtle smile. Subject Appearance: She has a flawless, glowing, sun-kissed olive complexion rendered with a realistic, slightly dewy skin texture. Her dark hair is styled in wild, voluminous, messy curls, with loose, textured strands carelessly falling across her forehead and partially obscuring her right eye. Her facial features are striking and naturally glamorous, featuring expressive dark eyes, natural eyebrows, and very glossy, plump lips. Character Figure: She possesses a slender, graceful, and highly feminine figure. Her dynamic, leaning posture dramatically highlights her smooth bare shoulders, elegant collarbones, and deep, prominent cleavage, creating a striking and sensuous silhouette. Outfit Details: She is wearing a simple, alluring, light cream or pale beige camisole: Top: A thin, lightweight slip-style tank top with delicate spaghetti straps. It features a deep, plunging neckline with subtle gathered ruching at the center of the bust, clinging softly to her curves with visible fabric folds. Bottoms: Not visible in the frame. Accessories: She is wearing large, ornate, textured gold hoop earrings that catch the bright light of the flash. Setting & Lighting: Setting: A dark, moody, and indistinct background, suggesting a nighttime interior, possibly the inside of a car or a dimly lit party space. The background is heavily engulfed in deep, grainy shadows with vague, reflective surfaces hinting at windows or mirrors. Lighting: The scene is completely defined by intense, harsh, direct on-camera flash lighting typical of vintage point-and-shoot or disposable cameras. The flash brilliantly illuminates her face and chest, creating high-contrast specular highlights on her glowing skin. The image features a distinct retro analog film color grade with a warm, slightly greenish-yellow tint. A prominent, vibrant orange and red horizontal lens flare or light leak streaks across the right side of the frame, perfectly capturing a nostalgic, raw, and gritty snapshot aesthetic. 8k resolution, raw photo aesthetic, vintage 35mm disposable camera style, sharp focus on the subject, high-fidelity texture rendering, harsh high-contrast flash lighting, prominent lens flare, retro warm-green color grading, gritty yet glamorous cinematic composition.
 ```
 
-[Source](https://prompthero.com/prompt/4a40a5b8210-stable-diffusion-xl-base-09-a-beautiful-woman-slender-tribal-meets-bohemian-tattoos-piercing-bohemian-jewelry-modern-textured-peeling-wall-in-background-graphite-raw-gritty)
+[Source](https://prompthero.com/prompt/7ff1b7cb2a1-hero-10-a-highly-detailed-photorealistic-cinematic-vertical-medium-close-up-shot-of-a-stunning-young-east-asian-woman-captured-with-a)
 
 ---
 
-<a id="prompthero-4a86a2cac23"></a>
+<a id="prompthero-8a5452175cd"></a>
 
-## More than me\.
+## raw photo captured with Leica M11, wide open apert\.\.\.
 
-<a href="https://cdn.prompthero.com/65e0pxi6w3p7um4kwjnzlvf83kp0-midjourney-52-more-than-me.png"><img src="https://cdn.prompthero.com/65e0pxi6w3p7um4kwjnzlvf83kp0-midjourney-52-more-than-me.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/zl5xilz6q468zywkcqq6anf99b-z-image-raw-photo-captured-with-leica-m11-wide-open-aperture-low-key-lighting-high-contrast-iso-64-with-a-50mm-noctilux.png"><img src="https://cdn.prompthero.com/zl5xilz6q468zywkcqq6anf99b-z-image-raw-photo-captured-with-leica-m11-wide-open-aperture-low-key-lighting-high-contrast-iso-64-with-a-50mm-noctilux.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-a woman in a skirt and dress is standing in a dark room, in the style of translucent resin waves, technological symmetry, thin steel forms, intricate patterning, detailed costumes, ricoh gr iii, figura serpentinata --ar 125:156 --s 750 --v 5.2 --style raw
+raw photo captured with Leica M11, wide open aperture, low key lighting, high contrast, ISO 64, with a 50mm Noctilux-M f/0.95 lens. Cinematic realistic photo of a vibrant JDM-style tuned car with bold widebody kit, aggressive stance and lowered suspension parked directly in the chaotic heart of a professional motorsport pit lane during an intense mid-race pit stop. The car features colorful vinyl wraps and edgy modifications, surrounded by tire stacks, air guns, fuel rigs, rushing crew members in fireproof suits, timing screens and metallic pit wall structures, conveying raw urgency and high-octane adrenaline. Beside the car, Elegant sensual pose, standing in front of a mirror. She is running one hand through her hair while the other traces her collarbone. Soft, glowing skin, wearing an elegant slip dress that clings to her figure. Dimly lit room with warm ambient light. a young woman with long braided black hair and pale cream skin tone, her back mostly turned to the viewer while she looks back over her shoulder directly at the camera with intense eye contact. She wears only a luxurious damask silk sweater in Silver and Deep Plum tones pulled high up her body, paired with extremely tight Royal Purple leather shorts that cling aggressively to her curvy hips and round ass, the glossy Deep Burgundy leather riding high and accentuating every curve of her lower body as the main focal point. The frenetic racing environment dramatically frames her figure, creating a powerful contrast between the raw industrial chaos of the pit lane and her smooth, exposed skin. Surface micro-textures include individual pores showing sebaceous secretions, fine dust particles from internal refraction physics, subtle film grain and realistic skin imperfections. The luxurious damask silk sweater and glossy tight white leather shorts have authentic sheen and texture, highlighting elegant facial features like high cheekbones; prominent wrinkles around eyes and subtle sweat on her skin add depth and realism. Lighting follows dual-source Chiaroscuro: harsh artificial pit lighting from above and sides creates strong contrast within deep shadows, while natural daylight mixed with overcast sky from the open pit lane provides a softer highlight for additional detail; glistening highlights define each feature as well-defined muscles curve elegantly in both busts with subtle blush and luminous skin tones. Atmospheric physics incorporate Mie scattering due to sub-micron particulate load of tire smoke, fuel vapors and dust, simulating high-extinction-coefficient medium trapped within micro-fractures, with realistic volumetric haze and floating particles throughout the busy pit lane. Rich industrial and metallic tones mixed with vibrant JDM car colors provide a high-energy, adrenaline-filled backdrop.
 ```
 
-By [@jefharris](https://prompthero.com/prompt/4a86a2cac23-midjourney-52-more-than-me)
+[Source](https://prompthero.com/prompt/8a5452175cd-z-image-raw-photo-captured-with-leica-m11-wide-open-aperture-low-key-lighting-high-contrast-iso-64-with-a-50mm-noctilux)
 
 ---
 
-<a id="prompthero-4b6d93ba51b"></a>
+<a id="prompthero-8b2f5d1c7dd"></a>
 
-## A woman stands in a serene lake, her back to the v\.\.\.
+## Two men with the aura of wealthy cartel leaders, d\.\.\.
 
-<a href="https://cdn.prompthero.com/2mxkn1upvdjdga7icf6ts6dlekvc-google-imagen-imagen-4-a-woman-stands-in-a-serene-lake-her-back-to-the-viewer-looking-over-her-shoulder-with-light-blue-eyes.jpg"><img src="https://cdn.prompthero.com/2mxkn1upvdjdga7icf6ts6dlekvc-google-imagen-imagen-4-a-woman-stands-in-a-serene-lake-her-back-to-the-viewer-looking-over-her-shoulder-with-light-blue-eyes.jpg" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/k8lgzex1yjlwuw66xzcldmwnoo1n-flux-flux-11-pro-ultra-two-men-with-the-aura-of-wealthy-cartel-leaders-dressed-in-exclusive-streetwear-the-jaguar-headed-man-wears-a-snakeskin.jpg"><img src="https://cdn.prompthero.com/k8lgzex1yjlwuw66xzcldmwnoo1n-flux-flux-11-pro-ultra-two-men-with-the-aura-of-wealthy-cartel-leaders-dressed-in-exclusive-streetwear-the-jaguar-headed-man-wears-a-snakeskin.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-A woman stands in a serene lake, her back to the viewer, looking over her shoulder with light blue eyes that shimmer with allure. Her hand gently touches her face, conveying a mix of vulnerability and confidence. The clear sky reflects the calm water, creating a tranquil, almost ethereal atmosphere. The scene is bathed in soft, diffused sunlight, casting a gentle glow on her skin. The background is a lush, natural landscape with tall trees framing the lake, enhancing the sense of isolation and intimacy.
+Two men with the aura of wealthy cartel leaders, dressed in exclusive streetwear. The jaguar-headed man wears a snakeskin Gucci bomber jacket over a Balmain hoodie with ripped designer jeans, while his partner rocks an Amiri skull t-shirt, Yeezy sneakers, and a Cuban link chain. They stand beside a lowrider Cadillac under neon streetlights in a Mexican city, radiating power and style.
 ```
 
-[Source](https://prompthero.com/prompt/4b6d93ba51b-google-imagen-imagen-4-a-woman-stands-in-a-serene-lake-her-back-to-the-viewer-looking-over-her-shoulder-with-light-blue-eyes)
+[Source](https://prompthero.com/prompt/8b2f5d1c7dd-flux-flux-11-pro-ultra-two-men-with-the-aura-of-wealthy-cartel-leaders-dressed-in-exclusive-streetwear-the-jaguar-headed-man-wears-a-snakeskin)
 
 ---
 
-<a id="prompthero-4b34fe57d39"></a>
+<a id="prompthero-8b2026bd28e"></a>
 
-## Create a photorealistic interpretation of a fit ad\.\.\.
+## a woman with white hair wearing a tight black jack\.\.\.
 
-<a href="https://cdn.prompthero.com/mkin9io2fdn49crq3rh1slscf4-grok-image-grok-imagine-image-create-a-photorealistic-interpretation-of-a-fit-adult-woman-standing-in-a-lush-tropical-setting-she-is-wearing-a-bright.jpeg"><img src="https://cdn.prompthero.com/mkin9io2fdn49crq3rh1slscf4-grok-image-grok-imagine-image-create-a-photorealistic-interpretation-of-a-fit-adult-woman-standing-in-a-lush-tropical-setting-she-is-wearing-a-bright.jpeg" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/loqobr73ikydp8eshfxams8lr0pk-midjourney-6-a-woman-with-white-hair-wearing-a-tight-black-jacket-and-a-hat-in-the-style-of-mashup-of-styles.png"><img src="https://cdn.prompthero.com/loqobr73ikydp8eshfxams8lr0pk-midjourney-6-a-woman-with-white-hair-wearing-a-tight-black-jacket-and-a-hat-in-the-style-of-mashup-of-styles.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-Create a photorealistic interpretation of a fit adult woman standing in a lush tropical setting. She is wearing a bright blue halter-neck top paired with a delicate white lace skirt, her hair styled in loose waves pulled back into a low ponytail. Her hand gently rests against the fabric of her top as she looks over her shoulder with a serene expression. The background features vibrant green foliage and distant hills bathed in natural light, suggesting an outdoor setting during golden hour. The image is captured at waist level, focusing on the subject while softly blurring the background to emphasize depth. The lighting is soft and diffused, likely from a combination of direct sunlight and indirect bounce light off nearby trees, creating gentle shadows that enhance texture and realism in both her attire and the surrounding environment.
+a woman with white hair wearing a tight black jacket and a hat, in the style of mashup of styles, light gray and light bronze, edgy, soft-focus technique, dark white and dark cyan, soft edges, eye-catching --ar 36:53 --stylize 750 --v 6
 ```
 
-[Source](https://prompthero.com/prompt/4b34fe57d39-grok-image-grok-imagine-image-create-a-photorealistic-interpretation-of-a-fit-adult-woman-standing-in-a-lush-tropical-setting-she-is-wearing-a-bright)
+By [@NorthmoorAI](https://prompthero.com/prompt/8b2026bd28e-midjourney-6-a-woman-with-white-hair-wearing-a-tight-black-jacket-and-a-hat-in-the-style-of-mashup-of-styles)
 
 ---
 
-<a id="prompthero-4c22a6e0fbb"></a>
+<a id="prompthero-8ba4416e0e9"></a>
 
-## \(masterpiece\), \(best quality\), \(ultra detailed\),\(d\.\.\.
+## fashion editorial style beautiful Asian woman, lon\.\.\.
 
-<a href="https://cdn.prompthero.com/u5bf4p8unikx8zhge9kdr2nbzvqe-deliberate-v2-masterpiece-best-quality-ultra-detaileddisheveled-hairillustration-1girl-fashionable-clothing-standingfashion-modellooking-at-viewer-interview-simple-backgroundbeautifuldetailedeyesdelicate-beautiful-facefloatinghigh-saturationcolorful-splashesshiningfocus.png"><img src="https://cdn.prompthero.com/u5bf4p8unikx8zhge9kdr2nbzvqe-deliberate-v2-masterpiece-best-quality-ultra-detaileddisheveled-hairillustration-1girl-fashionable-clothing-standingfashion-modellooking-at-viewer-interview-simple-backgroundbeautifuldetailedeyesdelicate-beautiful-facefloatinghigh-saturationcolorful-splashesshiningfocus.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/3vj0g7e5pguvbza3cf1s526v75n7-juggernaut-xl-v9-rundiffusionphoto-2-fashion-editorial-style-beautiful-asian-woman-long-black-hair-with-bangs-dark-eyes-full-lips-light-makeup-wearing-a-intricately.png"><img src="https://cdn.prompthero.com/3vj0g7e5pguvbza3cf1s526v75n7-juggernaut-xl-v9-rundiffusionphoto-2-fashion-editorial-style-beautiful-asian-woman-long-black-hair-with-bangs-dark-eyes-full-lips-light-makeup-wearing-a-intricately.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-(masterpiece), (best quality), (ultra detailed),(disheveled hair),(illustration), (1girl), (Fashionable clothing), standing,Fashion model,looking at viewer, (interview), (simple background),beautifuldetailedeyes,delicate beautiful face,Floating,(high saturation),(colorful splashes),(shining),focus on face,paintbynumbers
+fashion editorial style beautiful Asian woman, long black hair with bangs, dark eyes, full lips, light makeup, wearing a intricately detailed white blouse, white beret hat, burnt-orange skirt, white boots, sitting on large rock in a park, vivid autumn colors, leaves covering the ground, dismal day, overcast, depth of field . high fashion, trendy, stylish, editorial, magazine style, professional, highly detailed
 ```
 
-By [@heeyrina](https://prompthero.com/prompt/4c22a6e0fbb-deliberate-v2-masterpiece-best-quality-ultra-detaileddisheveled-hairillustration-1girl-fashionable-clothing-standingfashion-modellooking-at-viewer-interview-simple-backgroundbeautifuldetailedeyesdelicate-beautiful-facefloatinghigh-saturationcolorful-splashesshiningfocus)
+[Source](https://prompthero.com/prompt/8ba4416e0e9-juggernaut-xl-v9-rundiffusionphoto-2-fashion-editorial-style-beautiful-asian-woman-long-black-hair-with-bangs-dark-eyes-full-lips-light-makeup-wearing-a-intricately)
 
 ---
 
-<a id="prompthero-4ce7e61d238"></a>
+<a id="prompthero-8bebf65b0dc"></a>
 
-## digital art, close-up portrait of a female figure,\.\.\.
+## a close up of a woman with a blue eye shadow on he\.\.\.
 
-<a href="https://cdn.prompthero.com/d70wze42wg1lrom88wtotzh1n450-midjourney-6-digital-art-close-up-portrait-of-a-female-figure-digital-flat-color-straight-on-view-focus-on-the-upper-body.png"><img src="https://cdn.prompthero.com/d70wze42wg1lrom88wtotzh1n450-midjourney-6-digital-art-close-up-portrait-of-a-female-figure-digital-flat-color-straight-on-view-focus-on-the-upper-body.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/fz6s5ztl647c65mixlkmiuliu4cz-midjourney-6-a-close-up-of-a-woman-with-a-blue-eye-shadow-on-her-face-official-dior-editorial-trending-on-pintrest.png"><img src="https://cdn.prompthero.com/fz6s5ztl647c65mixlkmiuliu4cz-midjourney-6-a-close-up-of-a-woman-with-a-blue-eye-shadow-on-her-face-official-dior-editorial-trending-on-pintrest.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-digital art, close-up portrait of a female figure, digital flat color, straight on view, focus on the upper body and face, dark color hoodie, figure is depicted with a abstract whirl, neon colored streaks flowing from the head, simplistic with a plain, dark background to enhance subject visibility, brightly colored with contrasting shadows to emphasize the colorful streaks, minimal facial features with an emphasis on the abstract design, sharp contrast between the subject and background --ar 9:16 --style raw --niji 6
+a close up of a woman with a blue eye shadow on her face, official dior editorial, trending on pintrest, very smoky, dreamy, stunning gradient colours, transforming into werewolf, aesthetic!!!!!!!!!!, closed-eyes, pretty oval face, inspired by Muqi, trending on tumblr, no spot over right eye --ar 3:5 --stylize 750 --v 6.0 --style raw
 ```
 
-By [@Grayve](https://prompthero.com/prompt/4ce7e61d238-midjourney-6-digital-art-close-up-portrait-of-a-female-figure-digital-flat-color-straight-on-view-focus-on-the-upper-body)
+[Source](https://prompthero.com/prompt/8bebf65b0dc-midjourney-6-a-close-up-of-a-woman-with-a-blue-eye-shadow-on-her-face-official-dior-editorial-trending-on-pintrest)
 
 ---
 
-<a id="prompthero-4d2a1cf2c51"></a>
+<a id="prompthero-8c1b0191856"></a>
 
-## A cinematic close-up of a Mongolian woman in tradi\.\.\.
+## Super-realistic, photo realism, mesmerizing and vi\.\.\.
 
-<a href="https://cdn.prompthero.com/ajqtsv3i87nqyue93zk8enwhn3p3-majicmix-realistic-v7-mongolian-a-cinematic-close-up-of-a-mongolian-woman-in-traditional-attire-captured-at-golden-hour-with-warm-soft-lighting-the.png"><img src="https://cdn.prompthero.com/ajqtsv3i87nqyue93zk8enwhn3p3-majicmix-realistic-v7-mongolian-a-cinematic-close-up-of-a-mongolian-woman-in-traditional-attire-captured-at-golden-hour-with-warm-soft-lighting-the.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/bk4cef7x8pee95856ksznbemhmbb-flux-flux-11-pro-super-realistic-photo-realism-mesmerizing-and-vivid-colours-depicting-a-dragonfly-delicately-perched-on-a-juicy-strawberry-and-strawberry-flowers.jpg"><img src="https://cdn.prompthero.com/bk4cef7x8pee95856ksznbemhmbb-flux-flux-11-pro-super-realistic-photo-realism-mesmerizing-and-vivid-colours-depicting-a-dragonfly-delicately-perched-on-a-juicy-strawberry-and-strawberry-flowers.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-A cinematic close-up of a Mongolian woman in traditional attire, captured at golden hour with warm, soft lighting. The shot focuses on her expressive almond-shaped dark eyes and high cheekbones, framed by long, jet-black hair styled in intricate braids adorned with silver and turquoise ornaments. Her deel (traditional Mongolian dress) is vividly detailed, showcasing red and gold embroidery with fur accents at the collar and cuffs. The background is artistically blurred (bokeh effect), hinting at the vast Mongolian steppe and softly glowing yurts under the warm hues of a setting sun, emphasizing the depth and emotion of the scene.
+Super-realistic, photo realism, mesmerizing and vivid colours depicting a dragonfly delicately perched on a juicy strawberry and strawberry flowers setting in small natural pond, surrounded by reflective dew drops. The dragonfly's wings and eyes are intricately detailed, The background is a serene, verdant paradise filled with flora and bokeh effects, The interplay of light and shadow enhances the depth and dimension of this enchanting scene
 ```
 
-[Source](https://prompthero.com/prompt/4d2a1cf2c51-majicmix-realistic-v7-mongolian-a-cinematic-close-up-of-a-mongolian-woman-in-traditional-attire-captured-at-golden-hour-with-warm-soft-lighting-the)
+[Source](https://prompthero.com/prompt/8c1b0191856-flux-flux-11-pro-super-realistic-photo-realism-mesmerizing-and-vivid-colours-depicting-a-dragonfly-delicately-perched-on-a-juicy-strawberry-and-strawberry-flowers)
 
 ---
 
-<a id="prompthero-4d6ea2ce1e4"></a>
+<a id="prompthero-8c689fb42d8"></a>
 
-## Lady in Red
+## Realistic fashion model
 
-<a href="https://cdn.prompthero.com/z6rik4011d2iis77wgqfbtb2hl6j-stable-diffusion-15-lady-in-red.png"><img src="https://cdn.prompthero.com/z6rik4011d2iis77wgqfbtb2hl6j-stable-diffusion-15-lady-in-red.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/cu8lubvbefdma273w98z0xdhq8oc-realistic-vision-v20-v20-realistic-fashion-model.png"><img src="https://cdn.prompthero.com/cu8lubvbefdma273w98z0xdhq8oc-realistic-vision-v20-v20-realistic-fashion-model.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-An stunning beautiful young woman aged mid-20's with short fashionable blonde hair, 😍 with medium breasts and pale blue eyes, Beautiful "Barbie" style, immaculate body , elegant, wearing a tight shiny red dress, black satin mini-skirt outfit, black thigh high commando style boots , glossy red lips and fingernails, posing for a picture next to a beautiful field of red poppies, 3d-rendering highly detailed quality and background , <lora:add_detail:1>, 16k, UHD, HDR,(Masterpiece:1.5), (best quality:1.5)
+Super-Realistic potrait of Nataliya Aleksandrov standing at photoshoot location, worn a detailed texture chic casual outfit,Cinematic lighting,accent lighting,35mm lens, beautiful
 ```
 
-By [@ScArecrow23](https://prompthero.com/prompt/4d6ea2ce1e4-stable-diffusion-15-lady-in-red)
+[Source](https://prompthero.com/prompt/8c689fb42d8-realistic-vision-v20-v20-realistic-fashion-model)
 
 ---
 
-<a id="prompthero-4da0dd6781f"></a>
+<a id="prompthero-8cad65d3141"></a>
 
-## a portrait photo of a Brazilain supermodel, photor\.\.\.
+## masterpiece, highest quality, solo focus, \(perfect\.\.\.
 
-<a href="https://cdn.prompthero.com/oj43xnjm21fyrl5hn0agkwlsf083-midjourney-6-a-portrait-photo-of-a-brazilain-supermodel-photorealistic-beach-full-body-optimal-photography-natural-lighting-ar-12.png"><img src="https://cdn.prompthero.com/oj43xnjm21fyrl5hn0agkwlsf083-midjourney-6-a-portrait-photo-of-a-brazilain-supermodel-photorealistic-beach-full-body-optimal-photography-natural-lighting-ar-12.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/ymlw52ppvm4gru0jiqfbn68cncpi-realistic-vision-v20-v20-masterpiece-highest-quality-solo-focus-perfect-face11-high-detail11-romantic-15-long-white-hair13-novel-cover-delicate-legs-1-delicate.png"><img src="https://cdn.prompthero.com/ymlw52ppvm4gru0jiqfbn68cncpi-realistic-vision-v20-v20-masterpiece-highest-quality-solo-focus-perfect-face11-high-detail11-romantic-15-long-white-hair13-novel-cover-delicate-legs-1-delicate.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-a portrait photo of a Brazilain supermodel, photorealistic, beach, full body, optimal photography, natural lighting --ar 1:2
+masterpiece, highest quality, solo focus, (perfect face:1.1) , (high detail:1.1), (romantic, 1.5), (long White hair:1.3) novel cover, delicate legs, 1 delicate woman, Wearing a beautiful white Victorian dress:1.3, gold jewelry:1.3, long White hair:1.3, holding a music box 1.2), (In a beautiful palace, daytime, bright light:1.3), young Women, longing posture, hyper detailed, digital art, studio quality, smooth render, unreal engine 5 render, octane render, 8K, Girl with European and Korean features
 ```
 
-By [@NorthmoorAI](https://prompthero.com/prompt/4da0dd6781f-midjourney-6-a-portrait-photo-of-a-brazilain-supermodel-photorealistic-beach-full-body-optimal-photography-natural-lighting-ar-12)
+By [@heeyrina](https://prompthero.com/prompt/8cad65d3141-realistic-vision-v20-v20-masterpiece-highest-quality-solo-focus-perfect-face11-high-detail11-romantic-15-long-white-hair13-novel-cover-delicate-legs-1-delicate)
 
 ---
 
-<a id="prompthero-4e085fd13f2"></a>
+<a id="prompthero-8d4dd7e5dd3"></a>
 
-## a woman dressed as a clown with red hair, in the s\.\.\.
+## Movie quality Side view Action scene: Amidst the t\.\.\.
 
-<a href="https://cdn.prompthero.com/se2y4kn16kwigz19fd1qce67e1ub-midjourney-52-a-woman-dressed-as-a-clown-with-red-hair-in-the-style-of-magical-girl-colorful-moebius-light-yellow-and.png"><img src="https://cdn.prompthero.com/se2y4kn16kwigz19fd1qce67e1ub-midjourney-52-a-woman-dressed-as-a-clown-with-red-hair-in-the-style-of-magical-girl-colorful-moebius-light-yellow-and.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/ooo4k3f86gxtsihm71g50vbwyq75-flux-flux-11-pro-ultra-movie-quality-side-view-action-scene-amidst-the-tempestuous-caribbean-sea-a-beautiful-but-fierce-and-determined-female-caribbean-pirate.jpg"><img src="https://cdn.prompthero.com/ooo4k3f86gxtsihm71g50vbwyq75-flux-flux-11-pro-ultra-movie-quality-side-view-action-scene-amidst-the-tempestuous-caribbean-sea-a-beautiful-but-fierce-and-determined-female-caribbean-pirate.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-a woman dressed as a clown with red hair, in the style of magical girl, colorful moebius, light yellow and dark crimson, pencilsteampunk, kintsukuroi, loose and fluid, stylish costume design --ar 68:128 --stylize 750 --v 5.2
+Movie quality Side view Action scene: Amidst the tempestuous Caribbean sea, a beautiful but fierce and determined female caribbean pirate captain with tattoos, dressed as Jack Sparrow, stands atop the swaying mast of a Spanish pirate ship. Her dark eyes blaze with resolve as she leaps into the salty air, both hands grasping the hilt of her saber thrusting her saber into the Kraken monster Below her, the monstrous Kraken—a tangle of writhing tentacles—rears up from the depths, its malevolence aimed squarely at her vessel. But she is undeterred. With a battle cry on her lips, she descends in a horizontal pose, ready to plunge her blade into the head of the ancient sea beast. illuminated by lightning flashes, leaps from the high mast onto the Kraken—a tempest of fury and steel. the shot is a hyper-realistic photo highly detailed
 ```
 
-By [@NorthmoorAI](https://prompthero.com/prompt/4e085fd13f2-midjourney-52-a-woman-dressed-as-a-clown-with-red-hair-in-the-style-of-magical-girl-colorful-moebius-light-yellow-and)
+[Source](https://prompthero.com/prompt/8d4dd7e5dd3-flux-flux-11-pro-ultra-movie-quality-side-view-action-scene-amidst-the-tempestuous-caribbean-sea-a-beautiful-but-fierce-and-determined-female-caribbean-pirate)
 
 ---
 
-<a id="prompthero-4edf1851b11"></a>
+<a id="prompthero-8db6cdbfa3f"></a>
 
-## Full body view of Hyper realistic full body view o\.\.\.
+## complex 3d render ultra detailed of a beautiful po\.\.\.
 
-<a href="https://cdn.prompthero.com/qmvk6mxjh40s19li3zz1azgd8u2e-flux-flux-11-pro-full-body-view-of-hyper-realistic-full-body-view-of-beautiful-20yo-nun-long-legs-very-big-breast-wide-hips.jpg"><img src="https://cdn.prompthero.com/qmvk6mxjh40s19li3zz1azgd8u2e-flux-flux-11-pro-full-body-view-of-hyper-realistic-full-body-view-of-beautiful-20yo-nun-long-legs-very-big-breast-wide-hips.jpg" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/v1_e8b229a2e7491e8a687dbe6d80-stable-diffusion-35-large-complex-3d-render-ultra-detailed-of-a-beautiful-porcelain-profile-woman-andriod-facecyborg-robotic-parts-150-mm-beautiful-studio-soft.jpeg"><img src="https://cdn.prompthero.com/v1_e8b229a2e7491e8a687dbe6d80-stable-diffusion-35-large-complex-3d-render-ultra-detailed-of-a-beautiful-porcelain-profile-woman-andriod-facecyborg-robotic-parts-150-mm-beautiful-studio-soft.jpeg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-Full body view of Hyper realistic full body view of beautiful 20yo nun,  long legs, very big breast, Wide hips, delicate hands with long slender fingers, a strange energy emanates from the hands and hovers in the air, young catholic nun, pretty, cute face, skirt, Black straps, Barefoot, frontal view, ray of light breaking the shadows of a church, 8k wallpaper, UHD, perfect lighting, masterpiece, dramatic, photorealistic, finely detailed, shadows, large, bug cross in background
+complex 3d render ultra detailed of a beautiful porcelain profile woman andriod face,cyborg, robotic parts, 150 mm, beautiful studio soft light, rim light, vibrant details, luxurious cyberpunk, lace, one third of her body is human, hyperrealistic, anatomical, facial muscles, cable electric wires,  elegant, beautiful background, octane render, 8k, best quality, masterpiece, illustration, an extremely delicate and beautiful, (realistic, photo-realistic:1.37),Amazing, finely detail, masterpiece,best quality,official art, extremely detailed CG unity 8k wallpaper, absurdres,  full body, sitting,((small body)),((thin leg)) ,(narrow waist:0.8),(((small body)))
 ```
 
-[Source](https://prompthero.com/prompt/4edf1851b11-flux-flux-11-pro-full-body-view-of-hyper-realistic-full-body-view-of-beautiful-20yo-nun-long-legs-very-big-breast-wide-hips)
+By [@jonessmith432](https://prompthero.com/prompt/8db6cdbfa3f-stable-diffusion-35-large-complex-3d-render-ultra-detailed-of-a-beautiful-porcelain-profile-woman-andriod-facecyborg-robotic-parts-150-mm-beautiful-studio-soft)
 
 ---
 
-<a id="prompthero-4ee785efa3d"></a>
+<a id="prompthero-8db75b91a6a"></a>
 
-## masterpiece, mid shot, arafly dressed woman with o\.\.\.
+## High-contrast colorful saturated cinematic image o\.\.\.
 
-<a href="https://cdn.prompthero.com/jojn3bsfhk3a8okrwvqxj383alzd-stable-diffusion-21-768-masterpiece-mid-shot-arafly-dressed-woman-with-orange-hair-and-a-suitcase-a-portrait-inspired-by-harriet-powers-trending-on.png"><img src="https://cdn.prompthero.com/jojn3bsfhk3a8okrwvqxj383alzd-stable-diffusion-21-768-masterpiece-mid-shot-arafly-dressed-woman-with-orange-hair-and-a-suitcase-a-portrait-inspired-by-harriet-powers-trending-on.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/nyf7gicfshjutsurej8m7tkks8-seedream-5-seedream-5-pro-high-contrast-colorful-saturated-cinematic-image-of-a-blonde-woman-in-a-white-linen-dress-in-profile-mid-motion-with.png"><img src="https://cdn.prompthero.com/nyf7gicfshjutsurej8m7tkks8-seedream-5-seedream-5-pro-high-contrast-colorful-saturated-cinematic-image-of-a-blonde-woman-in-a-white-linen-dress-in-profile-mid-motion-with.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-masterpiece, mid shot, arafly dressed woman with orange hair and a suitcase, a portrait inspired by Harriet Powers, trending on cg society, digital art, a hyperrealistic schoolgirl, hyperrealistic schoolgirl, dressed as schoolgirl, school girl, realistic schoolgirl, still from a live action movie, wearing skirt and high socks, promotional still, magical school student uniform, photo still, airport interior background,
+High-contrast colorful saturated cinematic image of a blonde woman in a white linen dress in profile, mid-motion with arms extended slightly behind him, as if moving forward or surrendering to momentum. His body is sharply defined with dramatic lighting, while his face is turned away. A flock of butterflies rushes past her in chaotic motion, heavily motion-blurred, streaking across the frame in multiple directions. The birds appear ghostlike and distorted, creating a surreal, almost haunting atmosphere. Some are closer to the lens, cdepth and blur. Background is minimal and overcast, soft pink sky with no clear horizon, creating a sense of isolation and emptiness. Strong contrast between subject and background, with soft gradients and subtle vignetting. Shot with a slow shutter speed, pronounced motion blur, cinematic composition, slightly off-center framing. Fine art photography style, inspired by experimental film stills. Grainy texture, soft halation, slight haze. Mood is eerie, introspective, surreal
 ```
 
-[Source](https://prompthero.com/prompt/4ee785efa3d-stable-diffusion-21-768-masterpiece-mid-shot-arafly-dressed-woman-with-orange-hair-and-a-suitcase-a-portrait-inspired-by-harriet-powers-trending-on)
+[Source](https://prompthero.com/prompt/8db75b91a6a-seedream-5-seedream-5-pro-high-contrast-colorful-saturated-cinematic-image-of-a-blonde-woman-in-a-white-linen-dress-in-profile-mid-motion-with)
 
 ---
 
-<a id="prompthero-4f5a4e32e0b"></a>
+<a id="prompthero-8dcc55f01c5"></a>
 
-## \(\(\(\(straight-on:1\.4\)\)\)\), best quality, 8K, HDR, hi\.\.\.
+## 8K, \(masterpiece\*high detailed\*highres\), \(portrait\.\.\.
 
-<a href="https://cdn.prompthero.com/6ynjk755j2ukv9dgeiz93smgu8wf-stable-diffusion-15-straight-on14-best-quality-8k-hdr-highres-blurry-background-bokeh13-professional-photography-photography-raw-photo12-photorealistic14-masterpiece13-best-quality13-ultra.png"><img src="https://cdn.prompthero.com/6ynjk755j2ukv9dgeiz93smgu8wf-stable-diffusion-15-straight-on14-best-quality-8k-hdr-highres-blurry-background-bokeh13-professional-photography-photography-raw-photo12-photorealistic14-masterpiece13-best-quality13-ultra.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/09t4wxmfedj4cbhpm10jdwkgvxtf-rev-animated-v122-8k-masterpiecehigh-detailedhighres-portrait-shot-sharp-focus-soft-lighting-mechanical-skull-with-gears-gold-and-white-colors-gradiant-bacground-close.png"><img src="https://cdn.prompthero.com/09t4wxmfedj4cbhpm10jdwkgvxtf-rev-animated-v122-8k-masterpiecehigh-detailedhighres-portrait-shot-sharp-focus-soft-lighting-mechanical-skull-with-gears-gold-and-white-colors-gradiant-bacground-close.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-((((straight-on:1.4)))), best quality, 8K, HDR, highres, blurry background, bokeh:1.3, professional photography, (Photography), (RAW photo:1.2, photorealistic:1.4, masterpiece:1.3, best quality:1.3, ultra highres:1.2), (((pin light, back light))), sharp focus:1. 4, (hyper detail, finely detailed), morning sky, posing in a flower garden, outdoors, posing for photoshoot, (full body shot), ((((mature woman, slim waist, thin thighs)))) BREAK high detailed skin, beautiful skin, detailed beautiful face, (detailed eyes), (detailed facial features), beautiful and clear eyes, detailed eye pupil, lipgloss, blush makeup on cheek, (wearing a white colored school uniform), small earrings, (white hair)
+8K, (masterpiece*high detailed*highres), (portrait shot), sharp focus, soft lighting, ((mechanical skull with gears)), ((gold and white colors)), gradiant bacground, ((close-up face)), ((centered)), <lora:3DMM_V11:0. 8>
 ```
 
-[Source](https://prompthero.com/prompt/4f5a4e32e0b-stable-diffusion-15-straight-on14-best-quality-8k-hdr-highres-blurry-background-bokeh13-professional-photography-photography-raw-photo12-photorealistic14-masterpiece13-best-quality13-ultra)
+[Source](https://prompthero.com/prompt/8dcc55f01c5-rev-animated-v122-8k-masterpiecehigh-detailedhighres-portrait-shot-sharp-focus-soft-lighting-mechanical-skull-with-gears-gold-and-white-colors-gradiant-bacground-close)
 
 ---
 
-<a id="prompthero-4f09bf671ff"></a>
+<a id="prompthero-8e361dcd578"></a>
 
-## An image of a woman standing straight on, head tur\.\.\.
+## general view of the interior of a spaceship with s\.\.\.
 
-<a href="https://cdn.prompthero.com/avg2mpaytbaed3zucz440261xu62-stable-diffusion-xl-base-09-an-image-of-a-woman-standing-straight-on-head-turned-slightly-to-her-left-looking-directly-into-the-camera-with.png"><img src="https://cdn.prompthero.com/avg2mpaytbaed3zucz440261xu62-stable-diffusion-xl-base-09-an-image-of-a-woman-standing-straight-on-head-turned-slightly-to-her-left-looking-directly-into-the-camera-with.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/s4twvbw740bslda125p2p1307gtg-midjourney-52-general-view-of-the-interior-of-a-spaceship-with-some-windows-to-observe-space-station-outside-inside-a-man-and.png"><img src="https://cdn.prompthero.com/s4twvbw740bslda125p2p1307gtg-midjourney-52-general-view-of-the-interior-of-a-spaceship-with-some-windows-to-observe-space-station-outside-inside-a-man-and.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-An image of a woman standing straight on, head turned slightly to her left, looking directly into the camera with a confident yet curious expression. She has dark brown, wavy hair and fair skin with noticeable freckles. Her eyes are amber brown with a warm light reflecting in them. She wears a tartan plaid garment in navy blue and red with white lines, and the neckline is slightly off her right shoulder. The setting is brightly lit with natural light.
+general view of the interior of a spaceship with some windows to observe, space station outside, inside a man and a woman wearing futuristic uniforms, orange and beige color, realistic hyper-detailed rendering, hyper-realistic details, 32k uhd, masterpiece, photo, digital art, science fiction --v 5.2
 ```
 
-By [@JBlack16062205](https://prompthero.com/prompt/4f09bf671ff-stable-diffusion-xl-base-09-an-image-of-a-woman-standing-straight-on-head-turned-slightly-to-her-left-looking-directly-into-the-camera-with)
+[Source](https://prompthero.com/prompt/8e361dcd578-midjourney-52-general-view-of-the-interior-of-a-spaceship-with-some-windows-to-observe-space-station-outside-inside-a-man-and)
 
 ---
 
-<a id="prompthero-5a24a37777b"></a>
+<a id="prompthero-8ecb0c67a8c"></a>
 
-## abstract, Brutalist high Fashion high angle photo \.\.\.
+## young white man, elf, fae, very long elf ears, ala\.\.\.
 
-<a href="https://cdn.prompthero.com/u5e1f35srw1jcwzct1am7n09u78q-flux-flux1-dev-abstract-brutalist-high-fashion-high-angle-photo-of-a-24-year-old-chamorro-venezuelan-female-freckled-redhead-with-compassionate-empathy.png"><img src="https://cdn.prompthero.com/u5e1f35srw1jcwzct1am7n09u78q-flux-flux1-dev-abstract-brutalist-high-fashion-high-angle-photo-of-a-24-year-old-chamorro-venezuelan-female-freckled-redhead-with-compassionate-empathy.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/ckdqc1tbqgmhu0xw9o1o9temcs3h-arcane-diffusion-3-young-white-man-elf-fae-very-long-elf-ears-alabaster-skin-ebony-black-hair-gold-flecked-green-eyes-wizard-scribe.png"><img src="https://cdn.prompthero.com/ckdqc1tbqgmhu0xw9o1o9temcs3h-arcane-diffusion-3-young-white-man-elf-fae-very-long-elf-ears-alabaster-skin-ebony-black-hair-gold-flecked-green-eyes-wizard-scribe.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-abstract, Brutalist high Fashion high angle photo of a 24 year old Chamorro-Venezuelan female freckled redhead with Compassionate empathy expression. Her outfit is Minimalist concrete-inspired shirt, midriff, Exposed construction technique jeans, in the background Heavy concrete fortifications, lights Moody backlighting on board-formed concrete walls in the style of Olive Wollen
+young white man, elf, fae, very long elf ears, alabaster skin, ebony black hair, gold-flecked green  eyes, wizard, scribe, scholar, beautiful robe, extremely detailed, detailed, intricate eyes, 8k pixar high resolution, detailed, rembrandt lighting, ghibli studio, character, cinematic light, pixar, fairy tale, 4K —no dof - --ar 9:11
 ```
 
-By [@AkiraS](https://prompthero.com/prompt/5a24a37777b-flux-flux1-dev-abstract-brutalist-high-fashion-high-angle-photo-of-a-24-year-old-chamorro-venezuelan-female-freckled-redhead-with-compassionate-empathy)
+[Source](https://prompthero.com/prompt/8ecb0c67a8c-arcane-diffusion-3-young-white-man-elf-fae-very-long-elf-ears-alabaster-skin-ebony-black-hair-gold-flecked-green-eyes-wizard-scribe)
 
 ---
 
-<a id="prompthero-5a40b774b39"></a>
+<a id="prompthero-8eeeb1c1588"></a>
 
-## \{ &quot;scene&quot;: \{ &quot;setting&quot;: &quot;rocky desert or m\.\.\.
+## Mythical Lion Rider
 
-<a href="https://cdn.prompthero.com/rumq0chfkczsq8uiuuo86ottox11-chatgpt-image-gpt-4o-scene-setting-rocky-desert-or-mountainous-landscape-timeofday-daytime-with-strong-sunlight-and-shadows-atmosphere-dusty-dramatic-background-elements-large.png"><img src="https://cdn.prompthero.com/rumq0chfkczsq8uiuuo86ottox11-chatgpt-image-gpt-4o-scene-setting-rocky-desert-or-mountainous-landscape-timeofday-daytime-with-strong-sunlight-and-shadows-atmosphere-dusty-dramatic-background-elements-large.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/7e8odldvlcchxbh3tbt423m8z1xp-sd-xl-v10-refiner-vae-fix-mythical-lion-rider.jpg"><img src="https://cdn.prompthero.com/7e8odldvlcchxbh3tbt423m8z1xp-sd-xl-v10-refiner-vae-fix-mythical-lion-rider.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-{ "scene": { "setting": "rocky desert or mountainous landscape", "time_of_day": "daytime with strong sunlight and shadows", "atmosphere": "dusty, dramatic", "background": { "elements": "large rocky cliffs and dusty terrain", "color_palette": ["earth tones", "gray", "beige", "white"] } }, "subject": { "gender": "female", "pose": "walking forward confidently", "expression": "serious, focused", "gaze_direction": "forward", "clothing": { "outfit": { "type": "white tailored suit", "components": ["blazer", "high-neck top", "wide-leg trousers"], "fit": "structured and elegant" }, "accessories": { "eyewear": "dark sunglasses", "earrings": "small hoops or studs" } }, "hair": { "style": "slicked back", "color": "dark" } }, "companions": { "creatures": "six octopus-like beings", "description": { "body": "pearly, iridescent skin", "features": "tentacles trailing, each held by a chain leash", "style": "surreal, fashion-forward, alien or fantasy elements" } }, "camera": { "angle": "low and frontal", "lens": "wide-angle to capture subject and creatures", "framing": "full-body shot with companions", "focus": "sharp on subject, slightly blurred background" }, "lighting": { "type": "natural sunlight", "direction": "from above and slightly behind", "effect": "high contrast with long shadows" }, "aesthetic": { "theme": "surreal fashion fantasy", "mood": "dominant, powerful, avant-garde", "style": "editorial, cinematic, science fiction crossover", "color_palette": ["white", "pearlescent beige", "earthy brown", "cool gray"] } }
+A full body photo shot of an angelic mythical lion with outstretched feathery wings with glowing intricate transparent wings, and a female riding on its back (warrior), symetrical hyperdetailed texture, pearl filigree, concept art, artstation, alice x. zhang, Andreas lie, perfect composition, masterpiece, glittering professional photography, macro, natural lighting, canon lens, shot on dslr 64 megapixels sharp focus ethereal
 ```
 
-[Source](https://prompthero.com/prompt/5a40b774b39-chatgpt-image-gpt-4o-scene-setting-rocky-desert-or-mountainous-landscape-timeofday-daytime-with-strong-sunlight-and-shadows-atmosphere-dusty-dramatic-background-elements-large)
+By [@Atheist](https://prompthero.com/prompt/8eeeb1c1588-sd-xl-v10-refiner-vae-fix-mythical-lion-rider)
 
 ---
 
-<a id="prompthero-5ab31f825bd"></a>
+<a id="prompthero-8f1e41cac66"></a>
 
-## a beautiful young woman in black with long hair, i\.\.\.
+## 1girl, detailed beautiful face and eyes, white hai\.\.\.
 
-<a href="https://cdn.prompthero.com/p7sby9s6lw5qkag8u3lv74kc8n9m-midjourney-6-a-beautiful-young-woman-in-black-with-long-hair-in-the-style-of-textural-layers-reefwave-light-brown-and-light.png"><img src="https://cdn.prompthero.com/p7sby9s6lw5qkag8u3lv74kc8n9m-midjourney-6-a-beautiful-young-woman-in-black-with-long-hair-in-the-style-of-textural-layers-reefwave-light-brown-and-light.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/3nl86f2c71p1yb659ca11a162oq3-midjourney-niji-mode-1girl-detailed-beautiful-face-and-eyes-white-hair-black-mecha-suit-minimalism-gun-side-view-bright-red-background-simple-background.png"><img src="https://cdn.prompthero.com/3nl86f2c71p1yb659ca11a162oq3-midjourney-niji-mode-1girl-detailed-beautiful-face-and-eyes-white-hair-black-mecha-suit-minimalism-gun-side-view-bright-red-background-simple-background.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-a beautiful young woman in black with long hair, in the style of textural layers, reefwave, light brown and light black, wet-on-wet blending, wavy, pop inspo, captivating gaze --ar 74:97 --stylize 750 --v 6
+1girl, detailed beautiful face and eyes, white hair, black mecha suit, minimalism, gun, side view, bright red background, simple background, Fisheyes, masterpieces, top quality, best quality, official art, beautiful and aesthetic, animation, raise the butt,
 ```
 
-By [@NorthmoorAI](https://prompthero.com/prompt/5ab31f825bd-midjourney-6-a-beautiful-young-woman-in-black-with-long-hair-in-the-style-of-textural-layers-reefwave-light-brown-and-light)
+By [@heeyrina](https://prompthero.com/prompt/8f1e41cac66-midjourney-niji-mode-1girl-detailed-beautiful-face-and-eyes-white-hair-black-mecha-suit-minimalism-gun-side-view-bright-red-background-simple-background)
 
 ---
 
-<a id="prompthero-5c587b27eb3"></a>
+<a id="prompthero-8f3c9f81e86"></a>
 
-## A portrait of a young woman with an elegant and so\.\.\.
+## woman in the field, in the style of outdoor fashio\.\.\.
 
-<a href="https://cdn.prompthero.com/az7a5cdk0chjjrs0fa28j4lprruc-stable-diffusion-xl-base-09-all-my-works-use-advanced-process-ie-comfyui-baseline-model-juggernautxlv7-workflow-seargesdxl432-full-credits-shall-go-to-the-respective-a-portrait-of-a-young-woman-with-an-elegant-and-sophisticated-style-her-hair-is-pulled-back-into-a-ponytail.png"><img src="https://cdn.prompthero.com/az7a5cdk0chjjrs0fa28j4lprruc-stable-diffusion-xl-base-09-all-my-works-use-advanced-process-ie-comfyui-baseline-model-juggernautxlv7-workflow-seargesdxl432-full-credits-shall-go-to-the-respective-a-portrait-of-a-young-woman-with-an-elegant-and-sophisticated-style-her-hair-is-pulled-back-into-a-ponytail.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/u9aafubnd9d47zygykt9q5iw43yc-midjourney-6-woman-in-the-field-in-the-style-of-outdoor-fashion-shoot-natural-lighting-scottish-landscapes-light-navy-and-dark-brown.png"><img src="https://cdn.prompthero.com/u9aafubnd9d47zygykt9q5iw43yc-midjourney-6-woman-in-the-field-in-the-style-of-outdoor-fashion-shoot-natural-lighting-scottish-landscapes-light-navy-and-dark-brown.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-A portrait of a young woman with an elegant and sophisticated style. Her hair is pulled back into a ponytail with loose strands softly framing her face. She wears dark brown batik shirt, the portrait should exude poise and fashion-forward elegance.
+woman in the field, in the style of outdoor fashion shoot, natural lighting, scottish landscapes, light navy and dark brown, Georg Jensen, intense close-ups, shot on a Sony A7III --ar 34:65
 ```
 
-By [@JBlack16062205](https://prompthero.com/prompt/5c587b27eb3-stable-diffusion-xl-base-09-all-my-works-use-advanced-process-ie-comfyui-baseline-model-juggernautxlv7-workflow-seargesdxl432-full-credits-shall-go-to-the-respective-a-portrait-of-a-young-woman-with-an-elegant-and-sophisticated-style-her-hair-is-pulled-back-into-a-ponytail)
+By [@NorthmoorAI](https://prompthero.com/prompt/8f3c9f81e86-midjourney-6-woman-in-the-field-in-the-style-of-outdoor-fashion-shoot-natural-lighting-scottish-landscapes-light-navy-and-dark-brown)
 
 ---
 
-<a id="prompthero-5ce62b91fe1"></a>
+<a id="prompthero-8f7d2de8351"></a>
 
-## Showa 1980s Japanese retro cinematic outdoor captu\.\.\.
+## Close up portrait of bald man warrior in style by \.\.\.
 
-<a href="https://cdn.prompthero.com/v1_894883a74f8fa07dec28f8ad37-nano-banana-nano-banana-2-showa-1980s-japanese-retro-cinematic-outdoor-capture-an-elegant-and-slender-east-asian-girl-stands-on-a-rough-rock-with.jpg"><img src="https://cdn.prompthero.com/v1_894883a74f8fa07dec28f8ad37-nano-banana-nano-banana-2-showa-1980s-japanese-retro-cinematic-outdoor-capture-an-elegant-and-slender-east-asian-girl-stands-on-a-rough-rock-with.jpg" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/jj1y5ya9rq37bf7edresufuw7m5o-stable-diffusion-2-base-close-up-portrait-of-bald-man-warrior-in-style-by-ben-templesmith-with-glitter-gold-veins-highres-realistic-photo-professional.png"><img src="https://cdn.prompthero.com/jj1y5ya9rq37bf7edresufuw7m5o-stable-diffusion-2-base-close-up-portrait-of-bald-man-warrior-in-style-by-ben-templesmith-with-glitter-gold-veins-highres-realistic-photo-professional.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-Showa 1980s Japanese retro cinematic outdoor capture, an elegant and slender East Asian girl stands on a rough rock, with an imperceptible edge contour light on her body, ultra-low wide-angle telephoto lens, dramatic back shot from bottom to top, and the character is set off by the vast blue sky and soft white clouds. The girl has a cold fox-like facial features, a small V-long face, cold white and transparent skin, jewel blue oil bright Lobo retro short hair, and the short hair is blown by the summer breeze. Wearing a white sailor collar long-sleeved uniform, navy stripe decoration, a white pleated skirt, holding a round sailor hat in one hand in one hand, gently triggering the silk in the other hand, bowing his head to show a bright and natural smile to the camera, the corners of his mouth slightly open, and smiling with crescent eyes. Real outdoor photography, FUJIFILM X100VI, 35mm lens, f/2.8, classic chrome simulation, Kodak Portra 160 color palette, medium-frame glue Aesthetics, low saturation cold shade, strong midday sunlight from above the side, white clothing and skin slightly overexposed, soft highlight overflow, hard geometric shadow. The foreground rock is strongly blurred, ultra-long-angle lens capture, the background blue sky fades, shallow depth of field, slight hand-held shaking, dynamic shadow dragging, old-fashioned CCD low-resolution texture, fine film particles, real optical defects, misty dream core atmosphere, poetic realism, instant capture feeling, slightly unbalanced composition, movie theater snapshot , 9:16 vertical width.
+Close up portrait of bald man warrior in style by Ben Templesmith with glitter gold veins, highres, realistic photo, professional photography, cinematic angle, dynamic light back shining,
 ```
 
-[Source](https://prompthero.com/prompt/5ce62b91fe1-nano-banana-nano-banana-2-showa-1980s-japanese-retro-cinematic-outdoor-capture-an-elegant-and-slender-east-asian-girl-stands-on-a-rough-rock-with)
+[Source](https://prompthero.com/prompt/8f7d2de8351-stable-diffusion-2-base-close-up-portrait-of-bald-man-warrior-in-style-by-ben-templesmith-with-glitter-gold-veins-highres-realistic-photo-professional)
 
 ---
 
-[1](portraits.md) · [2](portraits-2.md) · [3](portraits-3.md) · [4](portraits-4.md) · [5](portraits-5.md) · [6](portraits-6.md) · [7](portraits-7.md) · **8** · [9](portraits-9.md) · [10](portraits-10.md) · [11](portraits-11.md) · [12](portraits-12.md) · [13](portraits-13.md) · [14](portraits-14.md) · [15](portraits-15.md) · [16](portraits-16.md) · [17](portraits-17.md) · [18](portraits-18.md) · [19](portraits-19.md) · [20](portraits-20.md) · [21](portraits-21.md) · [22](portraits-22.md) · [23](portraits-23.md) · [24](portraits-24.md) · [25](portraits-25.md) · [26](portraits-26.md) · [27](portraits-27.md) · [28](portraits-28.md) · [29](portraits-29.md) · [30](portraits-30.md) · [31](portraits-31.md) · [32](portraits-32.md) · [33](portraits-33.md)
+<a id="prompthero-08f6365cc1f"></a>
+
+## Japanese girl, 18-21 years old, brown hair, high-q\.\.\.
+
+<a href="https://cdn.prompthero.com/xjsos7jl5jltflxms50aa37a4bw5-midjourney-6-japanese-girl-18-21-years-old-brown-hair-high-quality-photo-portrait-shot-on-a-polaroid-camera-double-eyelid-ar.png"><img src="https://cdn.prompthero.com/xjsos7jl5jltflxms50aa37a4bw5-midjourney-6-japanese-girl-18-21-years-old-brown-hair-high-quality-photo-portrait-shot-on-a-polaroid-camera-double-eyelid-ar.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Japanese girl, 18-21 years old, brown hair, high-quality photo portrait, shot on a Polaroid camera, double eyelid --ar 34:65 --style raw
+```
+
+By [@NorthmoorAI](https://prompthero.com/prompt/08f6365cc1f-midjourney-6-japanese-girl-18-21-years-old-brown-hair-high-quality-photo-portrait-shot-on-a-polaroid-camera-double-eyelid-ar)
+
+---
+
+[1](portraits.md) · [2](portraits-2.md) · [3](portraits-3.md) · [4](portraits-4.md) · [5](portraits-5.md) · [6](portraits-6.md) · [7](portraits-7.md) · **8** · [9](portraits-9.md) · [10](portraits-10.md) · [11](portraits-11.md) · [12](portraits-12.md) · [13](portraits-13.md) · [14](portraits-14.md) · [15](portraits-15.md) · [16](portraits-16.md) · [17](portraits-17.md) · [18](portraits-18.md) · [19](portraits-19.md) · [20](portraits-20.md) · [21](portraits-21.md) · [22](portraits-22.md) · [23](portraits-23.md) · [24](portraits-24.md) · [25](portraits-25.md) · [26](portraits-26.md) · [27](portraits-27.md) · [28](portraits-28.md) · [29](portraits-29.md) · [30](portraits-30.md)
 
 [← Home](../README.md)

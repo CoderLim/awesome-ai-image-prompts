@@ -38,166 +38,6 @@ By [@KrishnaBio1](https://x.com/KrishnaBio1/status/2102550128985002216)
 
 ---
 
-<a id="freestylefly-case-212"></a>
-
-## 专业设计师打造角色写真集
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case212.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case212.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-[中文] 请用这个角色制作一本专业设计师打造的照片集。语言为日语。 根据喜好加入提示词会让它更丰富多彩… ・丰富的场景 ・信息量较多 [English] Please use this character to create a photo book crafted by a professional designer. The language should be Japanese. Adding prompts according to your preferences will make it more colorful and rich ・Rich scenes ・Large amount of information
-```
-
-By [@Kashiko\_AIart](https://x.com/Kashiko_AIart/status/2046492817804099794)
-
----
-
-<a id="freestylefly-case-322"></a>
-
-## 街头炫瓶男模
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case322.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case322.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-[中文] 专业照片，一位男士，30岁的俄罗斯模特（参考图像），正对着镜头，向相机倾斜，从下往上拍摄，使用广角镜头。男士倾斜着身体，近距离将一瓶饮料展示给镜头，一只手拿着瓶子，紧贴在镜头前。瓶子的标签和方向保持笔直，以便标签清晰可读。他穿着白色运动鞋，一只脚在镜头前方。男士站在街道上，湿漉漉的沥青和飞溅的水花从下方拍出。鲜艳的色彩，电影级灯光，光线从后方打在模特的脸上。--v7 --ar 3:4 --style raw [English] Professional photo, a guy, a 30-year-old Russian model (reference image), is facing the lens, tilted towards the camera, angle from below, shot with a wide-angle lens. The guy is tilted and shows a bottle close-up to the camera, a hand with a bottle close-up right in front of the lens. The label and direction of the bottle are straight so the label is readable. He's wearing white sneakers, one foot in front of the camera. The guy is standing on the street, wet asphalt and splashes from below. Bright colors, cinematic lighting, the light is behind and on the model’s face. --v7 --ar 3:4 --style raw
-```
-
-By [@ecommartinez](https://x.com/ecommartinez/status/2017311074551533921)
-
----
-
-<a id="freestylefly-case-328"></a>
-
-## 俯拍巨女城景自拍
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case328.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case328.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-[中文] { "type": "图像生成提示词", "language": "zh", "style": "超现实电影感自拍摄影", "aspect_ratio": "9:16", "identity_preservation": { "use_reference_image": true, "strict_identity_lock": true, "alter_face": false, "alter_skin": false, "alter_hair": false, "alter_gender": false, "notes": "保留上传参考图像中完全一致的脸部特征、皮肤纹理、头发、眼镜、年龄和性别。禁止合成皮肤或雕塑感。" }, "subject": { "gender": "女性", "capture_method": "由主体本人拍摄的自拍", "pose": { "selfie_arm": { "description": "一只手臂完全伸直并完全向上伸展，手持拍摄自拍的相机", "visibility": "手臂在画面中清晰可见、笔直且占主导地位", "camera_visibility": "自拍相机设备本身不得在画面中出现" }, "product_arm": { "description": "另一只手臂完全伸向相机，手持附带的佳能相机", "importance": "产品最靠近相机并在视觉上占主导地位" }, "head": { "tilt": "头部向自拍相机微微倾斜" }, "expression": "自然放松的面部表情" }, "body_visibility": "从头到脚全身可见", "feet": "双脚清晰接触路面" }, "composition": { "perspective": "胸部高度的自然自拍视角", "camera_angle": "极端俯拍角度，相机位于主体正上方并直视下方", "layer_depth": [ "产品（最靠近相机）", "脸部", "全身", "城市环境（背景）" ] }, "scale_and_perspective": { "effect": "强制透视", "subject_scale": "女性呈现极度巨大", "buildings_scale": "建筑物显得小得多，最高不超过她的膝盖", "dominance": "主体在视觉上完全主导整个场景", "realism": "激发规模感同时保持物理可信" }, "environment": { "location": "真实城市十字路口", "elements": [ "人行横道", "道路标线", "交通标志", "汽车", "自行车", "真实人类尺度的行人" ], "setting": "地面层城市环境" }, "lighting": { "type": "自然日光", "conditions": "晴朗或轻度多云天空", "shadows": "柔和且真实", "restrictions": "禁止奇幻或戏剧性照明" }, "product_rules": { "usage": "完全按提供的上传佳能产品使用", "distortion": "无", "logo": "保持不变", "appearance": "仅有自然反射和真实高光" }, "camera_quality": { "realism": "最大照片真实感", "depth": "前景、主体与背景清晰分离", "artifacts": "无" }, "constraints": [ "禁止AI艺术感", "禁止塑料或雕塑皮肤", "禁止扭曲脸部或身体", "禁止多余肢体或错误解剖", "禁止文字或水印", "禁止可见自拍相机设备" ], "output_goal": "创作一张超现实电影感自拍图像：女性使用其确切参考身份，从极端俯拍视角在真实城市人行横道拍摄，具备强制透视比例、自然日光，并将佳能相机产品明显持向镜头。" } [English] { "type": "image_generation_prompt", "language": "en", "style": "hyper-realistic cinematic selfie photography", "aspect_ratio": "9:16", "identity_preservation": { "use_reference_image": true, "strict_identity_lock": true, "alter_face": false, "alter_skin": false, "alter_hair": false, "alter_gender": false, "notes": "Preserve identical facial features, skin texture, hair, glasses, age, and gender from the uploaded reference image. No synthetic skin or sculptural look." }, "subject": { "gender": "female", "capture_method": "selfie taken by the subject herself", "pose": { "selfie_arm": { "description": "one arm fully straight and completely extended upward holding the camera that takes the selfie", "visibility": "arm clearly visible, straight and dominant in frame", "camera_visibility": "the selfie camera device itself must NOT be visible in the frame" }, "product_arm": { "description": "the other arm fully extended toward the camera holding the attached Canon camera", "importance": "product is closest to the camera and visually dominant" }, "head": { "tilt": "slightly tilted toward the selfie camera" }, "expression": "natural and relaxed facial expression" }, "body_visibility": "full body visible from head to toe", "feet": "feet clearly touching the road surface" }, "composition": { "perspective": "natural selfie perspective at chest height", "camera_angle": "extreme top-down angle, camera above the subject looking directly downward", "layer_depth": [ "product (closest to camera)", "face", "full body", "city environment (background)" ] }, "scale_and_perspective": { "effect": "forced perspective", "subject_scale": "the woman appears extremely giant", "buildings_scale": "buildings appear much smaller, reaching no higher than her knees", "dominance": "the subject visually dominates the entire scene", "realism": "inspiring scale while remaining physically believable" }, "environment": { "location": "real urban intersection", "elements": [ "pedestrian crosswalk", "road markings", "traffic signs", "cars", "bicycles", "pedestrians at realistic human scale" ], "setting": "ground-level urban environment" }, "lighting": { "type": "natural daylight", "conditions": "clear or lightly cloudy sky", "shadows": "soft and realistic", "restrictions": "no fantasy or dramatic lighting" }, "product_rules": { "usage": "use the uploaded Canon product exactly as provided", "distortion": "none", "logo": "unchanged", "appearance": "natural reflections and realistic highlights only" }, "camera_quality": { "realism": "maximum photorealism", "depth": "clear separation of foreground, subject, and background", "artifacts": "none" }, "constraints": [ "No AI-art look", "No plastic or sculpted skin", "No distortion of face or body", "No extra limbs or incorrect anatomy", "No text or watermarks", "No visible selfie camera device" ], "output_goal": "Create a hyper-realistic cinematic selfie image of a woman using her exact reference identity, captured from an extreme top-down perspective in a real urban crosswalk, with forced perspective scale, natural daylight, and a Canon camera product prominently held toward the lens." }
-```
-
-By [@saniaspeaks\_](https://x.com/saniaspeaks_/status/2009834337043394622)
-
----
-
-<a id="freestylefly-case-377"></a>
-
-## 樱花咖啡户外人像
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case377.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case377.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-Edit the provided image while preserving the same face identity, shape, and facial features without altering age, ethnicity, or structure. Maintain a calm, relaxed expression with the subject not looking at the camera. Subject: young woman (18–23) with soft feminine beauty, smooth glowing skin, natural texture. Pose (strict): seated on a wooden chair, body angled sideways (45–70°), legs crossed naturally, upper body slightly leaning forward, head turned away from camera, gaze to the side. She holds a drink cup with a straw using both hands. Framing: full-body vertical (9:16), head to shoes visible, centered but slightly offset for natural composition. Outfit: light pink varsity jacket with white stripes, soft pink inner top, modest knee-length pleated skirt, white sneakers. Accessories: beige newsboy cap, sunglasses (on face or cap), pink shoulder bag, small earrings. Hair: neat low bun with soft loose strands. Environment: outdoor flower shop street scene with pastel flowers (pink, soft tones), decorative plants, floral storefront. Lighting: bright natural daylight, soft glossy skin highlights, balanced exposure, soft shadows. Camera: low/frog angle (slightly below, looking up), 50mm lens, shallow depth of field. Color grading: warm pastel palette (pink, cream), clean bright lifestyle aesthetic. Quality: ultra-photorealistic, 8K detail, DSLR realism, natural skin texture. Negative: front-facing, eye contact, close-up, cropped body, mini/short skirt, indoor scene, dark lighting, anime, cartoon, CGI, plastic skin, distorted anatomy. --ar 9:16 --style raw --quality high
-```
-
-By [@xRahultripathi](https://x.com/xRahultripathi/status/2050677614168391716)
-
----
-
-<a id="freestylefly-case-412"></a>
-
-## 彩色按钮时尚 Campaign
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case412.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case412.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-Use reference image as style guide. Surreal minimalist fashion editorial photography with vibrant oversized colorful buttons as main visual theme (cyan, orange, yellow, red palette), glossy 3D surface design, clean studio lighting, ultra-smooth gradients, and high-end commercial fashion look. Split-frame composition: Left side: full-body female model standing from top to bottom, wearing bold minimalist fashion outfit inspired by reference style, confident pose, clean studio background filled with oversized colorful buttons, cinematic lighting, soft shadows, ultra-clean composition. Right side (vertically split into two parts): Top-right: half-body female model, different face, different pose, different outfit variation inspired by same button aesthetic, different background color mood. Bottom-right: another half-body female model, completely different expression and pose, different styling, different background tone, maintaining same surreal button universe aesthetic. Each section visually distinct but unified by the colorful button-inspired design language, glossy surfaces, soft studio reflections, and fashion magazine editorial feel. Hyper-realistic, cinematic lighting, ultra-clean composition, high-end luxury campaign style, depth, contrast, 8k, 1:1 aspect ratio --style raw --v 6 --ar 1:1
-```
-
-By [@Mind\_Boticni](https://x.com/Mind_Boticni/status/2053082199436759258)
-
----
-
-<a id="freestylefly-case-420"></a>
-
-## 红跑道低角度夏日人像
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case420.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case420.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-Use the uploaded portrait photo as the appearance reference for the person. Create a bright photorealistic outdoor portrait of a young woman lying on a red running track on a modern white arch pedestrian bridge. Ultra-wide low-angle selfie perspective, her arm reaching toward the camera in the foreground, relaxed pose, wired headphones around her neck, white sleeveless top, loose gray pants, black hair spread on the ground. Clean blue sky with soft white clouds, strong midday sunlight, crisp shadows, high clarity, fresh youthful mood, architectural symmetry, realistic skin texture, cinematic composition, 3:4 vertical image Negative Prompt: watermark, logo, text, caption, signature, AI label, extra fingers, deformed hands, distorted face, wrong identity, duplicate person, blurry face, low resolution, over-smoothed skin, plastic skin, unnatural anatomy, bad perspective, messy background, harsh artifacts, overexposure, underexposure
-```
-
-By [@Shinning1010](https://x.com/Shinning1010/status/2053521749967352285)
-
----
-
-<a id="freestylefly-case-421"></a>
-
-## iPhone 屏幕遮脸创意人像
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case421.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case421.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-Ultra-realistic creative portrait taken with an iPhone, identity accurately preserved from the reference image. A woman stands inside a store, facing a glass display window or a reflective wall, photographed from a slightly elevated frontal angle. She holds a smartphone horizontally in front of her face, covering her eyes and the upper part of her face. The phone's screen points at the camera and clearly displays a real-time image of her face.
-```
-
-By [@Ciri\_ai](https://x.com/Ciri_ai/status/2053535379618423118)
-
----
-
-<a id="freestylefly-case-466"></a>
-
-## 鱼市追猫 CCD 街拍
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case466.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case466.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-Use the uploaded reference image as the exact identity base for the main subject. Preserve their authentic facial structure, recognizable appearance, hairstyle, body proportions, skin texture, and overall identity with high consistency. Completely ignore any unrelated background from the original image. Create a hyper-chaotic early-2000s Japanese digicam snapshot aesthetic with raw paparazzi energy and accidental comedy. Scene: the subject is sprinting wildly through a busy city street while yelling and laughing in pure chaos, desperately trying to catch a mischievous cat that just stole a large shiny fish from a market stall. The cat is gripping the slippery silver fish tightly in its mouth while running directly toward the camera. Composition must prioritize TWO focal subjects: 1. PRIMARY FOCUS → the cat's face 2. SECONDARY FOCUS → the human subject's face The cat dominates the foreground frame with its face pushed absurdly close into the lens, partially cropped near the lower-right side. Massive fisheye distortion stretches its features dramatically - huge bulging eyes, exaggerated whiskers, detailed fur texture, fish flapping violently with droplets and motion streaks flying outward. Behind the cat, the subject is charging forward aggressively with intense energy, reaching toward the animal mid-run. Their expression is loud, chaotic, and comedic, eyes locked directly onto the cat to create strong interaction and pursuit tension. Styling: Randomized layered Y2K Tokyo streetwear inspired by chaotic Shibuya nightlife fashion - oversized zip hoodies, vintage mesh layers, mini bags, low-rise pieces, striped arm warmers, chunky accessories, early-2000s sneaker styling, messy fashionable youth aesthetic. Camera & framing: extreme low-angle fisheye lens, ultra-wide invasive perspective, severe Dutch angle, asymmetrical framing, warped spatial distortion, exaggerated depth compression, aggressive foreshortening. Motion treatment: insanely intense movement blur with radial streaking, shutter drag, CCD sensor smearing, directional speed trails, accidental camera shake, stretched highlights, warped moving objects, imperfect chaotic snapshot timing. Environment: sunny crowded urban street with pigeons exploding into flight across the frame, scattered newspapers and debris flying through the air, warped pedestrians, market elements smeared by motion, overexposed sunlight leaking into one corner of the frame. Lighting & texture: harsh direct flash combined with bright outdoor sunlight, dirty CCD digicam texture, blown highlights, chromatic aberration, digital noise, bloom artifacts, compressed early-2000s camera look, gritty nostalgic cyber-chaos atmosphere. Ultra-raw candid energy, messy composition, humorous accidental masterpiece aesthetic.
-```
-
-By [@mehvishs25](https://x.com/mehvishs25/status/2058375167550845263)
-
----
-
-<a id="freestylefly-case-525"></a>
-
-## 酒红棚拍男士时尚肖像
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case525.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case525.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-A cinematic, ultra-realistic close-up portrait of a stylish man, using the provided image as an accurate face reference. Preserve his natural facial identity, thick naturally curly dark brown hair, neatly trimmed salt-and-pepper beard, strong masculine facial structure, and realistic facial proportions. He wears sophisticated round vintage amber-brown sunglasses and a premium deep burgundy suede jacket over a fitted black silk-knit shirt, creating a refined luxury fashion aesthetic. Warm cinematic studio lighting with a soft amber-golden key light illuminating the face from the front-left, complemented by a subtle crimson-red rim light outlining the hair and shoulders. The background is a rich burgundy, wine-red, and dark plum gradient, with soft atmospheric haze and subtle diffused light creating depth without distracting from the subject. Elegant warm highlights contrast beautifully against the dark clothing. Extremely detailed natural skin texture, individual beard hairs, realistic pores, subtle facial imperfections, sharp eyes visible behind slightly tinted lenses, natural reflections on the sunglasses, rich dimensional shadows, realistic fabric and suede texture, shallow depth of field. Sophisticated luxury fashion campaign, mysterious and confident mood, premium men's editorial photography, cinematic color grading, photorealistic, HDR, professional studio photography, 85mm portrait lens, f/1.8, crisp facial details, soft background bokeh, centered composition, head-and-shoulders framing, powerful masculine presence, understated elegance, 3:4 aspect ratio.
-```
-
-By [@iamsofiaijaz](https://x.com/iamsofiaijaz/status/2090294894187413883)
-
----
-
-<a id="freestylefly-case-529"></a>
-
-## 云朵气球山脊旅行人像
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case529.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case529.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-Create a dreamy ultra-photorealistic outdoor fashion photograph based on the person in @image1. IDENTITY & FACE: Preserve the exact facial identity of the person in @image1. Keep the same face shape, facial proportions, eyes, eyebrows, nose, lips, skin tone, hairstyle, hairline, and all recognizable facial features. The person must remain clearly recognizable and consistent with the reference image. Do not redesign or replace the face. POSE & COMPOSITION: Create a full-body vertical portrait of the person standing naturally on a grassy mountain ridge. The body is slightly turned toward the camera while the face looks naturally toward the viewer. One hand gently holds several long white strings attached to an enormous fluffy white cloud floating directly above the person like a whimsical balloon bouquet. The other hand rests naturally beside the body. SCENE: A breathtaking high-altitude mountain landscape with layers of distant blue-green mountains stretching across the horizon. The subject stands on a natural grassy ridge with delicate wild grass around her feet. Vast open sky dominates the upper portion of the composition. CLOUD BALLOON: Create one enormous soft white cumulus cloud directly above the subject, visually resembling a giant floating cloud balloon. Multiple thin white strings descend from the cloud and gather elegantly into the person's hand. The strings should look physically believable and naturally connected to the cloud. The cloud is fluffy, voluminous, bright white, and beautifully illuminated by sunlight. CLOTHING: Dress the person in a completely modest, elegant, fully covered outfit: long flowing light-blue maxi dress reaching the ankles loose long sleeves covering the arms completely high and modest neckline opaque non-transparent fabric full-length flowing skirt simple white closed-toe sneakers small woven crossbody bag No exposed midriff, no deep neckline, no sheer fabric, no short skirt, no revealing clothing. The outfit should look graceful, comfortable, elegant, and wholesome. ACCESSORIES: Add tasteful round dark sunglasses and a simple woven shoulder/crossbody bag. Keep accessories minimal and natural. HAIR: Keep the person's original hairstyle and hair color from @image1 as much as possible. Allow a few natural strands of hair to move gently in the mountain breeze. LIGHTING: Bright natural midday sunlight, soft atmospheric illumination, realistic highlights on the white cloud and dress, subtle natural shadows, crisp but gentle exposure, beautiful blue-sky contrast. PHOTOGRAPHY STYLE: Ultra-photorealistic professional travel-fashion photography, realistic skin texture, natural fabric details, physically accurate lighting, realistic depth of field, cinematic atmospheric perspective, high dynamic range, sharp subject with a softly detailed background. COLOR PALETTE: Sky blue, soft white, pale powder blue, natural green grass, and distant blue mountains. Clean, airy, dreamy color grading with a peaceful summer atmosphere. COMPOSITION: 9:16 vertical portrait, full body visible from head to shoes, subject positioned slightly below center, enormous blue sky and cloud occupying the upper half, distant mountains forming a soft horizontal horizon, balanced negative space, visually striking editorial travel photograph. IMPORTANT: Preserve the exact identity from @image1. Do not change the person's recognizable face or facial structure. Keep the outfit completely modest, opaque, and fully covering. Maintain realistic anatomy, natural hands, realistic proportions, and believable interaction between the person, strings, cloud, grass, and mountain environment.
-```
-
-By [@AiwithLariab](https://x.com/AiwithLariab/status/2091394735416160715)
-
----
-
 <a id="prompthero-1c73cac76a6"></a>
 
 ## A joyful blonde woman lying inside a cardboard gif\.\.\.
@@ -323,6 +163,166 @@ create a full-body portrait prompt inspired by the uploaded image, you would des
 ```
 
 By [@Grayve](https://prompthero.com/prompt/208fa32d7f2-midjourney-6-create-a-full-body-portrait-prompt-inspired-by-the-uploaded-image-you-would-describe-a-male-model-in-a-dynamic)
+
+---
+
+<a id="prompthero-00271e9fba2"></a>
+
+## high-end portrait photography, editorial studio ph\.\.\.
+
+<a href="https://cdn.prompthero.com/v1_2174b1835f376d72650d839e21-hero-10-high-end-portrait-photography-editorial-studio-photography-cinematic-color-grading-vertical-composition-with-dramatic-negative-space-above-the-subject-slightly.jpeg"><img src="https://cdn.prompthero.com/v1_2174b1835f376d72650d839e21-hero-10-high-end-portrait-photography-editorial-studio-photography-cinematic-color-grading-vertical-composition-with-dramatic-negative-space-above-the-subject-slightly.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+high-end portrait photography, editorial studio photography, cinematic color grading, vertical composition with dramatic negative space above the subject, slightly low angle, centered framing, commercial extreme quality color portrait photography, shot on full-frame camera, 85mm portrait lens, precise focus on facial textures, shallow depth of field, solitary handsome male model sitting in a minimalist chair, relaxed yet guarded posture, one hand resting near the chin, calm intense expression, wearing a textured heavy knit charcoal turtleneck and a tailored muted dark-olive wool overcoat, raw studio environment with a visible overhead softbox light source, clean seamless studio floor fading into darkness, minimalist and cold studio setting, introspective mood, quiet tension, single top-down key light creating strong highlights and deep shadows, low-key lighting with controlled falloff, chiaroscuro effect, desaturated earthy color palette with cold icy undertones, cinematic muted colors, extreme tonal range, crisp skin texture, intricate knit and wool fabric detail preserved, rich detailed textures --ar 9:16 --raw
+```
+
+By [@userhwy31](https://prompthero.com/prompt/00271e9fba2-hero-10-high-end-portrait-photography-editorial-studio-photography-cinematic-color-grading-vertical-composition-with-dramatic-negative-space-above-the-subject-slightly)
+
+---
+
+<a id="prompthero-479b5ce4506"></a>
+
+## Use my uploaded face reference image and my upload\.\.\.
+
+<a href="https://cdn.prompthero.com/t8f0mb3kh220z8b5nor7t2ojlz-seedream-5-seedream-5-pro-use-my-uploaded-face-reference-image-and-my-uploaded-full-body-reference-image-as-the-only-identity-and-body-reference.jpeg"><img src="https://cdn.prompthero.com/t8f0mb3kh220z8b5nor7t2ojlz-seedream-5-seedream-5-pro-use-my-uploaded-face-reference-image-and-my-uploaded-full-body-reference-image-as-the-only-identity-and-body-reference.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Use my uploaded face reference image and my uploaded full-body reference image as the only identity and body reference. Create a completely realistic cinematic photograph of the same person from my references. Preserve my exact face identity, right side profile, facial structure, glasses, hairstyle, beard shape, ears, skin details, body proportions, height and natural physique. Do not change my face. Do not create a different person. The person in the image must be me. Scene: A lonely rainy night city street with a cinematic atmosphere. A modern glass bus stop shelter is placed in the middle background with soft pink neon lights glowing inside. The street is wet after rain and the asphalt reflects the neon pink light. There is light fog, dark trees, distant street lights and a quiet empty urban environment. The man is walking slowly from the right side of the frame, completely in right-side profile view, looking forward naturally. He is passing in front of the bus stop, but he is several meters away from the bus stop and not close to the camera. VERY IMPORTANT CAMERA DISTANCE: The camera must be positioned extremely far away from the subject, around 200 meters distance. This must be a very wide cinematic establishing shot, not a close shot. Do not move the camera closer. Do not create a portrait composition. Do not zoom in. The man and the bus stop should appear relatively small inside a large environment. Show a huge amount of the rainy street, empty space, reflections on the wet ground, trees, street lights and atmosphere around the character. The full body of the man must be visible from head to toe. Keep the exact side profile walking pose. The image should feel like a movie scene where the viewer is watching the character from far away. Camera style: Ultra wide cinematic composition, distant camera perspective, professional cinema camera, 24mm wide-angle lens look, deep environment, realistic perspective, natural proportions. Style and clothing: Keep my real body shape and proportions from the reference. I am wearing: oversized white t-shirt with a modern stylish streetwear look loose modern baggy pants matching the atmosphere fashionable modern sneakers a luxury expensive watch on my left wrist Photography style: Ultra realistic professional cinematic photography. Dark movie color grading. Realistic night lighting. Natural shadows. Real rain atmosphere. High-end camera quality. Real human skin texture. No AI appearance. No artificial face. No cartoon style. No unrealistic body proportions. Aspect ratio: Vertical 9:16 Instagram Reels format. Final image should look like a real frame from a high-budget movie, captured from a very far distance, not an AI-generated image.
+```
+
+By [@alisaan](https://prompthero.com/prompt/479b5ce4506-seedream-5-seedream-5-pro-use-my-uploaded-face-reference-image-and-my-uploaded-full-body-reference-image-as-the-only-identity-and-body-reference)
+
+---
+
+<a id="prompthero-03500d2a169"></a>
+
+## Vintage melancholic vibe, phone camera style, supe\.\.\.
+
+<a href="https://cdn.prompthero.com/zklecqioo5hj15d2htki9cnh26-hero-10-vintage-melancholic-vibe-phone-camera-style-super-low-resolution-close-up-face-shot-warm-japanese-style-filter-the-pic-shows.jpeg"><img src="https://cdn.prompthero.com/zklecqioo5hj15d2htki9cnh26-hero-10-vintage-melancholic-vibe-phone-camera-style-super-low-resolution-close-up-face-shot-warm-japanese-style-filter-the-pic-shows.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Vintage melancholic vibe, phone camera style, super low resolution, close-up face shot, warm Japanese-style filter. The pic shows a super fair, slim, gorgeous cool-toned, girl with messy bun hair, curly bangs,some strands covering her eyes, wearing a light white fitted long-sleeve top, covered with a blanket, leaning back while holding a persian cat. Only her eyes are visible, with her hair naturally falling around. The whole scene has this dreamy, hazy feel. It's like a photo taken with just a regular iPhone, with a bit of motion blur, kinda messy composition, just a quick snap, like a candid shot you'd take without thinking.
+```
+
+[Source](https://prompthero.com/prompt/03500d2a169-hero-10-vintage-melancholic-vibe-phone-camera-style-super-low-resolution-close-up-face-shot-warm-japanese-style-filter-the-pic-shows)
+
+---
+
+<a id="prompthero-044079fd95e"></a>
+
+## Hyper-realistic vertical full body of a girl at a \.\.\.
+
+<a href="https://cdn.prompthero.com/s1euxmsal9lsliu0injxss2pf7-nano-banana-nano-banana-2-hyper-realistic-vertical-full-body-of-a-girl-at-a-car-show-captured-with-a-canon-eos-r5-and-an.jpeg"><img src="https://cdn.prompthero.com/s1euxmsal9lsliu0injxss2pf7-nano-banana-nano-banana-2-hyper-realistic-vertical-full-body-of-a-girl-at-a-car-show-captured-with-a-canon-eos-r5-and-an.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Hyper-realistic vertical full body of a girl at a car show, captured with a Canon EOS R5 and an 85mm f/1.4 lens, emphasizing a distinctively dewy, glass-skin complexion. The subject is an white female with dark hair and a luminous, highly hydrated skin texture that catches the ambient convention lighting; specular highlights glisten naturally across her cheekbones, the bridge of her nose, and forehead, showcasing a premium, moisture-rich skincare finish without appearing oily. She holds a playful, dynamic pose, leaning slightly against the side of a modified white sports car, her body angled to display the vehicle’s livery. Her right arm extends forward, index finger pointing directly into the camera lens, creating a foreshortened perspective where the fingertip is slightly soft due to shallow depth of field, while focus remains razor-sharp on her eyes and face. She is winking her right eye while her left eye remains wide and engaging, featuring a sharp, dark pupil with distinct catchlights from overhead softboxes. Her expression is a confident, welcoming smile with gradient pink lips that have a moisturizing gloss finish. Her hair is long dark hair, long, and pulled back into a high ponytail that cascades over her right shoulder. She wears a tight-fitting black racing romper with a red-tabbed zipper at the chest; the text "FORTEC" is printed in white and red on the left chest and right thigh. A subtle dusting of freckles just below the eyes is visible on her left collarbone, and she wears a thin gold necklace. On her legs, she wears black thigh-high suede boots with heels, her right leg bent at the knee in a classic Reference image women stance. To her left, the car door and fender are visible, painted white with gold racing graphics. The lighting is bright, diffused, and cool-toned, typical of a convention hall, creating smooth transitions between light and shadow on her skin and the car's metal surfaces. The background is pushed into a creamy, indistinct bokeh, revealing blurred shapes of exhibition booths and signage, ensuring the subject pops against the busy environment. High-fidelity texture rendering captures the weave of the fabric, the velvet texture of the boots, the sleek gloss of the car paint, and the ultra-smooth, dewy quality of her skin.
+```
+
+[Source](https://prompthero.com/prompt/044079fd95e-nano-banana-nano-banana-2-hyper-realistic-vertical-full-body-of-a-girl-at-a-car-show-captured-with-a-canon-eos-r5-and-an)
+
+---
+
+<a id="prompthero-50568ac83a7"></a>
+
+## The uploaded woman stands by a river\. The setting \.\.\.
+
+<a href="https://cdn.prompthero.com/flj69vgmjvx6u6b51wmp45fd71-seedream-4-seedream-45-the-uploaded-woman-stands-by-a-river-the-setting-sun-a-fiery-sunset-golden-clouds-and-golden-ripples-shimmer-in.jpeg"><img src="https://cdn.prompthero.com/flj69vgmjvx6u6b51wmp45fd71-seedream-4-seedream-45-the-uploaded-woman-stands-by-a-river-the-setting-sun-a-fiery-sunset-golden-clouds-and-golden-ripples-shimmer-in.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+The uploaded woman stands by a river. The setting sun, a fiery sunset, golden clouds, and golden ripples shimmer in the water, creating irregular reflections and contrasting sparse and dense tones. Dark tones, black textures, orange tints, and shimmering textures are all visible. Close up, her hair, tousled and backlit, gracefully emerges from the water's surface. She tilts her head to adjust her hair. Her curves are accentuated by a soaking wet lace dress, and water droplets glisten as they trickle down her skin. Sunlight reflects off the water, casting a golden halo on her face and flowing dress. Waves solidify around her, creating a dramatic sunset atmosphere. The image is warm, serene, dreamlike, and full of poetic beauty. This image was captured with a 50mm lens, f/2.8 aperture, 1/125 second shutter speed, and ISO 100. The shallow depth of field, high angle, and close-up of her body create a tightly composed, realistic style.
+```
+
+[Source](https://prompthero.com/prompt/50568ac83a7-seedream-4-seedream-45-the-uploaded-woman-stands-by-a-river-the-setting-sun-a-fiery-sunset-golden-clouds-and-golden-ripples-shimmer-in)
+
+---
+
+<a id="prompthero-56909e59074"></a>
+
+## Use the provided reference image 1 as the primary \.\.\.
+
+<a href="https://cdn.prompthero.com/v1_7ec571e21e0c7b1e777951c235-riverflow-riverflow-25-use-the-provided-reference-image-1-as-the-primary-visual-style-reference-match-its-color-palette-lighting-texture-composition-rhythm.jpg"><img src="https://cdn.prompthero.com/v1_7ec571e21e0c7b1e777951c235-riverflow-riverflow-25-use-the-provided-reference-image-1-as-the-primary-visual-style-reference-match-its-color-palette-lighting-texture-composition-rhythm.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Use the provided reference image 1 as the primary visual style reference. Match its color palette, lighting, texture, composition rhythm, and artistic treatment while recreating the person from image 2
+```
+
+By [@chorlo](https://prompthero.com/prompt/56909e59074-riverflow-riverflow-25-use-the-provided-reference-image-1-as-the-primary-visual-style-reference-match-its-color-palette-lighting-texture-composition-rhythm)
+
+---
+
+<a id="prompthero-6621703c42a"></a>
+
+## A portrait of a young beautiful girl, smiling, Asy\.\.\.
+
+<a href="https://cdn.prompthero.com/v3o27j2aldidnfe4twfeb3wgpbq8-stable-diffusion-xl-base-09-all-my-works-use-advanced-process-ie-comfyui-baseline-model-juggernautxlv7-refiner-model-sdxl-1009safetensors-workflow-seargesdxl43-prompt-generator-llama2-a-portrait-of-a-young-beautiful-girl-smiling-asymmetrical-cut-hair-style-fall-dress-outdoor-view-captured-by-randomly-selected.png"><img src="https://cdn.prompthero.com/v3o27j2aldidnfe4twfeb3wgpbq8-stable-diffusion-xl-base-09-all-my-works-use-advanced-process-ie-comfyui-baseline-model-juggernautxlv7-refiner-model-sdxl-1009safetensors-workflow-seargesdxl43-prompt-generator-llama2-a-portrait-of-a-young-beautiful-girl-smiling-asymmetrical-cut-hair-style-fall-dress-outdoor-view-captured-by-randomly-selected.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A portrait of a young beautiful girl, smiling, Asymmetrical Cut hair style, fall dress, outdoor view, captured by {randomly selected]} photographer. This image, characterized by its Minimalism style and outdoor  background that was recognized as a contest winner. It has been featured on CG Society.
+```
+
+By [@JBlack16062205](https://prompthero.com/prompt/6621703c42a-stable-diffusion-xl-base-09-all-my-works-use-advanced-process-ie-comfyui-baseline-model-juggernautxlv7-refiner-model-sdxl-1009safetensors-workflow-seargesdxl43-prompt-generator-llama2-a-portrait-of-a-young-beautiful-girl-smiling-asymmetrical-cut-hair-style-fall-dress-outdoor-view-captured-by-randomly-selected)
+
+---
+
+<a id="prompthero-334682387fa"></a>
+
+## Ultra-realistic podcast setup with a stylish woman\.\.\.
+
+<a href="https://cdn.prompthero.com/e1xe9bqf3gwdj8ypjzuu92t0ymkk-nano-banana-nano-banana-ultra-realistic-podcast-setup-with-a-stylish-woman-seated-at-a-wooden-table-minimalist-decor-with-a-small-green-plant.jpeg"><img src="https://cdn.prompthero.com/e1xe9bqf3gwdj8ypjzuu92t0ymkk-nano-banana-nano-banana-ultra-realistic-podcast-setup-with-a-stylish-woman-seated-at-a-wooden-table-minimalist-decor-with-a-small-green-plant.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Ultra-realistic podcast setup with a stylish woman seated at a wooden table, minimalist decor with a small green plant beside the microphone, natural lighting from the side window. Wearing elegant beige outfit, calm and confident look. Shot on Sony Alpha 7R V, 35mm lens. Face identical to the attached reference image of Susana Cisne. (Front angle.)
+```
+
+[Source](https://prompthero.com/prompt/334682387fa-nano-banana-nano-banana-ultra-realistic-podcast-setup-with-a-stylish-woman-seated-at-a-wooden-table-minimalist-decor-with-a-small-green-plant)
+
+---
+
+<a id="prompthero-ab7e4defbcd"></a>
+
+## Selfie en primer plano, tomado con teléfono móvil\.\.\.\.
+
+<a href="https://cdn.prompthero.com/exo2mtma99rxezysg17dsnq81s-nano-banana-nano-banana-pro-selfie-en-primer-plano-tomado-con-telfono-mvil-yo-usa-la-cara-del-modelo-de-la-imagen-referencia-del-usuario.jpeg"><img src="https://cdn.prompthero.com/exo2mtma99rxezysg17dsnq81s-nano-banana-nano-banana-pro-selfie-en-primer-plano-tomado-con-telfono-mvil-yo-usa-la-cara-del-modelo-de-la-imagen-referencia-del-usuario.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Selfie en primer plano, tomado con teléfono móvil. Yo (usa la cara del modelo de la imagen referencia del usuario) aparezco a la izquierda de la imagen. El esta se seca un selfie con el personaje de Saruman del Señor de los anillos, en una locación icónica de la pelicula del protagonista. Estilo realista fotográfico. Se vislumbran algunos elementos (pocos) que delatan que estamos en un set de grabación. NO debe verse ningún celular tomando la foto en las escenas. Todo tiene un ambiente navideño, los personajes llevan jersey navideños pero sin perder sus ropas reconocidas
+```
+
+[Source](https://prompthero.com/prompt/ab7e4defbcd-nano-banana-nano-banana-pro-selfie-en-primer-plano-tomado-con-telfono-mvil-yo-usa-la-cara-del-modelo-de-la-imagen-referencia-del-usuario)
+
+---
+
+<a id="prompthero-d3648e18c4a"></a>
+
+## Close-up portrait of a woman \(Same face as referen\.\.\.
+
+<a href="https://cdn.prompthero.com/tuth8u3qge4h5bwoi2ic5hwp0h-stable-diffusion-35-large-close-up-portrait-of-a-woman-same-face-as-reference-imagelooking-directly-at-the-camera-her-face-and-neck-are.jpeg"><img src="https://cdn.prompthero.com/tuth8u3qge4h5bwoi2ic5hwp0h-stable-diffusion-35-large-close-up-portrait-of-a-woman-same-face-as-reference-imagelooking-directly-at-the-camera-her-face-and-neck-are.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Close-up portrait of a woman (Same face as reference image)looking directly at the camera. Her face and neck are mostly obscured by deep shadow. A single, narrow horizontal band of light cuts across her face, illuminating only her eyes and the bridge of his nose. He has a strong, defined jawline and short, textured hair. She is wearing a simple black shirt. The background is a plain, overcast grayish-blue sky. Dramatic, high-contrast lighting creates a moody, cinematic atmosphere.
+```
+
+[Source](https://prompthero.com/prompt/d3648e18c4a-stable-diffusion-35-large-close-up-portrait-of-a-woman-same-face-as-reference-imagelooking-directly-at-the-camera-her-face-and-neck-are)
 
 ---
 

@@ -22,102 +22,6 @@ By [@Diplomeme](https://x.com/Diplomeme/status/2103429083652821045)
 
 ---
 
-<a id="freestylefly-case-150"></a>
-
-## 品牌徽标设计图
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case150.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case150.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-A bright, summery commercial product photography shot featuring a refreshing beverage on a weathered wooden table. In the sharp foreground, there is 1 tall glass filled with a golden, bubbly iced drink garnished with 1 lemon slice and a sprig of rosemary, sitting next to 1 silver aluminum can covered in cold condensation. The can prominently displays the English text {argument name="product name" default="TOKYO HIGHBALL"} below a small gold star logo, featuring a graphic of the drink itself and the Japanese text "アルコール分 7%" near the bottom. To the right of the can, 2 cut lemon wedges rest on the table. In the softly blurred background, a sunny beach scene unfolds with sparkling turquoise water and a clear blue sky. Standing to the left in the background is 1 young woman with long brown hair, wearing a white sleeveless top and a light blue skirt, looking out toward the ocean. Floating elegantly in the sky above the scene is the Japanese text {argument name="catchphrase" default="夏、これがいい。"}. The overall lighting is radiant and inviting, with sparkling bokeh and lens flares emphasizing the crisp, cold, and refreshing atmosphere of a perfect summer day.
-```
-
-By [@highball\_cho](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-150)
-
----
-
-<a id="freestylefly-case-313"></a>
-
-## 电商商品展示设计
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case313.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case313.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-[中文] { "style": "超写实奢华化妆品产品摄影", "composition": { "color_scheme": "戏剧性的单色蓝紫色", "resolution": "8K超高分辨率", "depth": "电影级景深", "aesthetic": "高端香氛护肤品广告风格" }, "product": { "type": "软管包装", "finish": "缎面质感", "color": "长春花蓝", "label": "NUBELLA", "typography": "优雅的银色字体", "cap": "反光金属铬盖", "position": "垂直居中" }, "surroundings": { "smoke": { "type": "墨水般的旋涡云雾", "colors": [ "薰衣草色", "靛蓝色", "冰蓝色" ], "texture": "柔软、翻腾", "interaction": "环绕在产品周围" }, "flowers": { "primary": [ { "color": "紫色", "details": "错综复杂的花瓣细节", "center": "鲜艳的黄色" }, { "color": "紫丁香色", "details": "错综复杂的花瓣细节", "center": "鲜艳的黄色" } ], "secondary": { "type": "细小的紫罗兰色花朵", "purpose": "增加立体感" } } }, "lighting": { "direction": "来自左上方的柔和定向照明", "effects": [ "突显软管的光滑曲度", "为金属盖增添微妙的光泽", "在烟雾中营造深度" ] }, "background": { "blend": "无缝的冷色调蓝色和紫色调", "enhancement": "空灵的花香美学" }, "details": "花瓣和蒸汽的超精细纹理" } [English] { "style": "Ultra-realistic luxury cosmetic product photography", "composition": { "color_scheme": "Dramatic monochromatic blue-violet", "resolution": "8K ultra-high resolution", "depth": "Cinematic depth", "aesthetic": "High-end perfumed skincare advertising style" }, "product": { "type": "Squeeze tube", "finish": "Satin-finish", "color": "Periwinkle-blue", "label": "NUBELLA", "typography": "Elegant silver", "cap": "Reflective metallic chrome", "position": "Vertically centered" }, "surroundings": { "smoke": { "type": "Ink-like swirling clouds", "colors": [ "Lavender", "Indigo", "Icy blue" ], "texture": "Soft, billowing", "interaction": "Wrapping around the product" }, "flowers": { "primary": [ { "color": "Purple", "details": "Intricate petal details", "center": "Vibrant yellow" }, { "color": "Lilac", "details": "Intricate petal details", "center": "Vibrant yellow" } ], "secondary": { "type": "Tiny violet blossoms", "purpose": "Added dimension" } } }, "lighting": { "direction": "Soft directional lighting from upper left", "effects": [ "Highlights smooth curvature of the tube", "Adds subtle sheen to metallic cap", "Creates depth within smoke plumes" ] }, "background": { "blend": "Seamless cool blue and purple tones", "enhancement": "Ethereal floral fragrance aesthetic" }, "details": "Hyper-detailed textures of petals and vapor" }
-```
-
-By [@Fujimoto\_hina](https://x.com/Fujimoto_hina/status/2027903683154088431)
-
----
-
-<a id="freestylefly-case-386"></a>
-
-## 品牌包络产品广告
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case386.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case386.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-The Brand Envelope | GPT Image-2 Prompt #89 This takes any product photo and wraps it in your specific brand world. Different product each time. Same brand, every time. PHASE 1 / ANCHOR: Describe [BRAND IDENTITY] in 2 lines. Palette, texture, mood. PHASE 2 / INJECT: Place [PRODUCT] inside that brand world, not the reverse. PHASE 3 / FORMAT: Set [OUTPUT FORMAT]. Hero, square ad, or story. PHASE 4 / SIGNATURE: Apply [BRAND ELEMENT]. Grain, shadow, or overlay. Swap: [BRAND IDENTITY] / [PRODUCT] / [FORMAT]
-```
-
-By [@SRKDAN](https://x.com/SRKDAN/status/2051482047248560393)
-
----
-
-<a id="freestylefly-case-404"></a>
-
-## 豪华社媒破屏商业广告
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case404.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case404.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-动态的豪华商业广告海报，特色是超现实3D渲染的充满活力的年轻女性，以上传的女性面部作为参考，穿着高级亮橙色设计师服装、豪华配饰以及时尚的金色墨镜，自信地从一个巨大的金色智能手机屏幕中爆发出色。她的姿势有力且时尚，一只运动鞋通过强烈的强制透视戏剧性地穿过数字显示屏，踏入现实。 构图在前台强调她白色豪华运动鞋，带有纹理口香糖鞋底，通过电影般的广角镜头失真和浅景深增强。漂浮的闪亮3D社交媒体图标、金色几何元素和豪华品牌图形环绕着她，营造出高端影响者营销美学。 明亮的摄影棚灯光营造出充满活力的优质促销氛围，金属金色手机边缘的丰富反射与哑光织物质地形成对比。主导的橙色、白色和金色调色板传递出超现代豪华X / Twitter 广告氛围。干净的白色背景上带有大胆的编辑排版、优质软件品牌元素、优雅的UI图形、漂浮的互动图标以及时尚的二维码区域。 超现实8K品质、电影般的阴影、精致的商业艺术指导、豪华女性能量、时尚营销美学、现代社交媒体品牌、闪亮反射以及高端数字广告风格。 宽高比：3:4。
-```
-
-By [@you1873118](https://x.com/you1873118/status/2052624395932455061)
-
----
-
-<a id="freestylefly-case-455"></a>
-
-## 巨型舒适洞洞鞋 Campaign
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case455.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case455.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-Hyper-realistic premium product advertisement: an oversized futuristic comfort clog sits on a smooth glossy reflective floor. A modern model in soft neutral-toned athleisure (off-white / beige) leans casually against the giant shoe with a relaxed, confident posture. Backdrop: clean gradient flowing from soft sky blue into subtle lavender, with massive bold sans-serif typography reading "STEP INTO EASE" stretched vertically, partially tucked behind the subject. Lighting: high-end studio lighting, soft highlights, gentle floor reflections, and a subtle rim light tracing the model and the product for depth. Composition: editorial magazine layout, subject perfectly centered, generous negative space, luxury campaign mood. Small minimal copy at the bottom: "Designed for all-day comfort. Made to move with you." Style: ultra-clean Apple-style minimalism crossed with a fashion campaign, hyper-realistic, premium commercial photography, 8K, razor-sharp detail.
-```
-
-By [@iamaiistudio](https://x.com/iamaiistudio/status/2057281549851377866)
-
----
-
-<a id="freestylefly-case-462"></a>
-
-## 复古日系迷你橡皮商品包装
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case462.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case462.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-添付されたキャラクターシートをSTRICTなデザインリファレンスとして使用すること。 キャラクターの顔、髪型、目の形、プロポーションは絶対に変更しない。 ■目的： キャラクターを日本の「ちび消しゴム商品」として完全に商品化し、 実際に文房具売り場やガチャで販売されているようなリアルなパッケージ商品写真を作成する。 ■コンセプト： 「100円ショップや文房具店で売られている袋入りちび消しゴム商品」 ■消しゴム本体： （※前回と同じ仕様を完全維持） - 強いデフォルメちびキャラ - 厚みのあるブロック形状 - 完全マットなラバー素材 - 微細な粒子・粉・削れ・摩耗あり - 印刷ズレ・色ブレあり - 50個以上のランダム構成 ■パッケージ（超重要）： - 小さな透明ビニール袋（OPP袋） - 上部に紙ヘッダー（吊り下げ用の穴あり） - ヘッダーはややチープな印刷（軽いズレ・インクのムラ） - ビニールはシワあり、やや曇り、静電気で中身に張り付く - 一部空気が入ってふくらみあり - シール部分に軽いヨレ ■グラフィックデザイン： - 日本の子供向け文房具風デザイン - ポップでカラフル（ピンク・黄色・水色ベース） - 手書き風フォントや丸文字 - 商品名ロゴ（オリジナルでOK） - 「ミニけし」「ちびけし」などの表記 - 星・ハート・キラキラ装飾 ■情報要素（リアル感強化）： - JANコード（バーコード） - 「対象年齢6才以上」 - 「食べられません」注意書き - 「全◯種」や「ランダム封入」 - 小さな会社名（架空） - MADE IN JAPAN or CHINA表記 ■構図： - パッケージがメインで画面中央 - 周囲に少しだけこぼれた消しゴム - 1〜2個は袋から出ている - 指先が1つをつまもうとしている演出 - 一部フレームアウトで自然さ ■レア要素： - 蛍光カラーやグラデーションの特別個体を1つ混ぜる - 視線誘導として目立つ位置に配置 ■ライティング： - 明るい自然光（ややハイキー） - 柔らかい影 - 商品写真のような清潔感 ■カメラ： - マクロ寄り - 浅い被写界深度 - 中央シャープ ■背景： - 白〜パステルのテーブル - ほんのりドットやポップ柄 - シンプルで清潔 ■禁止： - プラスチック感 - glossy表現 - 高級すぎる質感（安っぽさが正解） - 完璧すぎる印刷 ■出力： - 実在する商品にしか見えないレベル - コンビニや100均にありそうなリアリティ - SNSで「これ欲しい」と思わせる完成度
-```
-
-By [@ZetoGroovin](https://x.com/ZetoGroovin/status/2058408514247410003)
-
----
-
 <a id="prompthero-0f6e3a2c41c"></a>
 
 ## Premium Nike sneaker with subtle red energy whisps\.\.\.
@@ -323,6 +227,102 @@ A minimalistic, modern cream-colored bottle with a matte finish, placed diagonal
 ```
 
 By [@chorlo](https://prompthero.com/prompt/609e486c89b-sora-v1-a-minimalistic-modern-cream-colored-bottle-with-a-matte-finish-placed-diagonally-on-a-textured-sandy-surface-the-bottle-features)
+
+---
+
+<a id="prompthero-2611f1aeb6d"></a>
+
+## food photography,cheese cake,blueberries,cinnamon,\.\.\.
+
+<a href="https://cdn.prompthero.com/jeaks3zzc5ck07dm6xxjq7001mbb-midjourney-51-food-photographycheese-cakeblueberriescinnamonin-a-luxurious-michelin-kitchen-style-depth-of-field-ultra-detaileduplightnatural-features-q-1.png"><img src="https://cdn.prompthero.com/jeaks3zzc5ck07dm6xxjq7001mbb-midjourney-51-food-photographycheese-cakeblueberriescinnamonin-a-luxurious-michelin-kitchen-style-depth-of-field-ultra-detaileduplightnatural-features-q-1.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+food photography,cheese cake,blueberries,cinnamon,in a luxurious Michelin kitchen style, depth of field, ultra detailed,uplight,natural features --q 1
+```
+
+[Source](https://prompthero.com/prompt/2611f1aeb6d-midjourney-51-food-photographycheese-cakeblueberriescinnamonin-a-luxurious-michelin-kitchen-style-depth-of-field-ultra-detaileduplightnatural-features-q-1)
+
+---
+
+<a id="prompthero-7300b29c8ec"></a>
+
+## Porshe 911 :: Harsh, directional light from behind\.\.\.
+
+<a href="https://cdn.prompthero.com/hnwpi9faxutt41yly7nvrple45-nano-banana-nano-banana-2-porshe-911-harsh-directional-light-from-behind-busy-background-with-lots-of-activity-car-positioned-in-the-center-of-the.png"><img src="https://cdn.prompthero.com/hnwpi9faxutt41yly7nvrple45-nano-banana-nano-banana-2-porshe-911-harsh-directional-light-from-behind-busy-background-with-lots-of-activity-car-positioned-in-the-center-of-the.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Porshe 911 :: Harsh, directional light from behind :: Busy background with lots of activity :: Car positioned in the center of the frame :: Busy urban street with lots of people and cars :: Reflection of car in a store window :: Close-up shot of car's exhaust pipes and diffuser :: Pedestrians walking in front of car to show off its size :: Added black and white filter for a gritty, urban look :: High-angle shot to capture the busy street scene :: Prime lens for a sharper image with more bokeh :: ultra detailed :: photorealistic --ar 9:16 --s 50
+```
+
+[Source](https://prompthero.com/prompt/7300b29c8ec-nano-banana-nano-banana-2-porshe-911-harsh-directional-light-from-behind-busy-background-with-lots-of-activity-car-positioned-in-the-center-of-the)
+
+---
+
+<a id="prompthero-48770678cd9"></a>
+
+## A hyper-realistic, matte gray armored personnel ca\.\.\.
+
+<a href="https://cdn.prompthero.com/mluilf6w8am073cucnk2gi6xl36a-sora-v1-a-hyper-realistic-matte-gray-armored-personnel-carrier-with-a-boxy-angular-design-the-vehicle-has-a-robust-front-bumper.png"><img src="https://cdn.prompthero.com/mluilf6w8am073cucnk2gi6xl36a-sora-v1-a-hyper-realistic-matte-gray-armored-personnel-carrier-with-a-boxy-angular-design-the-vehicle-has-a-robust-front-bumper.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A hyper-realistic, matte gray armored personnel carrier with a boxy, angular design. The vehicle has a robust front bumper with integrated circular headlights and a wide horizontal-slat grille. Its windshield and side windows are narrow, tinted black, and appear bullet-resistant. The body is elevated with large, rugged off-road tires featuring deep treads, designed for extreme terrain. The side panels are smooth with multiple small, square hatches or viewports along the length of the vehicle. The vehicle has a functional, military-industrial aesthetic with no visible markings or insignia, set against a minimal, bright background to emphasize the machine’s form and details. The lighting highlights the texture of the armored plating, shadows cast under the vehicle enhance its height and clearance. Style tags: hyper-realistic, military vehicle, armored transport, off-road, industrial design, high detail, clean background
+```
+
+[Source](https://prompthero.com/prompt/48770678cd9-sora-v1-a-hyper-realistic-matte-gray-armored-personnel-carrier-with-a-boxy-angular-design-the-vehicle-has-a-robust-front-bumper)
+
+---
+
+<a id="prompthero-aa11f7dc49f"></a>
+
+## character wearing headphones, lost in music, dark \.\.\.
+
+<a href="https://cdn.prompthero.com/j775o5s8jmj69mhfnxoizyjs0m6b-midjourney-7-character-wearing-headphones-lost-in-music-dark-room-lit-by-neon-signs-any-enthusiastic-listening-to-music-urban-night-club.png"><img src="https://cdn.prompthero.com/j775o5s8jmj69mhfnxoizyjs0m6b-midjourney-7-character-wearing-headphones-lost-in-music-dark-room-lit-by-neon-signs-any-enthusiastic-listening-to-music-urban-night-club.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+character wearing headphones, lost in music, dark room lit by neon signs, any, Enthusiastic, Listening to music, Urban night club
+```
+
+[Source](https://prompthero.com/prompt/aa11f7dc49f-midjourney-7-character-wearing-headphones-lost-in-music-dark-room-lit-by-neon-signs-any-enthusiastic-listening-to-music-urban-night-club)
+
+---
+
+<a id="prompthero-b0ea8c28437"></a>
+
+## 3D printed external hard drive rack, cloud shapess\.\.\.
+
+<a href="https://cdn.prompthero.com/04n8oxg70pg1xwrhibzk5chrs765-flux-flux-11-pro-3d-printed-external-hard-drive-rack-cloud-shapess-on-he-sides-high-quality-intricate-details-smooth-curved-surfaces-futuristic-avant.jpg"><img src="https://cdn.prompthero.com/04n8oxg70pg1xwrhibzk5chrs765-flux-flux-11-pro-3d-printed-external-hard-drive-rack-cloud-shapess-on-he-sides-high-quality-intricate-details-smooth-curved-surfaces-futuristic-avant.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+3D printed external hard drive rack, cloud shapess on he sides, high quality intricate details, smooth curved surfaces, futuristic avant-garde design, shiny durable plastic material, white color, dramatic lighting, tech product photography
+```
+
+[Source](https://prompthero.com/prompt/b0ea8c28437-flux-flux-11-pro-3d-printed-external-hard-drive-rack-cloud-shapess-on-he-sides-high-quality-intricate-details-smooth-curved-surfaces-futuristic-avant)
+
+---
+
+<a id="prompthero-b73da03ae26"></a>
+
+## A futuristic, minimalist cube-shaped speaker in vi\.\.\.
+
+<a href="https://cdn.prompthero.com/gilpp4aedvbssd2ngbui1d08a1-hero-10-a-futuristic-minimalist-cube-shaped-speaker-in-vibrant-fluorescent-orange-featuring-a-perforated-speaker-grille-bold-volume-knobs-one-black.jpeg"><img src="https://cdn.prompthero.com/gilpp4aedvbssd2ngbui1d08a1-hero-10-a-futuristic-minimalist-cube-shaped-speaker-in-vibrant-fluorescent-orange-featuring-a-perforated-speaker-grille-bold-volume-knobs-one-black.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A futuristic, minimalist cube-shaped speaker in vibrant fluorescent orange, featuring a perforated speaker grille, bold volume knobs (one black and one orange), and a black lightning bolt logo on the side. The device is connected via a braided black cable and rests on a warm, gradient orange background. The design is sleek and industrial, with visible screws and subtle labeling, resembling high-end tech or concept art for a gadget.
+```
+
+[Source](https://prompthero.com/prompt/b73da03ae26-hero-10-a-futuristic-minimalist-cube-shaped-speaker-in-vibrant-fluorescent-orange-featuring-a-perforated-speaker-grille-bold-volume-knobs-one-black)
 
 ---
 

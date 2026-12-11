@@ -1,8 +1,8 @@
 # characters
 
-[← Home](../README.md) · Page 1 / 6
+[← Home](../README.md) · Page 1 / 5
 
-**1** · [2](characters-2.md) · [3](characters-3.md) · [4](characters-4.md) · [5](characters-5.md) · [6](characters-6.md)
+**1** · [2](characters-2.md) · [3](characters-3.md) · [4](characters-4.md) · [5](characters-5.md)
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
@@ -51,86 +51,6 @@ Use the same uploaded woman as the character reference and preserve her identity
 ```
 
 By [@Alina\_with\_Ai](https://x.com/Alina_with_Ai/status/2100057357376192992)
-
----
-
-<a id="freestylefly-case-27"></a>
-
-## 人物角色设定图
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case27.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case27.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-{ "type": "collection of instant photos", "setting": "laid out flat on a white fabric surface", "character": { "hair": "{argument name=\"hair color\" default=\"long pink hair with blue inner color\"}", "outfit": "{argument name=\"outfit\" default=\"black and white maid uniform with frilly headband and black ribbons\"}", "eyes": "reddish-pink" }, "layout": { "arrangement": "two rows of five polaroid photos", "count": 10, "photos": [ { "position": "top row 1", "description": "holding a pink heart cushion" }, { "position": "top row 2", "description": "winking, making a peace sign" }, { "position": "top row 3", "description": "making a hand heart, pink heart doodle on the bottom border" }, { "position": "top row 4", "description": "resting chin on hands, gentle smile" }, { "position": "top row 5", "description": "holding a red rose, winking" }, { "position": "bottom row 1", "description": "finger to lips, shy expression" }, { "position": "bottom row 2", "description": "holding a small pink cake" }, { "position": "bottom row 3", "description": "winking, hand near face, signature '{argument name=\"signature text\" default=\"Hanashi\"}' and heart doodle on border" }, { "position": "bottom row 4", "description": "holding a pink bunny plushie, sparkle doodles, signature '{argument name=\"signature text\" default=\"Hanashi\"}' and bunny doodle on border" }, { "position": "bottom row 5", "description": "winking, sparkle doodles, message '{argument name=\"message text\" default=\"いつも応援ありがとう！これからもよろしくね♪\"}' and signature '{argument name=\"signature text\" default=\"Hanashi\"}' on border" } ] } }
-```
-
-By [@anemone\_sd](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-27)
-
----
-
-<a id="freestylefly-case-155"></a>
-
-## 人物角色设定图
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case155.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case155.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-Create {argument name="items" default="fan goods"} for a standard {argument name="character type" default="Vtuber"} in {argument name="style" default="live-action"}
-```
-
-By [@wtry1102](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-155)
-
----
-
-<a id="freestylefly-case-208"></a>
-
-## 樱花树下害羞双马尾少女
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case208.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case208.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-[中文] 生成一张高质量二次元美少女图片。 角色设定： - 年龄：17岁 - 发型：双马尾，颜色：樱花粉，发梢带点渐变紫色 - 眼睛：大而明亮，紫色瞳孔，有星星高光 - 服装：JK制服，白色衬衫，深蓝色格子裙，红色领结 - 配饰：白色过膝袜，棕色小皮鞋，头上戴一个粉色蝴蝶结 风格要求： - 日系动画风格，线条清晰 - 色彩鲜艳，对比度高 - 光影柔和，有层次感 - 背景：樱花树下，花瓣飘落，远处是学校教学楼  表情：微笑，有点害羞 姿势：站姿，双手放在身后，身体微微前倾 比例：16:9（手机壁纸） 质量：8K，超精细，细节丰富 [English] Generate a high-quality anime beautiful girl image. Character setting: - Age: 17 years old - Hairstyle: twin tails, color: cherry blossom pink, hair tips with a bit of gradient purple - Eyes: large and bright, purple pupils, with star highlights - Clothing: JK uniform, white shirt, dark blue plaid skirt, red bow tie - Accessories: white over-the-knee socks, brown leather shoes, wearing a pink bow on the head Style requirements: - Japanese animation style, clear lines - bright colors, high contrast - soft light and shadow, with a sense of layering - Background: under the cherry blossom tree, petals falling, school teaching building in the distance  Expression: smiling, a bit shy Pose: standing posture, hands placed behind the back, body slightly leaning forward Proportion: 16:9 (mobile wallpaper) Quality: 8K, ultra-fine, rich in details
-```
-
-By [@joshesye](https://x.com/joshesye/status/2046593124646928397)
-
----
-
-<a id="freestylefly-case-271"></a>
-
-## 人物角色设定图
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case271.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case271.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-[中文] お借りして噂のGPT-Image-2でキャラシート作ってみましたｽｺﾞｯ(๑°ㅁ°๑)‼✧更に色々指示してあげたらもっといい感じになりそう✨キャラは以前チャッピーにお願いして描いて貰った我が分身です( *¯ ꒳¯*) [English] I borrowed it and tried making a character sheet using the rumored GPT-Image-2 Awesome(๑°ㅁ°๑)‼✧ It seems like it would turn out even better if I gave it various more instructions✨ The character is my alter ego that I asked Chappy to draw for me before( *¯ ꒳¯*) #GPTimage #AIgenerated
-```
-
-By [@tsubaki\_ew](https://x.com/tsubaki_ew/status/2045259289993048284)
-
----
-
-<a id="freestylefly-case-397"></a>
-
-## 街舞角色设定参考图
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case397.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case397.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-角色设定图布局，聚焦于一位18岁的亚裔女性街舞舞者。包含4个大型、高细节度的全身动态舞姿（突出舞蹈动作，面部清晰）。侧边附一条清晰的多角度参考条，仅含3个精细头部特写（正面、侧面、3/4侧面）。最大限度减少文字元素，将像素空间优先用于面部细节刻画。背景为粗砺工业风，搭配写实光影效果
-```
-
-By [@ChangningL29508](https://x.com/ChangningL29508/status/2052229452080591276)
 
 ---
 
@@ -326,6 +246,86 @@ Create a premium industrial mascot character for a crawler undercarriage and con
 
 ---
 
-**1** · [2](characters-2.md) · [3](characters-3.md) · [4](characters-4.md) · [5](characters-5.md) · [6](characters-6.md)
+<a id="prompthero-4c30f52eae3"></a>
+
+## Pixar-style 3D render, highly detailed character d\.\.\.
+
+<a href="https://cdn.prompthero.com/dwkzo6y1q0tfwpiew9i961oabx-hero-10-pixar-style-3d-render-highly-detailed-character-design-a-muscular-buff-pomegranate-character-with-big-strong-arms-six-pack-abs.jpeg"><img src="https://cdn.prompthero.com/dwkzo6y1q0tfwpiew9i961oabx-hero-10-pixar-style-3d-render-highly-detailed-character-design-a-muscular-buff-pomegranate-character-with-big-strong-arms-six-pack-abs.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Pixar-style 3D render, highly detailed character design. A muscular, buff pomegranate character with big strong arms, six-pack abs, and powerful legs. The pomegranate has a tough confident face with expressive cartoon eyes, a fierce smirk, and a royal crown-shaped calyx on top of his head like a natural king's crown. His body is deep crimson red with smooth leathery pomegranate skin texture. His chest is slightly cracked open revealing glowing ruby-red juicy seeds inside like gems beneath the surface. He is flexing his muscles in a powerful heroic pose. Red juice droplets on his skin like warrior sweat. Soft cinematic Pixar lighting, dramatic rim light with deep red and golden tones, subsurface scattering on the red skin, vibrant saturated colors, clean studio background with subtle dark gradient. Ultra detailed, 8K quality, Pixar Disney animation style, 3D CGI, octane render, hyper-realistic cartoon shading
+```
+
+[Source](https://prompthero.com/prompt/4c30f52eae3-hero-10-pixar-style-3d-render-highly-detailed-character-design-a-muscular-buff-pomegranate-character-with-big-strong-arms-six-pack-abs)
+
+---
+
+<a id="prompthero-4c85ab1c267"></a>
+
+## photorealistic, lotr, A tiny red dragon curled up \.\.\.
+
+<a href="https://cdn.prompthero.com/8lon55exc2kza74g2biqy6hkait6-stable-diffusion-xl-base-09-photorealistic-lotr-a-tiny-red-dragon-curled-up-asleep-inside-a-nest-soft-focus-fstop-28-focallength-50mm-macro-lens.png"><img src="https://cdn.prompthero.com/8lon55exc2kza74g2biqy6hkait6-stable-diffusion-xl-base-09-photorealistic-lotr-a-tiny-red-dragon-curled-up-asleep-inside-a-nest-soft-focus-fstop-28-focallength-50mm-macro-lens.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+photorealistic, lotr, A tiny red dragon curled up asleep inside a nest, (Soft Focus), (f_stop 2.8), (focal_length 50mm) macro lens f/2.8, medieval wizard table, (pastel) colors, (cozy) morning light filtering through a nearby window, (whimsical) steam shapes, captured with a (Canon EOS R5), highlighting (serene) comfort, medieval, dnd, rpg, 3d, 16K, 8K
+```
+
+[Source](https://prompthero.com/prompt/4c85ab1c267-stable-diffusion-xl-base-09-photorealistic-lotr-a-tiny-red-dragon-curled-up-asleep-inside-a-nest-soft-focus-fstop-28-focallength-50mm-macro-lens)
+
+---
+
+<a id="prompthero-5a164cf1d00"></a>
+
+## A stylized female flight attendant in uniform with\.\.\.
+
+<a href="https://cdn.prompthero.com/34b41d10pyep5ictoyg361fbvif7-flux-flux-kontext-pro-a-stylized-female-flight-attendant-in-uniform-with-a-neat-hairstyle-expressive-wide-eyes-showing-urgency-3d-animation-style-cinematic.png"><img src="https://cdn.prompthero.com/34b41d10pyep5ictoyg361fbvif7-flux-flux-kontext-pro-a-stylized-female-flight-attendant-in-uniform-with-a-neat-hairstyle-expressive-wide-eyes-showing-urgency-3d-animation-style-cinematic.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A stylized female flight attendant in uniform with a neat hairstyle, expressive wide eyes showing urgency, 3D animation style, cinematic tone, background of airplane interior, Pixar or Disney-style character design
+```
+
+[Source](https://prompthero.com/prompt/5a164cf1d00-flux-flux-kontext-pro-a-stylized-female-flight-attendant-in-uniform-with-a-neat-hairstyle-expressive-wide-eyes-showing-urgency-3d-animation-style-cinematic)
+
+---
+
+<a id="prompthero-5c11bcbb373"></a>
+
+## Design a premium artistic modular character-buildi\.\.\.
+
+<a href="https://cdn.prompthero.com/hr6h5bavalgjigaa0owpz3tisb-hero-10-design-a-premium-artistic-modular-character-building-system-not-lego-not-toy-like-create-elegant-collectible-pieces-inspired-by-minimalist.jpeg"><img src="https://cdn.prompthero.com/hr6h5bavalgjigaa0owpz3tisb-hero-10-design-a-premium-artistic-modular-character-building-system-not-lego-not-toy-like-create-elegant-collectible-pieces-inspired-by-minimalist.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Design a premium artistic modular character-building system (not LEGO, not toy-like). Create elegant collectible pieces inspired by minimalist line art, Bauhaus, and Scandinavian design. Users can assemble expressive characters using interchangeable modular parts like eyes, ears, noses, mouths, and abstract shapes. All parts should be geometric, sculptural, and museum-quality art objects. No printed faces—expression comes from composition. Use magnetic or snap connections. Focus on creating a new category between contemporary sculpture and interactive design objects, suitable for adult collectors and interior display.
+```
+
+[Source](https://prompthero.com/prompt/5c11bcbb373-hero-10-design-a-premium-artistic-modular-character-building-system-not-lego-not-toy-like-create-elegant-collectible-pieces-inspired-by-minimalist)
+
+---
+
+<a id="prompthero-5d84ed4dbc8"></a>
+
+## A scene of a spaceship landing on an alien planet\.\.\.\.
+
+<a href="https://cdn.prompthero.com/u0x6d55bmhvtkfj365i04g40evbr-flux-flux-11-pro-a-scene-of-a-spaceship-landing-on-an-alien-planet-the-style-is-reminiscent-of-a-science-fiction-movie-with.jpg"><img src="https://cdn.prompthero.com/u0x6d55bmhvtkfj365i04g40evbr-flux-flux-11-pro-a-scene-of-a-spaceship-landing-on-an-alien-planet-the-style-is-reminiscent-of-a-science-fiction-movie-with.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A scene of a spaceship landing on an alien planet. The style is reminiscent of a science fiction movie, with a focus on the spaceships design and the alien planets landscape. The lighting is sharp and contrasting, highlighting the spaceship and the alien planets surface.
+```
+
+[Source](https://prompthero.com/prompt/5d84ed4dbc8-flux-flux-11-pro-a-scene-of-a-spaceship-landing-on-an-alien-planet-the-style-is-reminiscent-of-a-science-fiction-movie-with)
+
+---
+
+**1** · [2](characters-2.md) · [3](characters-3.md) · [4](characters-4.md) · [5](characters-5.md)
 
 [← Home](../README.md)

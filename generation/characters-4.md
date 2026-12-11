@@ -1,90 +1,10 @@
 # characters
 
-[← Home](../README.md) · Page 4 / 6
+[← Home](../README.md) · Page 4 / 5
 
-[1](characters.md) · [2](characters-2.md) · [3](characters-3.md) · **4** · [5](characters-5.md) · [6](characters-6.md)
+[1](characters.md) · [2](characters-2.md) · [3](characters-3.md) · **4** · [5](characters-5.md)
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
-
-<a id="prompthero-8835fde2fda"></a>
-
-## 1800s a sikh king, wearing turban and Japanese mec\.\.\.
-
-<a href="https://cdn.prompthero.com/b6qtmb1uxadqi2clpa82st52qkx9-midjourney-6-1800s-a-sikh-king-wearing-turban-and-japanese-mecha-exoskeleton-gundam-suit-warhammer-long-heavy-cape-the-carbon-fibre-exoskeleton.jpg"><img src="https://cdn.prompthero.com/b6qtmb1uxadqi2clpa82st52qkx9-midjourney-6-1800s-a-sikh-king-wearing-turban-and-japanese-mecha-exoskeleton-gundam-suit-warhammer-long-heavy-cape-the-carbon-fibre-exoskeleton.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-1800s a sikh king, wearing turban and Japanese mecha exoskeleton gundam suit warhammer; long heavy cape; the carbon fibre exoskeleton suit is engraved with gold Punjabi letters giving the suit magical powers; like billelis art, face covered with metal cover, front view, chest visible, subject in centre of image, kneeling down pose and picking up a flower in desolate desert, the armour is made of neo-futuristic technology, romanticise it, crossover between modern history and neo-futuristic technology, peaceful calm barren desert, background never-ending desert, daytime natural lighting, blink and miss details, inspired by Akira and star wars, painstaking attention paid to the details, blink and miss details, Akira Kurosawa, art by Norman Rockwell Syd mead Boris Vallejo Jean giraud moebius John Berkey Eugéne Delacroix Rembrandt Van Rijn, --v 6 --ar 5:8 --stylize 1000
-```
-
-[Source](https://prompthero.com/prompt/8835fde2fda-midjourney-6-1800s-a-sikh-king-wearing-turban-and-japanese-mecha-exoskeleton-gundam-suit-warhammer-long-heavy-cape-the-carbon-fibre-exoskeleton)
-
----
-
-<a id="prompthero-17135eeac2e"></a>
-
-## a realistic photo of world war one cyborg soldiar,\.\.\.
-
-<a href="https://cdn.prompthero.com/vp7yuhd0se9eva9kxqyyos2lspx3-flux-flux-11-pro-a-realistic-photo-of-world-war-one-cyborg-soldiar-one-hand-robot-futurastic-gun-in-a-aggrasive-battlefield-yell-nad.jpg"><img src="https://cdn.prompthero.com/vp7yuhd0se9eva9kxqyyos2lspx3-flux-flux-11-pro-a-realistic-photo-of-world-war-one-cyborg-soldiar-one-hand-robot-futurastic-gun-in-a-aggrasive-battlefield-yell-nad.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-a realistic photo of world war one cyborg soldiar, one hand robot, futurastic gun, in a aggrasive battlefield, yell nad charghinf toward enemy, soldiar attaking in background, smoke in air, fogy weather, 19 century photo style, quality of 19s picture, noisy, high quality, high teck but ww1 style, good hadn , good finger, reealistic skin, realistic cloth, fabric detail, fabric texture, highly texture, good
-```
-
-[Source](https://prompthero.com/prompt/17135eeac2e-flux-flux-11-pro-a-realistic-photo-of-world-war-one-cyborg-soldiar-one-hand-robot-futurastic-gun-in-a-aggrasive-battlefield-yell-nad)
-
----
-
-<a id="prompthero-75322d5747b"></a>
-
-## Full body view of a geisha-ninja fusion, set in a \.\.\.
-
-<a href="https://cdn.prompthero.com/xpa9haxzzp93m8erztbm63gldsax-flux-flux-11-pro-full-body-view-of-a-geisha-ninja-fusion-set-in-a-stylized-destroyed-japanese-village-detailed-ornamental-textures-her-kimono.jpg"><img src="https://cdn.prompthero.com/xpa9haxzzp93m8erztbm63gldsax-flux-flux-11-pro-full-body-view-of-a-geisha-ninja-fusion-set-in-a-stylized-destroyed-japanese-village-detailed-ornamental-textures-her-kimono.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-Full body view of a geisha-ninja fusion, set in a stylized, destroyed Japanese village. Detailed ornamental textures. Her kimono-armor hybrid is full of intricate red and black leaf designs, organic shapes, and flowing fabrics. Barefoot. Her pose is graceful and symbolic, with one hand resting on a katana. Her face is calm and mysterious, partially covered by an ornate mask. The background features stylized wooden house ruins, abstract cherry tree branches, and sparkling mosaic-like details. The composition is flat but rich, decorative, and harmonious. A Klimt-inspired Art Nouveau masterpiece, with a strong focus on form, fluidity, and ornamentation. High detail, full body, painterly texture.
-```
-
-[Source](https://prompthero.com/prompt/75322d5747b-flux-flux-11-pro-full-body-view-of-a-geisha-ninja-fusion-set-in-a-stylized-destroyed-japanese-village-detailed-ornamental-textures-her-kimono)
-
----
-
-<a id="prompthero-93443d90021"></a>
-
-## medium close up, stunning illustration of a demoni\.\.\.
-
-<a href="https://cdn.prompthero.com/b2vo60oiyvxgrqed5xyjibpcab9o-stable-diffusion-xl-base-09-medium-close-up-stunning-illustration-of-a-demonic-warrior-in-black-medieval-armor-masked-face-cloak-epic-composition-proud-stormy.png"><img src="https://cdn.prompthero.com/b2vo60oiyvxgrqed5xyjibpcab9o-stable-diffusion-xl-base-09-medium-close-up-stunning-illustration-of-a-demonic-warrior-in-black-medieval-armor-masked-face-cloak-epic-composition-proud-stormy.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-medium close up, stunning illustration of a demonic warrior in black medieval armor, masked face, cloak, epic composition, proud, stormy weather, foggy, dark fantasy, gloomy, dramatic, emotional depth, absurdres, maximum details, by Milo Manara and Russ Mills, detailed illustration, 8k, very intricate, insanely detailed
-```
-
-By [@ArtEnthusiast](https://prompthero.com/prompt/93443d90021-stable-diffusion-xl-base-09-medium-close-up-stunning-illustration-of-a-demonic-warrior-in-black-medieval-armor-masked-face-cloak-epic-composition-proud-stormy)
-
----
-
-<a id="prompthero-180119bda58"></a>
-
-## A futuristic ninja warrior standing confidently in\.\.\.
-
-<a href="https://cdn.prompthero.com/uk349x2tggc4czw07rvcl5hadr-juggernaut-v15-a-futuristic-ninja-warrior-standing-confidently-in-a-desolate-post-apocalyptic-landscape-engulfed-in-flames-the-ninja-is-clad-in.jpeg"><img src="https://cdn.prompthero.com/uk349x2tggc4czw07rvcl5hadr-juggernaut-v15-a-futuristic-ninja-warrior-standing-confidently-in-a-desolate-post-apocalyptic-landscape-engulfed-in-flames-the-ninja-is-clad-in.jpeg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-A futuristic ninja warrior standing confidently in a desolate, post-apocalyptic landscape engulfed in flames. The ninja is clad in sleek, black, high-tech armor with glowing golden energy accents. The armor incorporates a helmet with a glowing visor, and a katana strapped to the back. The ninja is holding another katana in hand. The background is filled with a raging inferno and the remnants of destroyed vehicles. The overall atmosphere is dramatic, intense, and cinematic. Style: Cyberpunk, futuristic, cinematic, epic Quality: Ultra detailed, high resolution, 8k, photorealistic Lighting: Dramatic, volumetric lighting, fire glow Colors: Dominantly black and gold, with fiery orange and brown accents Composition: Wide shot, centered composition, strong perspective.
-```
-
-[Source](https://prompthero.com/prompt/180119bda58-juggernaut-v15-a-futuristic-ninja-warrior-standing-confidently-in-a-desolate-post-apocalyptic-landscape-engulfed-in-flames-the-ninja-is-clad-in)
-
----
 
 <a id="prompthero-749037c63d6"></a>
 
@@ -326,6 +246,86 @@ By [@NorthmoorAI](https://prompthero.com/prompt/b72678492ea-midjourney-6-young-g
 
 ---
 
-[1](characters.md) · [2](characters-2.md) · [3](characters-3.md) · **4** · [5](characters-5.md) · [6](characters-6.md)
+<a id="prompthero-bb9e5b3bb0d"></a>
+
+## digital wallpaper, a brutal cyborg samurai in cybe\.\.\.
+
+<a href="https://cdn.prompthero.com/lfjzyl0e9upcbm2wvzy1h7kkuyvx-stable-diffusion-xl-base-09-digital-wallpaper-a-brutal-cyborg-samurai-in-cyberpunk-armor-alone-glowing-elements-intricate-armor-night-rainy-epic-scene-fearless-proud.png"><img src="https://cdn.prompthero.com/lfjzyl0e9upcbm2wvzy1h7kkuyvx-stable-diffusion-xl-base-09-digital-wallpaper-a-brutal-cyborg-samurai-in-cyberpunk-armor-alone-glowing-elements-intricate-armor-night-rainy-epic-scene-fearless-proud.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+digital wallpaper, a brutal cyborg samurai in cyberpunk armor, alone, glowing elements, intricate armor, night, rainy, epic scene, fearless, proud pose, digital art, painting style, by Milo Manara and Russ Mills, dramatic lighting, emotionally profound, unforgettable, very intricate
+```
+
+By [@ArtEnthusiast](https://prompthero.com/prompt/bb9e5b3bb0d-stable-diffusion-xl-base-09-digital-wallpaper-a-brutal-cyborg-samurai-in-cyberpunk-armor-alone-glowing-elements-intricate-armor-night-rainy-epic-scene-fearless-proud)
+
+---
+
+<a id="prompthero-bd55618b5d3"></a>
+
+## Hyperdetailed cyborg half body shot, feminine andr\.\.\.
+
+<a href="https://cdn.prompthero.com/bzfmnit3d3vuse6td86jdzgh0gnb-flux-flux1-dev-hyperdetailed-cyborg-half-body-shot-feminine-android-with-glossy-white-porcelain-skin-sleek-black-bob-haircut-ultra-realistic-eyes-with.png"><img src="https://cdn.prompthero.com/bzfmnit3d3vuse6td86jdzgh0gnb-flux-flux1-dev-hyperdetailed-cyborg-half-body-shot-feminine-android-with-glossy-white-porcelain-skin-sleek-black-bob-haircut-ultra-realistic-eyes-with.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Hyperdetailed cyborg half body shot, feminine android with glossy white porcelain skin, sleek black bob haircut, ultra-realistic eyes with long lashes, intricate mechanical components in silver and chrome, glowing red LED accents and power circuits, detailed hydraulic tubes and biomechanical connections, translucent white polymer armor with subtle iridescent sheen, holographic interface elements, ancient techno-hieroglyphics etched into armor plating, key lighting from front right angle, professional studio lighting, 8k resolution, octane render, hyper-realistic texturing, precision mechanical details, clean white background, cyberpunk aesthetic, inspired by Japanese sci-fi art, ultra sharp focus, ray traced reflections on metallic surfaces, photorealistic skin textures blending into mechanical elements
+```
+
+By [@AkiraS](https://prompthero.com/prompt/bd55618b5d3-flux-flux1-dev-hyperdetailed-cyborg-half-body-shot-feminine-android-with-glossy-white-porcelain-skin-sleek-black-bob-haircut-ultra-realistic-eyes-with)
+
+---
+
+<a id="prompthero-be5860618aa"></a>
+
+## An imposing, close-up shot of a towering Evangelio\.\.\.
+
+<a href="https://cdn.prompthero.com/mses1z98x18d61iy1ujx0qepfr0b-nano-banana-nano-banana-an-imposing-close-up-shot-of-a-towering-evangelion-unit-01-head-rendered-in-vibrant-hard-surface-detail-against-a.jpeg"><img src="https://cdn.prompthero.com/mses1z98x18d61iy1ujx0qepfr0b-nano-banana-nano-banana-an-imposing-close-up-shot-of-a-towering-evangelion-unit-01-head-rendered-in-vibrant-hard-surface-detail-against-a.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+An imposing, close-up shot of a towering Evangelion Unit-01 head, rendered in vibrant, hard-surface detail against a deep, crimson red backdrop. The mech's angular head, a striking blend of purple armor plating accented with sharp, emerald green details and black shadows, dominates the frame. Its distinctive horn, a long, conical structure, rises prominently, catching the light and casting subtle shadows. The mouth of the unit is open, revealing what appears to be a metallic 'jaw' with a sharp, aggressive design. The lighting is dramatic, with the red background creating a stark contrast against the machine's metallic surfaces. The composition is from a medium-low angle, giving a sense of the Evangelion's imposing size. The overall mood is one of power and intensity, enhanced by the sharp lines and bold color choices, reminiscent of anime aesthetics, and high-quality modeling, ultra-realistic, octane render.
+```
+
+[Source](https://prompthero.com/prompt/be5860618aa-nano-banana-nano-banana-an-imposing-close-up-shot-of-a-towering-evangelion-unit-01-head-rendered-in-vibrant-hard-surface-detail-against-a)
+
+---
+
+<a id="prompthero-c83306f05de"></a>
+
+## Hyper detailed goddess with skin made of liquid me\.\.\.
+
+<a href="https://cdn.prompthero.com/v1_d80c97d2def4b486e7e338d21f-stable-diffusion-35-large-hyper-detailed-goddess-with-skin-made-of-liquid-metal-cyberpunk-style-on-a-futuristic-beach-a-golden-glowing-core-beating.jpeg"><img src="https://cdn.prompthero.com/v1_d80c97d2def4b486e7e338d21f-stable-diffusion-35-large-hyper-detailed-goddess-with-skin-made-of-liquid-metal-cyberpunk-style-on-a-futuristic-beach-a-golden-glowing-core-beating.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Hyper detailed goddess with skin made of liquid metal (Cyberpunk style) on a futuristic beach, a golden glowing core beating inside the chest sending energy to whole body,  her hair is made of glass and glowing fiber optics,  facing viewer. 35mm shot,  f4.6,  sharp focus,  bokeh,  glow_in_the_dark,  eye_glow,  luminescence,  perfect composition. Lumen,  RTX,  reflections
+```
+
+By [@userebk82](https://prompthero.com/prompt/c83306f05de-stable-diffusion-35-large-hyper-detailed-goddess-with-skin-made-of-liquid-metal-cyberpunk-style-on-a-futuristic-beach-a-golden-glowing-core-beating)
+
+---
+
+<a id="prompthero-cbaca975052"></a>
+
+## photorealistic, lotr, rain of giant fire meteors c\.\.\.
+
+<a href="https://cdn.prompthero.com/ovo3b93kguh4ug84y1pxxpefk4sb-stable-diffusion-xl-base-09-photorealistic-lotr-rain-of-giant-fire-meteors-causing-complete-chaos-on-earth-the-skies-tear-apart-from-the-mouth-of.png"><img src="https://cdn.prompthero.com/ovo3b93kguh4ug84y1pxxpefk4sb-stable-diffusion-xl-base-09-photorealistic-lotr-rain-of-giant-fire-meteors-causing-complete-chaos-on-earth-the-skies-tear-apart-from-the-mouth-of.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+photorealistic, lotr, rain of giant fire meteors causing complete chaos on earth, the skies tear apart, from the mouth of red dragon, soothing tones, background Cinematic Hollywood Film Style, shallow depth of field, (Soft Focus), (f_stop 2.8), (focal_length 50mm) macro lens f/2.8, captured with a (Canon EOS R5), highlighting (serene) comfort, medieval, dnd, rpg, 3d, 16K, 8K, <lora:add-detail-xl:1.3>
+```
+
+[Source](https://prompthero.com/prompt/cbaca975052-stable-diffusion-xl-base-09-photorealistic-lotr-rain-of-giant-fire-meteors-causing-complete-chaos-on-earth-the-skies-tear-apart-from-the-mouth-of)
+
+---
+
+[1](characters.md) · [2](characters-2.md) · [3](characters-3.md) · **4** · [5](characters-5.md)
 
 [← Home](../README.md)

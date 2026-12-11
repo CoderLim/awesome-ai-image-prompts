@@ -2,27 +2,27 @@
   "total": 2178,
   "visible": 1730,
   "hidden": 448,
-  "approved": 1729,
-  "pending": 1,
+  "approved": 1413,
+  "pending": 317,
   "rejected": 448,
-  "published": 1729,
+  "published": 1413,
   "canonical": 1730,
   "duplicateExcluded": 62,
   "duplicateExcludedFromGallery": 32,
   "uniqueCases": 2116,
   "galleryGroups": {
-    "reference": 203,
-    "generation": 1526
+    "reference": 155,
+    "generation": 1258
   },
   "types": {
-    "generation": 1692,
-    "editing": 37
+    "generation": 1386,
+    "editing": 27
   },
   "inputModes": {
-    "reference-to-image": 169,
-    "text-to-image": 1372,
-    "unknown": 154,
-    "image-editing": 34
+    "reference-to-image": 131,
+    "text-to-image": 1221,
+    "unknown": 37,
+    "image-editing": 24
   },
   "categories": {
     "generation/posters": 140,

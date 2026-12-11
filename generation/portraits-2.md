@@ -1,8 +1,8 @@
 # portraits
 
-[← Home](../README.md) · Page 2 / 33
+[← Home](../README.md) · Page 2 / 30
 
-[1](portraits.md) · **2** · [3](portraits-3.md) · [4](portraits-4.md) · [5](portraits-5.md) · [6](portraits-6.md) · [7](portraits-7.md) · [8](portraits-8.md) · [9](portraits-9.md) · [10](portraits-10.md) · [11](portraits-11.md) · [12](portraits-12.md) · [13](portraits-13.md) · [14](portraits-14.md) · [15](portraits-15.md) · [16](portraits-16.md) · [17](portraits-17.md) · [18](portraits-18.md) · [19](portraits-19.md) · [20](portraits-20.md) · [21](portraits-21.md) · [22](portraits-22.md) · [23](portraits-23.md) · [24](portraits-24.md) · [25](portraits-25.md) · [26](portraits-26.md) · [27](portraits-27.md) · [28](portraits-28.md) · [29](portraits-29.md) · [30](portraits-30.md) · [31](portraits-31.md) · [32](portraits-32.md) · [33](portraits-33.md)
+[1](portraits.md) · **2** · [3](portraits-3.md) · [4](portraits-4.md) · [5](portraits-5.md) · [6](portraits-6.md) · [7](portraits-7.md) · [8](portraits-8.md) · [9](portraits-9.md) · [10](portraits-10.md) · [11](portraits-11.md) · [12](portraits-12.md) · [13](portraits-13.md) · [14](portraits-14.md) · [15](portraits-15.md) · [16](portraits-16.md) · [17](portraits-17.md) · [18](portraits-18.md) · [19](portraits-19.md) · [20](portraits-20.md) · [21](portraits-21.md) · [22](portraits-22.md) · [23](portraits-23.md) · [24](portraits-24.md) · [25](portraits-25.md) · [26](portraits-26.md) · [27](portraits-27.md) · [28](portraits-28.md) · [29](portraits-29.md) · [30](portraits-30.md)
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
@@ -214,118 +214,118 @@ By [@DeepBlueX0](https://x.com/DeepBlueX0/status/2100065803072897507)
 
 ---
 
-<a id="freestylefly-case-31"></a>
+<a id="prompthero-0b01c8cb23f"></a>
 
-## 人像写实摄影图
+## ultrarealistic, fashion photography style, a beaut\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case31.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case31.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-A highly detailed, photorealistic anime-style portrait of a young woman crouching down and looking slightly down at the camera from a low angle. She has long, flowing {argument name="hair color" default="ash-blonde"} hair blowing gently in the wind, pale skin, and large, expressive eyes. She is wearing a {argument name="outfit" default="Japanese school uniform with a light grey cardigan, white shirt, dark plaid bow tie, dark plaid pleated skirt, dark knee-high socks, and black leather loafers"}. Her arms are resting casually on her knees. The background is a bright {argument name="sky condition" default="clear blue sky with scattered white clouds"}, with a blurred {argument name="background setting" default="chain-link fence and green trees"} visible at the very bottom, suggesting a schoolyard. The lighting is bright, natural daylight with soft, cinematic shadows, emphasizing the realistic textures of her clothing and skin.
-```
-
-By [@jun\_kongo](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-31)
-
----
-
-<a id="freestylefly-case-35"></a>
-
-## 人像写实摄影图
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case35.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case35.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/d1b8wr1hhxqx3nu9bn1sk73b2vzg-flux-flux-11-pro-ultra-ultrarealistic-fashion-photography-style-a-beautiful-voluptuous-witch-in-a-long-form-fitting-gown-adorned-with-mystic-symbols-is-riding.jpg"><img src="https://cdn.prompthero.com/d1b8wr1hhxqx3nu9bn1sk73b2vzg-flux-flux-11-pro-ultra-ultrarealistic-fashion-photography-style-a-beautiful-voluptuous-witch-in-a-long-form-fitting-gown-adorned-with-mystic-symbols-is-riding.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-A {argument name="photography style" default="photorealistic portrait with shallow depth of field and soft bokeh"} of a {argument name="subject" default="young Japanese woman"} looking back over her shoulder at the camera with a {argument name="expression" default="gentle smile"}. She is wearing a {argument name="attire" default="light beige kimono with orange maple leaf patterns"} and a gold obi. Her dark hair is styled in an elegant updo with loose strands framing her face, and she wears small pearl earrings. The background features an {argument name="setting" default="autumn garden with vibrant red maple leaves"}, with bright red foliage framing the top left and a heavily blurred, soft background creating a serene, cinematic atmosphere.
+ultrarealistic, fashion photography style, a beautiful, voluptuous witch in a long, form fitting gown adorned with mystic symbols is riding a broom across the full moon in the background.  Sideview, accentuating her bottom, she looks at the viewer with a mischevious smile.  Below, a sleepy town in the midst of halloween celebrations with trick or treaters and their parents looking up at the witch, pointing and smiling. ultrarealistic, ansel adams style,  ultra detailed, masterpiece
 ```
 
-By [@kazmaendo](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-35)
+[Source](https://prompthero.com/prompt/0b01c8cb23f-flux-flux-11-pro-ultra-ultrarealistic-fashion-photography-style-a-beautiful-voluptuous-witch-in-a-long-form-fitting-gown-adorned-with-mystic-symbols-is-riding)
 
 ---
 
-<a id="freestylefly-case-36"></a>
+<a id="prompthero-0c109f6343c"></a>
 
-## 品牌徽标设计图
+## shadowed model against a background that shifts fr\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case36.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case36.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/t1bvz7vez7jl94o58qv59tau66s5-flux-pro-shadowed-model-against-a-background-that-shifts-from-deep-black-to-vibrant-red-key-lighting-soft-diffusion-warm-red-gel.jpeg"><img src="https://cdn.prompthero.com/t1bvz7vez7jl94o58qv59tau66s5-flux-pro-shadowed-model-against-a-background-that-shifts-from-deep-black-to-vibrant-red-key-lighting-soft-diffusion-warm-red-gel.jpeg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-A photorealistic selfie of a young man with short wavy dark hair and light stubble on an indoor basketball court. He wears a black athletic t-shirt with a white swoosh. He holds a {argument name="ball color" default="green"} basketball featuring a large white {argument name="logo design" default="OpenAI logo"}. The background shows a hardwood floor, black wall pads, and a basketball hoop against a concrete wall. Bright indoor gym lighting with a casual social media aesthetic.
+shadowed model against a background that shifts from deep black to vibrant red, key lighting, soft diffusion, warm red gel backlight,  modern photoshoot, slanted head position, gaze directly into the lens,  confident posture, high-neck shirt, mist, surreal ambiance, diffused shadows, lowlight, enhanced tonal adjustments, targeted lightening and darkening, textured grain overlay, portrait focusing on the chest and head, professional model with ancient greek dark facial characteristics and heterochromia—one eye blue, one eye brown,  photographed with red camera, cinematic, crisp details.
 ```
 
-By [@mirochill](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-36)
+By [@chorlo](https://prompthero.com/prompt/0c109f6343c-flux-pro-shadowed-model-against-a-background-that-shifts-from-deep-black-to-vibrant-red-key-lighting-soft-diffusion-warm-red-gel)
 
 ---
 
-<a id="freestylefly-case-43"></a>
+<a id="prompthero-0ca1a0f9e15"></a>
 
-## 插画艺术创作图
+## Gone Bad: Lola
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case43.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case43.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/qaqxin117uk2lvgal2e4sa95hryv-stable-diffusion-xl-base-09-gone-bad-lola.jpg"><img src="https://cdn.prompthero.com/qaqxin117uk2lvgal2e4sa95hryv-stable-diffusion-xl-base-09-gone-bad-lola.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-{ "type": "character portrait grid", "theme": "{argument name=\"theme\" default=\"Game of Thrones characters\"}", "style": "{argument name=\"art style\" default=\"2D flat illustration, clean line art, comic style, profile view facing right, pale skin with blush\"}", "layout": { "grid": "3x3", "background": "light gray textured", "frame_style": "white rounded-rectangle frames with text labels below each" }, "count": 9, "portraits": [ { "label": "Jon Snow", "description": "black hair half-up, beard, dark fur cloak" }, { "label": "Daenerys Targaryen", "description": "silver braided hair, blue dress" }, { "label": "Tyrion Lannister", "description": "curly brown hair, beard, dark tunic with gold pin" }, { "label": "Cersei Lannister", "description": "blonde braided hair, ornate red and gold dress" }, { "label": "Ned Stark", "description": "brown hair half-up, beard, dark fur cloak" }, { "label": "Arya Stark", "description": "short dark hair half-up, brown tunic, sword hilt" }, { "label": "Jaime Lannister", "description": "short blonde hair, gold armor with lion motif" }, { "label": "Sansa Stark", "description": "red braided hair, blue dress with fur collar" }, { "label": "Theon Greyjoy", "description": "short dark curly hair, dark tunic with kraken pin" } ] }
+Close-up photo of a pretty girl, with reading glass, choker, necklace accessories, tank top, curvy body, wavy black hair, blue eyes, full lips, (natural skin texture, hyperrealism, soft light, sharp), indoor, plain background
 ```
 
-By [@stark\_nico99](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-43)
+By [@abyishot](https://prompthero.com/prompt/0ca1a0f9e15-stable-diffusion-xl-base-09-gone-bad-lola)
 
 ---
 
-<a id="freestylefly-case-45"></a>
+<a id="prompthero-0ca2623eead"></a>
 
-## 人像写实摄影图
+## A black and white photograph of the face of an att\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case45.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case45.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/ukpa2y4sqngk2vsdv419zgw23eh0-midjourney-6-a-black-and-white-photograph-of-the-face-of-an-attractive-woman-focus-on-her-lips-illuminated-by-dark-shadows.png"><img src="https://cdn.prompthero.com/ukpa2y4sqngk2vsdv419zgw23eh0-midjourney-6-a-black-and-white-photograph-of-the-face-of-an-attractive-woman-focus-on-her-lips-illuminated-by-dark-shadows.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-A striking black and white close-up portrait of a {argument name="subject description" default="handsome young Asian man"} with {argument name="hair style" default="messy wet hair sticking to his forehead"}. His face and neck are glistening, covered in highly detailed {argument name="skin texture detail" default="water droplets and sweat"}. He has an intense, melancholic gaze directed off-camera to the left. The lighting is dramatic and high-contrast, emphasizing his sharp jawline, full lips, and specular highlights on the wet skin against a {argument name="background" default="pitch-black background"}. Shot in a photorealistic, high-fashion editorial style with cinematic chiaroscuro.
+A black and white photograph of the face of an attractive woman, focus on her lips, illuminated by dark shadows, designed for use in advertising or fashion magazine cover, with high contrast, minimalist, elegant, mysterious, modern style, artistic, iconic, stylish, simple, stylized, beautiful, captivating, powerful, striking, in the style of minimalism --ar 71:128 --stylize 750 --v 6
 ```
 
-By [@AoYe999](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-45)
+By [@NorthmoorAI](https://prompthero.com/prompt/0ca2623eead-midjourney-6-a-black-and-white-photograph-of-the-face-of-an-attractive-woman-focus-on-her-lips-illuminated-by-dark-shadows)
 
 ---
 
-<a id="freestylefly-case-52"></a>
+<a id="prompthero-0cc18598e48"></a>
 
-## 写实摄影风格图
+## &quot;The Cosmic Eternal Empress of Celestia&quot;
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case52.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case52.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/8t0thhgctzkapqfylbo5b2839hvk-stable-diffusion-21-768-the-cosmic-eternal-empress-of-celestia.jpg"><img src="https://cdn.prompthero.com/8t0thhgctzkapqfylbo5b2839hvk-stable-diffusion-21-768-the-cosmic-eternal-empress-of-celestia.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-A realistic photograph of a whiteboard with a highly detailed {argument name="marker color" default="green"} dry-erase marker drawing of {argument name="subject" default="a samurai with a messy topknot and facial hair, hands clasped in prayer"}. The character is drawn in a {argument name="art style" default="detailed manga sketch"} style, shown in profile with eyes closed, wearing a traditional kimono with a katana tucked into his belt. To the left of the character, handwritten text in all-caps reads "{argument name="text line 1" default="VAGABOND"}" with "{argument name="text line 2" default="MUSASHI"}" written directly below it. The whiteboard has a glossy surface with realistic light reflections and glare on the left side, and a thin metallic frame is visible at the bottom edge, giving the impression of an authentic classroom or office environment.
+((a portrait)) in the (fantasy style of luis royo and H.R Giger)), of an ancient female ethereal otherwordly queen, attractive, white ash smooth skin, athletic, (muted colors) conveying powerful emotions, the scene features a close up portrait theme setting, very detailed, bright, highly detailed digital art, features (magic, sorcery), imaginative Fantasy and Science Fiction themes alongside Mythological, all brought together in an epic setting that evokes a sense of adventure,  truly impressive graphics, with intricate compositions and fantastical subject matter that transport viewers into a world of surreal imagination, highly detailed, art by julie bell))) finely detailed, (((masterpiece, good quality, intricate details, high quality, best quality, 8k, in focus, sharp focus)))intricate details))), ((((masterpiece, good quality
 ```
 
-By [@nicdunz](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-52)
+[Source](https://prompthero.com/prompt/0cc18598e48-stable-diffusion-21-768-the-cosmic-eternal-empress-of-celestia)
 
 ---
 
-<a id="freestylefly-case-53"></a>
+<a id="prompthero-0cca9e9cb09"></a>
 
-## 室内空间渲染图
+## Sora Kingdom of Hearts
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case53.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case53.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/yilicedi2ez9twzp434mazow56k8-stable-diffusion-xl-base-09-sora-kingdom-of-hearts.jpg"><img src="https://cdn.prompthero.com/yilicedi2ez9twzp434mazow56k8-stable-diffusion-xl-base-09-sora-kingdom-of-hearts.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-A vintage, late 90s amateur flash photograph of a young man repairing an arcade machine. He is kneeling on a dark, patterned arcade carpet, looking back over his shoulder directly at the camera with a neutral expression. He wears a dark short-sleeved t-shirt, baggy blue jeans, chunky white sneakers, and a dark baseball cap. The lower front panel of the arcade cabinet is wide open, exposing its complex internal electronics, including a tangle of wires, green circuit boards, a large speaker, and metal cooling fans at the base. The side of the cabinet features vibrant pink, black, and white graphics with the text "{argument name="arcade game title" default="Dancing Stage"}" and the brand "{argument name="arcade brand" default="KONAMI"}". The setting is a dimly lit arcade interior with other glowing game cabinets visible in the blurred background. A screwdriver lies on the carpet near the man's knee. The image features harsh direct flash lighting, a slightly grainy film texture, deep shadows, and a nostalgic Y2K aesthetic.
+A full body photo shot of Iconic character Sora from Kingdom of hearts, wearing his iconic adventurous clothes, wearing a backpack with a silver crown marking, motion-standing while holding his famous golden bioluminescent keyblade, ((Kingdom Hearts)) keyblade, against the backdrop of the a photoshoot studio::4 3D rendering, high-quality, detailed, accurate representation, 3D Studio Max, V-Ray, professional, corporate, award-winning, byStanley Artgerm Lau, realistic materials, accurate dimensions
 ```
 
-By [@nicdunz](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-53)
+By [@Atheist](https://prompthero.com/prompt/0cca9e9cb09-stable-diffusion-xl-base-09-sora-kingdom-of-hearts)
 
 ---
 
-[1](portraits.md) · **2** · [3](portraits-3.md) · [4](portraits-4.md) · [5](portraits-5.md) · [6](portraits-6.md) · [7](portraits-7.md) · [8](portraits-8.md) · [9](portraits-9.md) · [10](portraits-10.md) · [11](portraits-11.md) · [12](portraits-12.md) · [13](portraits-13.md) · [14](portraits-14.md) · [15](portraits-15.md) · [16](portraits-16.md) · [17](portraits-17.md) · [18](portraits-18.md) · [19](portraits-19.md) · [20](portraits-20.md) · [21](portraits-21.md) · [22](portraits-22.md) · [23](portraits-23.md) · [24](portraits-24.md) · [25](portraits-25.md) · [26](portraits-26.md) · [27](portraits-27.md) · [28](portraits-28.md) · [29](portraits-29.md) · [30](portraits-30.md) · [31](portraits-31.md) · [32](portraits-32.md) · [33](portraits-33.md)
+<a id="prompthero-0d856612b94"></a>
+
+## Cinematic vertical video \(9:16\), single Korean fem\.\.\.
+
+<a href="https://cdn.prompthero.com/dvc98r1wur9vo0ji7ounaloiqe-cinematic-vertical-video-916-single-korean-female-model-posing-in-a-studio-solid-orange-backdrop-velvet-texture-evenly-lit-with.png"><img src="https://cdn.prompthero.com/dvc98r1wur9vo0ji7ounaloiqe-cinematic-vertical-video-916-single-korean-female-model-posing-in-a-studio-solid-orange-backdrop-velvet-texture-evenly-lit-with.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Cinematic vertical video (9:16), single Korean female model posing in a studio. Solid orange backdrop (velvet texture, evenly lit with a warm sodium-vapor glow). Close-up medium shot. Camera mimics a full-frame lens at f/1.4 — extremely shallow depth of field, creamy bokeh, model’s face and upper body tack-sharp while background melts into soft orange abstraction. Model wears minimalist neutral-toned clothing (cream or charcoal) to contrast with orange. Subtle slow-motion movement: she tilts her head, runs fingers through her hair, or blinks slowly with a serene, confident expression. Lighting from a single key light slightly high and to the side, creating gentle shadows on her jawline and collarbone. Warm color grading leaning into amber and terracotta, slight film grain, no lens flare. --style raw --ar 9:16
+```
+
+[Source](https://prompthero.com/prompt/0d856612b94-cinematic-vertical-video-916-single-korean-female-model-posing-in-a-studio-solid-orange-backdrop-velvet-texture-evenly-lit-with)
+
+---
+
+[1](portraits.md) · **2** · [3](portraits-3.md) · [4](portraits-4.md) · [5](portraits-5.md) · [6](portraits-6.md) · [7](portraits-7.md) · [8](portraits-8.md) · [9](portraits-9.md) · [10](portraits-10.md) · [11](portraits-11.md) · [12](portraits-12.md) · [13](portraits-13.md) · [14](portraits-14.md) · [15](portraits-15.md) · [16](portraits-16.md) · [17](portraits-17.md) · [18](portraits-18.md) · [19](portraits-19.md) · [20](portraits-20.md) · [21](portraits-21.md) · [22](portraits-22.md) · [23](portraits-23.md) · [24](portraits-24.md) · [25](portraits-25.md) · [26](portraits-26.md) · [27](portraits-27.md) · [28](portraits-28.md) · [29](portraits-29.md) · [30](portraits-30.md)
 
 [← Home](../README.md)

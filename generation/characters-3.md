@@ -1,90 +1,10 @@
 # characters
 
-[← Home](../README.md) · Page 3 / 6
+[← Home](../README.md) · Page 3 / 5
 
-[1](characters.md) · [2](characters-2.md) · **3** · [4](characters-4.md) · [5](characters-5.md) · [6](characters-6.md)
+[1](characters.md) · [2](characters-2.md) · **3** · [4](characters-4.md) · [5](characters-5.md)
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
-
-<a id="prompthero-61e6c18f07f"></a>
-
-## Dramatic photo in 3D illustration, panorama, full \.\.\.
-
-<a href="https://cdn.prompthero.com/zkmlw74hgpm7jo9lswc5dxpcud-hero-10-dramatic-photo-in-3d-illustration-panorama-full-body-anthropomorphic-real-cute-creamy-cat-wearing-old-white-sweatshirt-white-towel-around.jpeg"><img src="https://cdn.prompthero.com/zkmlw74hgpm7jo9lswc5dxpcud-hero-10-dramatic-photo-in-3d-illustration-panorama-full-body-anthropomorphic-real-cute-creamy-cat-wearing-old-white-sweatshirt-white-towel-around.jpeg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-Dramatic photo in 3D illustration, panorama, full body, anthropomorphic real cute creamy cat, wearing old white sweatshirt, ((white towel around his neck)), overall outfit has street vendor feel, looking down at barbecue table, (holding skewer of meat being grilled), fire coming out of the barbecue table, barbecue table is a common shape in Chinese streets, hyper detailed, UHD, ultra wide， ar - 4:3
-```
-
-[Source](https://prompthero.com/prompt/61e6c18f07f-hero-10-dramatic-photo-in-3d-illustration-panorama-full-body-anthropomorphic-real-cute-creamy-cat-wearing-old-white-sweatshirt-white-towel-around)
-
----
-
-<a id="prompthero-92c304e469a"></a>
-
-## Ultra sharp photography of a centre focused Blonde\.\.\.
-
-<a href="https://cdn.prompthero.com/qqd7spl5am8z33juwvm77u2mxnw4-flux-flux-11-pro-ultra-ultra-sharp-photography-of-a-centre-focused-blonde-nymph-cyborg-with-a-pixelated-teardrop-on-her-face-looking-in-the.jpg"><img src="https://cdn.prompthero.com/qqd7spl5am8z33juwvm77u2mxnw4-flux-flux-11-pro-ultra-ultra-sharp-photography-of-a-centre-focused-blonde-nymph-cyborg-with-a-pixelated-teardrop-on-her-face-looking-in-the.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-Ultra sharp photography of a centre focused Blonde nymph cyborg with a pixelated teardrop on her face, looking in the camera, on her face and body it writes "Couldn't Save" as if projected with a red projection light, a pixelated teardrop falling from her eyes, part of her face is pixelated and glitched, botanical abstraction, in a magical and bioluminiscent jungle, retrowave arcade, backrooms aesthetic, liminal vibes, dreamcore, in the style of Sheidlina + Frida Kahlo, botanical abstraction, fuzzy plants like hair growing in the park, unusual flora, candy flowers, sharp focus on the nymph, volumetric light, photorealistic, photography, well - balanced composition + perfectionism + the image is shot with a Canon EF 16-35mm f/2.8L III USM lens on a Canon EOS 5D Mark IV camera, hyperdetailed corona render.
-```
-
-[Source](https://prompthero.com/prompt/92c304e469a-flux-flux-11-pro-ultra-ultra-sharp-photography-of-a-centre-focused-blonde-nymph-cyborg-with-a-pixelated-teardrop-on-her-face-looking-in-the)
-
----
-
-<a id="prompthero-93a5ca60ca4"></a>
-
-## close-up view of a knight wielding a long black sw\.\.\.
-
-<a href="https://cdn.prompthero.com/dzfk8090okvg6vhdzpyr5j02dujl-midjourney-6-close-up-view-of-a-knight-wielding-a-long-black-sword-intricate-design-and-the-reflections-along-its-blade-blades.png"><img src="https://cdn.prompthero.com/dzfk8090okvg6vhdzpyr5j02dujl-midjourney-6-close-up-view-of-a-knight-wielding-a-long-black-sword-intricate-design-and-the-reflections-along-its-blade-blades.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-close-up view of a knight wielding a long black sword, intricate design and the reflections along its blade, blade's edge and surface, texture of the metal, the subtle curves of the blade, hyper realistic, octane render, 4k post processing, Unreal engine 5, RTX shader, hyper detail texture with reflection, HDRI, ultra realistic, 32K UHD, many detail --ar 9:16 --s 750 --v 6.0
-```
-
-[Source](https://prompthero.com/prompt/93a5ca60ca4-midjourney-6-close-up-view-of-a-knight-wielding-a-long-black-sword-intricate-design-and-the-reflections-along-its-blade-blades)
-
----
-
-<a id="prompthero-97d33b53c8b"></a>
-
-## A low-poly 3D character design of Paco the Dog wie\.\.\.
-
-<a href="https://cdn.prompthero.com/0jckj7t9snbsjqgyx3yilb1875cb-chatgpt-image-gpt-4o-a-low-poly-3d-character-design-of-paco-the-dog-wielding-a-short-sword-stylized-polygonal-modeling-black-gi-with.png"><img src="https://cdn.prompthero.com/0jckj7t9snbsjqgyx3yilb1875cb-chatgpt-image-gpt-4o-a-low-poly-3d-character-design-of-paco-the-dog-wielding-a-short-sword-stylized-polygonal-modeling-black-gi-with.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-A low-poly 3D character design of Paco the Dog wielding a short sword | stylized polygonal modeling | black gi with brown belt | neutral cream background | intense facial expression | clean lighting with soft shadows | toy-like aesthetic, game-ready asset render
-```
-
-By [@chorlo](https://prompthero.com/prompt/97d33b53c8b-chatgpt-image-gpt-4o-a-low-poly-3d-character-design-of-paco-the-dog-wielding-a-short-sword-stylized-polygonal-modeling-black-gi-with)
-
----
-
-<a id="prompthero-98d46e68541"></a>
-
-## Pain — “The Six Paths of Pain” \+ Konan Landscape \.\.\.
-
-<a href="https://cdn.prompthero.com/v1_5057df0ec3d263a9138a8b1f05-hero-10-pain-the-six-paths-of-pain-konan-landscape-format-ai-image-generation-prompt-create-a-highly-detailed-cinematic-2d-anime.jpg"><img src="https://cdn.prompthero.com/v1_5057df0ec3d263a9138a8b1f05-hero-10-pain-the-six-paths-of-pain-konan-landscape-format-ai-image-generation-prompt-create-a-highly-detailed-cinematic-2d-anime.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-Pain — “The Six Paths of Pain” + Konan Landscape Format AI Image Generation Prompt > Create a highly detailed, cinematic 2D anime scene in the authentic visual style of Naruto Shippuden, featuring all six Paths of Pain standing together in a threatening formation in the rain. The image should communicate overwhelming power, dominance, authority, intimidation, control and inevitability. This is not an emotional or melancholic scene. Do not portray Nagato's sadness, grief, trauma or personal suffering. This is Pain at his most powerful and imposing. --- MAIN COMPOSITION All six Paths of Pain and Konan are physically present and clearly visible: Tendō Pain — center front, closest to the camera and the unmistakable visual leader Shuradō Chikushōdō Ningendō Gakidō Jigokudō Konan Tendō Pain stands directly in the exact center of the image, slightly ahead of the other five Paths. The other five Paths stand behind him in a shallow, irregular half-circle formation, slightly staggered in depth rather than standing in a perfectly straight line. Konan stands unobtrusive in the Background. They should frame Tendō Pain visually without hiding one another. The composition should immediately read as: one central leader commanding five additional bodies — an entire army represented by six individuals. The viewer's eye should go to Tendō Pain first. Only afterward should the viewer discover the other five Paths surrounding him. --- TENDŌ PAIN Tendō Pain is the dominant focal point. He stands upright and completely stable: feet approximately shoulder-width apart knees slightly bent torso upright shoulders relaxed head slightly lowered eyes looking directly toward the viewer arms naturally positioned slightly away from his body hands relaxed and open He is not attacking. He is not preparing a dramatic fighting pose. His stillness should itself feel threatening. His expression is cold, controlled and completely confident, as if he already knows the outcome of the confrontation. No anger, screaming, laughing, smiling, sadness or desperation. His Rinnegan must be clearly visible and recognizable, with a restrained natural violet appearance. --- THE OTHER FIVE PATHS The remaining five Paths stand behind Tendō Pain with slightly different positions and natural spacing. They must all remain recognizable as their specific canonical characters: Shuradō Chikushōdō Ningendō Gakidō Jigokudō Each one has: canonical orange hair canonical facial piercings visible Rinnegan black Akatsuki cloak red Akatsuki cloud patterns Konoha forehead protector black chakra receivers Their expressions should be calm, emotionless and intimidating. They should not look like clones with identical poses. Give each Path a slightly different natural stance while keeping the entire group visually disciplined and coordinated. Tendō remains clearly dominant and closest to the camera. --- AKATSUKI CLOAKS All six Paths wear their authentic black Akatsuki cloaks with red clouds and high collars. The cloaks should appear physically heavy and slightly soaked by the rain. Subtle wind moves the lower edges of the cloaks and some strands of their orange hair. Avoid exaggerated cape movement or superhero-like poses. --- CHAKRA RECEIVERS The black chakra receivers must be clearly visible on the Paths, especially around Tendō Pain's upper back and body. They are physical black rods, not glowing energy weapons. No electricity, no glowing aura, no energy effects. --- ENVIRONMENT The six Paths stand in the middle of a heavily damaged Konoha. Behind and around them: partially destroyed houses broken rooftops damaged wooden structures shattered walls cracked streets fallen trees scattered rocks rubble broken wooden beams damaged village structures The village should still be recognizable as Konohagakure, but it should clearly look like the aftermath of a devastating attack. However, the destruction must remain secondary to the six Paths. Do not turn the background into an enormous explosion or completely obliterate the village. The important visual idea is that the six Paths simply stand among the ruins, completely calm after the destruction. --- RAIN AND ATMOSPHERE Heavy, cold rain falls continuously throughout the scene. Rain droplets should be clearly visible against the dark background. Water should be visible on: Pain's face orange hair metal piercings forehead protectors Akatsuki cloaks Use subtle mist, atmospheric haze and small amounts of smoke around the ruined village. The rain should feel cold, oppressive and warlike, not romantic or beautiful. --- SKY A huge dark storm-cloud sky fills the background. Use deep: blue blue-gray charcoal near-black clouds. The sky should feel heavy and oppressive. No lightning. No giant moon. No sunset. No divine light beams. --- CAMERA Use a slightly low-angle cinematic camera, positioned approximately at chest height or slightly below the characters' eye level. The camera looks subtly upward toward the six Paths, making them appear physically imposing and dominant. Do not use an extreme low angle or extreme wide-angle distortion. Tendō Pain should be the largest and closest figure. The other five Paths should become progressively slightly smaller through natural perspective while remaining clearly visible. Use a cinematic medium-wide shot that captures the complete six-person formation as well as enough of the destroyed village to establish the setting. --- COMPOSITIONAL HIERARCHY The composition must have three clear visual layers: Foreground: Tendō Pain, dominant and sharply defined. Middle ground: the other five Paths forming a threatening formation behind him. Background: destroyed Konoha, rain, mist, smoke and dark storm clouds. Tendō Pain must remain the primary focal point. The five other Paths should create a visual frame around him rather than forming a distracting line. --- LIGHTING Use dark, cinematic, diffuse lighting coming through the storm clouds. The six Paths must still be clearly readable despite the darkness. Carefully illuminate: faces Rinnegan facial piercings orange hair red Akatsuki clouds wet black fabric The Rinnegan should have a subtle violet presence, but should not glow excessively. Use restrained reflections from the wet environment. Avoid glossy, artificial lighting. --- COLOR PALETTE Dominant colors: black charcoal dark blue cold gray muted brown restrained red subtle violet orange hair as a natural character-color accent Keep the overall image dark and atmospheric. No gold aura, no neon colors and no oversaturated fantasy lighting. --- MOVEMENT The six Paths themselves are almost completely motionless. Only the environment moves: falling rain subtle wind slight movement of cloaks moving strands of hair drifting mist occasional rain splashes This creates the feeling of the quiet moment before an overwhelming attack. Their stillness should make them more intimidating, not less. --- EMOTIONAL / THEMATIC DIRECTION The image should visually represent: “The Six Paths of Pain.” “You are not fighting one man. You are facing Pain.” Their presence alone should feel like a threat. Tendō Pain should look like the unquestioned center of this group — calm, absolute and inevitable. --- STRICT NEGATIVE PROMPT Do not include: Shinra Tensei effect active attack explosion fire energy beams lasers giant chakra aura glowing chakra network lightning giant moon sunset divine halo heavenly light screaming laughing smiling exaggerated facial expressions emotional Pain crying melancholic Nagato Yahiko Jiraiya flashbacks childhood imagery blood gore additional Naruto characters weapons held dramatically superhero poses extreme perspective distortion photorealism 3D CGI Western comic-book style chibi proportions generic anime character designs excessive glow excessive bloom excessive lens flare neon colors text subtitles logos watermarks FINAL CORE INSTRUCTION: Create six canonically accurate Paths of Pain standing silently together in the rain among the ruins of Konoha. Tendō Pain stands directly in front and at the exact center, clearly commanding the composition, while the other five Paths form a threatening formation behind him. Nobody is attacking. Nobody is emotional. Their complete stillness, unified appearance and overwhelming presence should make the scene feel more intimidating than an active battle.
-```
-
-By [@userggc94](https://prompthero.com/prompt/98d46e68541-hero-10-pain-the-six-paths-of-pain-konan-landscape-format-ai-image-generation-prompt-create-a-highly-detailed-cinematic-2d-anime)
-
----
 
 <a id="prompthero-99aacb115a6"></a>
 
@@ -326,6 +246,86 @@ Ultra realistic looking DND character, ), hooded giant ogre, holding a giant cur
 
 ---
 
-[1](characters.md) · [2](characters-2.md) · **3** · [4](characters-4.md) · [5](characters-5.md) · [6](characters-6.md)
+<a id="prompthero-8835fde2fda"></a>
+
+## 1800s a sikh king, wearing turban and Japanese mec\.\.\.
+
+<a href="https://cdn.prompthero.com/b6qtmb1uxadqi2clpa82st52qkx9-midjourney-6-1800s-a-sikh-king-wearing-turban-and-japanese-mecha-exoskeleton-gundam-suit-warhammer-long-heavy-cape-the-carbon-fibre-exoskeleton.jpg"><img src="https://cdn.prompthero.com/b6qtmb1uxadqi2clpa82st52qkx9-midjourney-6-1800s-a-sikh-king-wearing-turban-and-japanese-mecha-exoskeleton-gundam-suit-warhammer-long-heavy-cape-the-carbon-fibre-exoskeleton.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+1800s a sikh king, wearing turban and Japanese mecha exoskeleton gundam suit warhammer; long heavy cape; the carbon fibre exoskeleton suit is engraved with gold Punjabi letters giving the suit magical powers; like billelis art, face covered with metal cover, front view, chest visible, subject in centre of image, kneeling down pose and picking up a flower in desolate desert, the armour is made of neo-futuristic technology, romanticise it, crossover between modern history and neo-futuristic technology, peaceful calm barren desert, background never-ending desert, daytime natural lighting, blink and miss details, inspired by Akira and star wars, painstaking attention paid to the details, blink and miss details, Akira Kurosawa, art by Norman Rockwell Syd mead Boris Vallejo Jean giraud moebius John Berkey Eugéne Delacroix Rembrandt Van Rijn, --v 6 --ar 5:8 --stylize 1000
+```
+
+[Source](https://prompthero.com/prompt/8835fde2fda-midjourney-6-1800s-a-sikh-king-wearing-turban-and-japanese-mecha-exoskeleton-gundam-suit-warhammer-long-heavy-cape-the-carbon-fibre-exoskeleton)
+
+---
+
+<a id="prompthero-17135eeac2e"></a>
+
+## a realistic photo of world war one cyborg soldiar,\.\.\.
+
+<a href="https://cdn.prompthero.com/vp7yuhd0se9eva9kxqyyos2lspx3-flux-flux-11-pro-a-realistic-photo-of-world-war-one-cyborg-soldiar-one-hand-robot-futurastic-gun-in-a-aggrasive-battlefield-yell-nad.jpg"><img src="https://cdn.prompthero.com/vp7yuhd0se9eva9kxqyyos2lspx3-flux-flux-11-pro-a-realistic-photo-of-world-war-one-cyborg-soldiar-one-hand-robot-futurastic-gun-in-a-aggrasive-battlefield-yell-nad.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+a realistic photo of world war one cyborg soldiar, one hand robot, futurastic gun, in a aggrasive battlefield, yell nad charghinf toward enemy, soldiar attaking in background, smoke in air, fogy weather, 19 century photo style, quality of 19s picture, noisy, high quality, high teck but ww1 style, good hadn , good finger, reealistic skin, realistic cloth, fabric detail, fabric texture, highly texture, good
+```
+
+[Source](https://prompthero.com/prompt/17135eeac2e-flux-flux-11-pro-a-realistic-photo-of-world-war-one-cyborg-soldiar-one-hand-robot-futurastic-gun-in-a-aggrasive-battlefield-yell-nad)
+
+---
+
+<a id="prompthero-75322d5747b"></a>
+
+## Full body view of a geisha-ninja fusion, set in a \.\.\.
+
+<a href="https://cdn.prompthero.com/xpa9haxzzp93m8erztbm63gldsax-flux-flux-11-pro-full-body-view-of-a-geisha-ninja-fusion-set-in-a-stylized-destroyed-japanese-village-detailed-ornamental-textures-her-kimono.jpg"><img src="https://cdn.prompthero.com/xpa9haxzzp93m8erztbm63gldsax-flux-flux-11-pro-full-body-view-of-a-geisha-ninja-fusion-set-in-a-stylized-destroyed-japanese-village-detailed-ornamental-textures-her-kimono.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Full body view of a geisha-ninja fusion, set in a stylized, destroyed Japanese village. Detailed ornamental textures. Her kimono-armor hybrid is full of intricate red and black leaf designs, organic shapes, and flowing fabrics. Barefoot. Her pose is graceful and symbolic, with one hand resting on a katana. Her face is calm and mysterious, partially covered by an ornate mask. The background features stylized wooden house ruins, abstract cherry tree branches, and sparkling mosaic-like details. The composition is flat but rich, decorative, and harmonious. A Klimt-inspired Art Nouveau masterpiece, with a strong focus on form, fluidity, and ornamentation. High detail, full body, painterly texture.
+```
+
+[Source](https://prompthero.com/prompt/75322d5747b-flux-flux-11-pro-full-body-view-of-a-geisha-ninja-fusion-set-in-a-stylized-destroyed-japanese-village-detailed-ornamental-textures-her-kimono)
+
+---
+
+<a id="prompthero-93443d90021"></a>
+
+## medium close up, stunning illustration of a demoni\.\.\.
+
+<a href="https://cdn.prompthero.com/b2vo60oiyvxgrqed5xyjibpcab9o-stable-diffusion-xl-base-09-medium-close-up-stunning-illustration-of-a-demonic-warrior-in-black-medieval-armor-masked-face-cloak-epic-composition-proud-stormy.png"><img src="https://cdn.prompthero.com/b2vo60oiyvxgrqed5xyjibpcab9o-stable-diffusion-xl-base-09-medium-close-up-stunning-illustration-of-a-demonic-warrior-in-black-medieval-armor-masked-face-cloak-epic-composition-proud-stormy.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+medium close up, stunning illustration of a demonic warrior in black medieval armor, masked face, cloak, epic composition, proud, stormy weather, foggy, dark fantasy, gloomy, dramatic, emotional depth, absurdres, maximum details, by Milo Manara and Russ Mills, detailed illustration, 8k, very intricate, insanely detailed
+```
+
+By [@ArtEnthusiast](https://prompthero.com/prompt/93443d90021-stable-diffusion-xl-base-09-medium-close-up-stunning-illustration-of-a-demonic-warrior-in-black-medieval-armor-masked-face-cloak-epic-composition-proud-stormy)
+
+---
+
+<a id="prompthero-180119bda58"></a>
+
+## A futuristic ninja warrior standing confidently in\.\.\.
+
+<a href="https://cdn.prompthero.com/uk349x2tggc4czw07rvcl5hadr-juggernaut-v15-a-futuristic-ninja-warrior-standing-confidently-in-a-desolate-post-apocalyptic-landscape-engulfed-in-flames-the-ninja-is-clad-in.jpeg"><img src="https://cdn.prompthero.com/uk349x2tggc4czw07rvcl5hadr-juggernaut-v15-a-futuristic-ninja-warrior-standing-confidently-in-a-desolate-post-apocalyptic-landscape-engulfed-in-flames-the-ninja-is-clad-in.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A futuristic ninja warrior standing confidently in a desolate, post-apocalyptic landscape engulfed in flames. The ninja is clad in sleek, black, high-tech armor with glowing golden energy accents. The armor incorporates a helmet with a glowing visor, and a katana strapped to the back. The ninja is holding another katana in hand. The background is filled with a raging inferno and the remnants of destroyed vehicles. The overall atmosphere is dramatic, intense, and cinematic. Style: Cyberpunk, futuristic, cinematic, epic Quality: Ultra detailed, high resolution, 8k, photorealistic Lighting: Dramatic, volumetric lighting, fire glow Colors: Dominantly black and gold, with fiery orange and brown accents Composition: Wide shot, centered composition, strong perspective.
+```
+
+[Source](https://prompthero.com/prompt/180119bda58-juggernaut-v15-a-futuristic-ninja-warrior-standing-confidently-in-a-desolate-post-apocalyptic-landscape-engulfed-in-flames-the-ninja-is-clad-in)
+
+---
+
+[1](characters.md) · [2](characters-2.md) · **3** · [4](characters-4.md) · [5](characters-5.md)
 
 [← Home](../README.md)

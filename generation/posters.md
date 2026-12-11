@@ -1,8 +1,8 @@
 # posters
 
-[← Home](../README.md) · Page 1 / 6
+[← Home](../README.md) · Page 1 / 3
 
-**1** · [2](posters-2.md) · [3](posters-3.md) · [4](posters-4.md) · [5](posters-5.md) · [6](posters-6.md)
+**1** · [2](posters-2.md) · [3](posters-3.md)
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
@@ -310,22 +310,22 @@ By [@mehwishkiran07](https://x.com/mehwishkiran07/status/2100787012529975424)
 
 ---
 
-<a id="freestylefly-case-5"></a>
+<a id="manual-autumn-persimmon-paper-collage"></a>
 
-## 主题海报版式设计
+## Autumn Persimmon Botanical Fiber Paper Collage Poster
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case5.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case5.jpg" width="480" alt="Source example"></a>
+<a href="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/autumn-persimmon-paper-collage.png"><img src="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/autumn-persimmon-paper-collage.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-根据【XXX主题】自动生成一张收藏版史诗叙事海报：巨大优雅的人物侧脸剪影作为外轮廓，剪影内部自动生长出最契合该主题的完整世界观、标志性场景、角色关系、象征符号、关键建筑、生物、道具与氛围。整体不是普通拼贴，而是高级的剪影轮廓填充式叙事合成，带有双重曝光式联想，但更偏电影海报与梦幻水彩插画融合风格；柔和空气透视，轻雾化过渡，纸张颗粒，边缘飞白与刷痕，大面积留白，版式克制高级，安静、宏大、神圣、怀旧、诗意、传说感强。风格、色彩、场景、材质全部根据主题自动适配，所有元素必须强绑定主题，一眼识别，不要杂乱，不要硬拼贴，不要模板化背景，不要廉价奇幻素材。画面中需自然加入专属签名“WHY”，作为海报设计的一部分，位置低调但清晰，可放在左下角、右下角或标题附近，风格需与整体版式统一，像收藏版海报的作者落款或设计签章；签名字体精致、克制、高级，不可过大，不可破坏主体构图，不可显得突兀廉价。
+設計一張9:16直式現代東方編輯美學海報，主題「秋日曬柿」。 整體採用東方植物纖維手工紙拼貼藝術（Botanical Fiber Paper Collage Art），以大面積不規則、半透明的植物纖維手工紙色塊層層拼貼，透過疊合、圍合、穿插與暖米白留白構築抽象場域。 紙張需有清晰天然纖維網絡、細密葉脈般紋理、自然撕裂邊緣、薄透啞光與半透明疊層感，畫面乾淨、輕盈、通透、克制。 主色為暖赭橙、琥珀黃、灰橄欖綠、暖米白，少量深栗棕點綴，低飽和、溫潤、靜謐，呈現深秋日光下自然成熟的色彩層次。 以抽象紙塊與負空間圍合出一處隱於秋山深處的微型山村庭院。柿樹枝條依附在紙塊邊緣與留白交界處自然延伸，枝頭懸掛少量圓潤的橙紅色柿子，落葉零星散佈於紙張疊層之間。 安排兩位身著素色棉麻衣裳的村民，一位俯身將削好皮的柿子整齊擺放在竹製曬架上，另一位正在木架旁懸掛成串的柿子。可少量加入藤編竹籃、木凳、粗陶罐與盛滿成熟柿子的竹篩。 人物與道具僅佔畫面2%–5%，形成巨大抽象紙塊與微縮勞作場景之間的尺度反差。保留約四成暖米白留白，遠看是秋日色彩與抽象形態，近看是充滿生活氣息的山村故事。 文字採用疏朗細宋體排版，墨黑色，小而精緻，帶有當代東方出版物設計感，可搭配一枚極小朱紅印章。 排入文字： 主標題「秋山藏甜」 副標題「一柿一秋，歲月生香」 短句「曬一院人間暖意」「藏半季山野清甜」 不虛構日期、地點。 避免傳統商業國風海報、厚重水彩、寫實山村風景、粗書法字、大比例人物與過度裝飾。強調天然植物纖維的材質美感、抽象紙塊的空間構成，以及微縮生活場景所帶來的詩意與故事感。
 ```
 
-By [小红书号6455654397](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-5)
+By [Owner-supplied](https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/autumn-persimmon-paper-collage.png)
 
 ---
 
-**1** · [2](posters-2.md) · [3](posters-3.md) · [4](posters-4.md) · [5](posters-5.md) · [6](posters-6.md)
+**1** · [2](posters-2.md) · [3](posters-3.md)
 
 [← Home](../README.md)
