@@ -38,22 +38,6 @@ By [@KrishnaBio1](https://x.com/KrishnaBio1/status/2103515142495551767)
 
 ---
 
-<a id="freestylefly-case-543"></a>
-
-## 旅行纪念珐琅徽章
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case543.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case543.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-Turn the reference photo into a travel souvenir enamel pin badge. Compose it as a SCENE, not a single isolated object. Subject hierarchy: the defining landscape, terrain or landmark of the photo forms the main body of the badge and occupies most of its area. If a person appears prominently in the photo, keep them in the badge as a small, simplified figure at true relative scale within that landscape — the person is an accent, the landscape is the subject. Preserve the original spatial relationship and scale between the figure and the surroundings. How to render the person: flat enamel color blocks matching their real clothing and hair color from the photo. The face is a smooth plain area of light skin-tone enamel with no drawn facial features — do NOT render the person as a dark or black silhouette, and do NOT black out the face or head. Skin reads as a warm light enamel color, clearly lighter than the clothing. Styling: thin polished gold outline around the silhouette and along every internal divider, glossy enamel color fill, gentle even lighting with only a soft sheen on the gold lines, very subtle drop shadow. Outer contour follows the scene's own shape, not a plain rectangle. Background: flat dark navy coarse linen texture. Badge centered, filling about 60% of the frame. Avoid: black silhouette figure, blacked-out face, dark featureless head, portrait close-up, detailed facial features, person dominating the badge, cropping out the landscape, three-quarter angle, macro product photography, heavy specular glare, cartoon, realistic scene, text, watermark.
-```
-
-By [@Emmma\_\_0](https://x.com/Emmma__0/status/2093194689222705645)
-
----
-
 **1**
 
 [← Home](../README.md)

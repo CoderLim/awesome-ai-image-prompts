@@ -1,8 +1,8 @@
 # creative art
 
-[← Home](../README.md) · Page 1 / 12
+[← Home](../README.md) · Page 1 / 11
 
-**1** · [2](creative-art-2.md) · [3](creative-art-3.md) · [4](creative-art-4.md) · [5](creative-art-5.md) · [6](creative-art-6.md) · [7](creative-art-7.md) · [8](creative-art-8.md) · [9](creative-art-9.md) · [10](creative-art-10.md) · [11](creative-art-11.md) · [12](creative-art-12.md)
+**1** · [2](creative-art-2.md) · [3](creative-art-3.md) · [4](creative-art-4.md) · [5](creative-art-5.md) · [6](creative-art-6.md) · [7](creative-art-7.md) · [8](creative-art-8.md) · [9](creative-art-9.md) · [10](creative-art-10.md) · [11](creative-art-11.md)
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
@@ -214,118 +214,118 @@ By [@mehwishkiran07](https://x.com/mehwishkiran07/status/2101138725820588393)
 
 ---
 
-<a id="freestylefly-case-33"></a>
+<a id="manual-leaf-carving-storytelling"></a>
 
-## 电商商品展示设计
+## Charming Leaf Carving Storytelling Artwork
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case33.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case33.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-A 3D render of a cute kawaii {argument name="subject" default="cloud"} character on a pure white background. The character has a soft, matte, squishy texture resembling clay or a stress toy. It features large glossy black eyes with white highlights, a simple curved smile, and round pink blush on its cheeks. The edges and bottom of the figure have a subtle pastel gradient of {argument name="accent colors" default="pink, blue, and purple"}. Soft studio lighting, minimalist icon style, casting a gentle shadow.
-```
-
-By [@yurunekofree](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-33)
-
----
-
-<a id="freestylefly-case-94"></a>
-
-## 绘画艺术风格图
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case94.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case94.jpg" width="480" alt="Source example"></a>
+<a href="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/leaf-carving-storytelling.jpg"><img src="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/leaf-carving-storytelling.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-{ "type": "VTuber stream thumbnail", "theme": "pastel pink, soft, cute, lace, ribbons, hearts, bunny motif", "character": { "position": "right side, waist-up", "appearance": "anime girl, {argument name=\"hair color\" default=\"pastel pink\"} long wavy hair, large grey eyes, blush, pink heart earrings", "accessories": "white bunny ears, large pink bow on head", "outfit": "white frilly dress with lace, large pink ribbon bow at collar with heart gem" }, "layout": { "background": "soft pink with subtle sparkles, lace patterns, floating hearts", "text_elements": [ { "type": "main title", "position": "top left", "style": "large stylized pink text with white outline", "text": "{argument name=\"main title\" default=\"雑談配信\"}" }, { "type": "speech bubble", "position": "above main title", "text": "まったり" }, { "type": "circular badge", "position": "top right", "details": "lace-edged with small pink bow", "text": "きてくれてありがとう♡" }, { "type": "heart badge", "position": "bottom right", "details": "large lace-edged heart", "text": "みんなとおしゃべりできるの楽しみにしてるね♡" } ], "list_section": { "position": "bottom left", "count": 3, "style": "horizontal pill-shaped banners with lace edges, each featuring a pink heart with white bunny ears and a tiny bow on the left", "items": [ "{argument name=\"list item 1\" default=\"初見さん〇\"}", "{argument name=\"list item 2\" default=\"ポイント回収〇\"}", "{argument name=\"list item 3\" default=\"ROM〇\"}" ] } } }
+Create an exceptionally charming and imaginative leaf carving artwork based on the following scene: **SCENE: {{scene}}** ### 1. ARTISTIC CONCEPT Transform a single real natural leaf into an exquisite miniature storytelling world through delicate hand-cut leaf carving and intricate negative-space art. The scene must be physically carved into the leaf itself, rather than painted, printed, or digitally superimposed onto its surface. Use the remaining leaf material to form characters, objects, architecture, plants, and decorative elements, while carefully carved openings reveal the real background through the leaf. ### 2. NATURAL LEAF MATERIAL Select the most suitable natural leaf shape, size, orientation, and color according to the scene. Preserve authentic organic characteristics: - Clearly visible natural leaf veins. - Realistic botanical surface texture. - Subtle natural imperfections and color variations. - Thin, delicate leaf edges. - An intact, naturally attached leaf stem. The leaf may be fresh green, olive green, golden brown, or autumn reddish-brown, depending on the emotional atmosphere. ### 3. CREATIVE COMPOSITION Intelligently interpret the scene and translate it into a beautiful miniature silhouette composition. Choose the most suitable carving structure: - A partially preserved leaf with an open storytelling window. - A half-leaf composition with the central vein forming a structural boundary. - A horizontal miniature landscape supported by the lower half of the leaf. - An organically shaped silhouette that follows the natural outline of the leaf. Do not restrict every composition to the same leaf shape or layout. Use the natural veins, edges, and remaining leaf material as integral parts of the storytelling design. Keep the composition visually balanced, charming, recognizable, and emotionally expressive. ### 4. CHARACTER AND SCENE DESIGN Render characters and objects as delightful, simplified, hand-crafted silhouettes with playful proportions, expressive gestures, and delicate details. Create facial expressions, eyes, clothing details, and decorative patterns using carefully carved negative spaces. Where appropriate, incorporate small botanical or atmospheric details such as flowers, grass, mushrooms, butterflies, stars, hearts, raindrops, or tiny branches. Every decorative element must complement the scene rather than overcrowd it. All carved elements must remain physically connected to the original leaf through natural veins, ground silhouettes, branches, or subtle structural connections. No disconnected or floating leaf fragments. ### 5. CARVING TECHNIQUE Combine solid silhouettes, fine contour carving, intricate hollow-out details, and large open negative spaces. The carved openings must be genuinely transparent, allowing the real sky, sunlight, and background scenery to remain visible through them. Maintain a believable balance between delicate craftsmanship and physical structural integrity. The result should resemble an extraordinary handmade botanical artwork created by a skilled leaf-carving artist. ### 6. PHOTOGRAPHY AND ENVIRONMENT Present the finished artwork as a highly realistic outdoor close-up photograph. The leaf is gently held by its stem between human fingertips or naturally positioned upright on a wooden surface. Use an atmospheric natural background selected to complement the scene: - Clear blue sky. - Soft pastel sunset. - Golden-hour sunlight. - Dreamy pink evening sky. - Gentle cloudy daylight. - Softly blurred green foliage. Use natural backlighting, shallow depth of field, beautiful organic bokeh, and realistic light transmission through the carved openings. Keep the leaf artwork in sharp focus while the background remains softly blurred. ### 7. EMOTIONAL ATMOSPHERE Whimsical, heartwarming, peaceful, poetic, playful, nostalgic, and full of childlike wonder. The artwork should feel like a tiny fairy-tale world hidden within an ordinary leaf, transforming simple everyday moments into something magical. ### 8. FINAL IMAGE REQUIREMENTS Photorealistic handmade leaf carving, authentic botanical texture, exquisite craftsmanship, clean silhouettes, intricate negative-space design, natural outdoor photography, soft cinematic lighting, exceptionally detailed macro photography, artistic composition, high resolution. Square 1:1 composition, with the entire carved leaf clearly visible and sufficient breathing space around it. No digital illustration, no painted leaf surface, no printed graphics, no artificial paper texture, no plastic materials, no floating fragments, no excessive decorations, no watermark, no logo, and no unrelated text. Generate the final image directly.
 ```
 
-By [@sayaka\_aiart](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-94)
+By [CoderLim](https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/leaf-carving-storytelling.jpg)
 
 ---
 
-<a id="freestylefly-case-286"></a>
+<a id="manual-poetic-desert-oil-painting"></a>
 
-## 珠江新城剪纸璀璨夜景
+## Poetic Semi-Abstract Landscape Oil Painting — Solitary Desert Smoke
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case286.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case286.jpg" width="480" alt="Source example"></a>
+<a href="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/poetic-desert-oil-painting.png"><img src="https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/poetic-desert-oil-painting.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-[中文] 以珠江新城现代都市景观为灵感的剪纸艺术，通过精巧的镂空手法在一整幅纸上，立体刻画广州塔、东西双塔等地标建筑与繁华城景。 所有建筑与元素均以流畅的线条与结构相连，无孤立部分，构成一幅完整的都市画卷。 画面采用金属箔或光泽纸材质，表面带有细腻的明暗光泽，在光照下呈现柔和的高光与阴影，仿佛被城市灯光轻轻照亮。 背景以虚化的珠江新城天际线为衬，点缀隐约可见的花城广场与树木轮廓，整体透出现代浪漫的氛围。 作品中巧妙融入轻盈的蒲公英绒毛或星光般的动态光点，象征梦想与活力在这座新城中飘散飞扬。整体呈现8K超高清视觉，细节丰富，真实而富有艺术感染力。 [English] Paper-cut art inspired by the modern urban landscape of Zhujiang New Town, through exquisite hollow-carving techniques on a single sheet of paper, three-dimensionally depicting landmark buildings such as Canton Tower, East and West Twin Towers, and the bustling cityscape. All buildings and elements are connected by smooth lines and structures, with no isolated parts, forming a complete urban scroll. The picture uses metallic foil or glossy paper material, with delicate light and dark gloss on the surface, presenting soft highlights and shadows under illumination, as if gently illuminated by city lights. The background is set against a blurred Zhujiang New Town skyline, dotted with faintly visible outlines of Huacheng Square and trees, overall revealing a modern romantic atmosphere. The work cleverly integrates light dandelion fluff or starlight-like dynamic light points, symbolizing dreams and vitality fluttering and flying in this new city. The overall presents 8K ultra-high-definition vision, rich in details, realistic and full of artistic appeal.
+创作一幅具有极高艺术品质、诗意表达与视觉感染力的浪漫主义半抽象意象风景油画。 **创作场景：【大漠孤烟直】** ### 1. 核心艺术风格 Poetic Abstract Landscape Painting, Romantic Impressionism, Expressive Palette Knife Painting, Contemporary Fine Art, Selective Impasto Oil Painting. 融合浪漫主义风景绘画、当代半抽象艺术、表现主义调色刀油画与诗意意象美学。 作品不以精确描绘自然景观为目的，而是通过色彩、光影、空间、形状与颜料肌理，表达自然景观带给人的情绪、记忆与想象。 在具象与抽象之间建立优雅而自然的平衡。 远观具有完整的风景意象、空间纵深和情绪感染力，近观则能够欣赏独立的色彩构成、自由笔触与丰富的油画材料语言。 整体呈现成熟艺术家创作的画廊级原创油画，而非普通风景插画、摄影滤镜或油画质感特效。 ### 2. 场景理解与诗意表达 深入理解指定场景的核心意象、情绪氛围、自然特征与潜在叙事。 如果场景来自古诗词、文学作品或富有象征意义的描述，应优先捕捉其中最重要的视觉意象与精神内涵，而非简单堆砌相关景物。 提炼1–3个最具表现力的核心视觉元素，并围绕这些元素组织整个画面。 适当简化、舍弃或抽象化次要景物，避免过多装饰性元素干扰主题。 不机械添加人物、飞鸟、船只、树木、建筑或其他视觉点缀。只有当这些元素能够强化场景意境、空间尺度或诗意叙事时，才自然地融入画面。 让绘画技法服务于场景的情绪表达，而不是让场景成为展示绘画技法的载体。 ### 3. 艺术构成与空间布局 采用具有现代艺术构成意识的自由、不对称风景构图。 根据场景特点灵活安排天空、陆地、水域、山脉、植物及其他景观之间的面积比例，不套用固定的地平线位置或传统风景画构图。 通过大面积色彩形状、视觉重心、方向性笔触、虚实对比和负空间建立画面的整体秩序。 强调宏大自然与微小细节之间的尺度反差。 允许大面积天空、水面、原野、薄雾或其他自然空间保持简洁、空灵、宁静，形成富有呼吸感的视觉留白。 局部景观可以具有清晰的辨识度，其余区域允许轮廓自然消解、边缘破碎、形状融合，甚至转化为独立的抽象色块。 避免将每一处色彩和笔触都明确对应到具体物体。 让画面既是一个具有诗意的自然世界，也是一件独立成立的抽象艺术作品。 ### 4. 高级色彩构成 根据场景的季节、时间、自然环境与情绪，智能建立具有艺术表现力的色彩体系。 整体色彩柔和、克制、丰富而通透，强调冷暖色彩之间微妙而富有张力的关系。 优先使用具有天然矿物颜料质感的色彩，例如： 雾霾蓝、深海蓝、灰青绿、鼠尾草绿、岩石灰、灰紫色、奶油白、暖米色、蜜桃橙、珊瑚粉、琥珀金、赭石色及陶土红。 不要求同时使用所有颜色，应根据场景选择适合的主色、辅助色与少量强调色。 采用大面积主导色彩建立整体氛围，以少量纯净、明亮的色彩形成视觉焦点，并通过深沉、克制的暗色建立空间深度和视觉重量。 允许冷暖色彩在局部自然碰撞、交叠、渗透和融合，形成充满绘画性的破碎色彩关系。 低饱和但不灰浊，柔和但不失力量，丰富但不杂乱。 避免全画面明度接近、统一灰色滤镜、浑浊的颜色混合、过度饱和与机械式渐变。 ### 5. 选择性调色刀厚涂技法 采用真实油画材料与富有表现力的选择性调色刀厚涂技法。 强调颜料厚度、笔触大小、肌理密度与表现方式之间的变化。 大部分画面应由相对平静、宽阔、简洁的色彩区域构成，可使用薄涂、柔和叠色、轻微刮擦与低密度笔触。 仅在最需要强化视觉张力、表现光线、塑造景观结构或建立艺术焦点的局部区域，使用大胆而富有雕塑感的厚重油彩。 局部呈现： - 宽阔、不规则的调色刀刮涂。 - 自然堆积的立体油画颜料。 - 富有方向性的颜料拖拽与刮擦。 - 破碎、锋利与柔软相互交替的色块边缘。 - 多层色彩自然覆盖与局部露底。 - 大面积抽象颜料形状与少量精细笔触之间的对比。 - 真实、不规则且具有偶然性的手工绘画痕迹。 让颜料的厚薄与笔触方向参与空间塑造、光影表现和情绪传递。 厚涂区域与平静色彩区域之间形成鲜明而自然的对比。 避免全画面均匀厚涂、重复刮刀纹理、过度凸起的颜料、浮雕式表面以及机械覆盖整幅作品的油画肌理。 ### 6. 疏密节奏与虚实关系 将绘画中的克制、留白、疏密、虚实与视觉节奏作为重要的艺术原则。 建立清晰的视觉主次关系，使复杂区域与简洁区域、厚重区域与轻盈区域、清晰轮廓与模糊边缘形成自然交替。 让视觉焦点附近拥有适当的细节、色彩对比或独特笔触，其余区域逐渐减弱信息密度。 适当保留大面积低细节的安静空间，使观者的视线能够自由移动、停留和休息。 不需要填满每一个角落，不需要让所有景观同样清晰，也不需要让每一处笔触都具有强烈的存在感。 通过有意识的省略与不完整表达，赋予画面更多想象空间和艺术感染力。 ### 7. 光影与空气感 根据场景选择最具表现力的自然光线，例如晨曦、夕阳、黄昏、月光、薄雾、阴天漫射光或雨后微光。 光线不是附加在景观上的特效，而是通过颜料色彩、明度变化、冷暖关系与边缘处理自然呈现。 利用局部明亮的暖色、深邃的冷色阴影、破碎的光线色块与柔和的空气透视营造诗意氛围。 远景轻盈、含蓄、朦胧，必要时可以自然融入天空或周围环境。 近景不必完全清晰，可以通过抽象色彩构成与自由笔触表现空间的延伸。 若场景包含水面，使用具有节奏感的横向色块与破碎反光表现流动、静谧或波光，而非摄影般精确的镜面倒影。 避免人工光晕、夸张光效、过度锐化、强烈HDR效果与不自然的电影式照明。 ### 8. 整体艺术意境 根据指定场景呈现相应的情绪，例如宁静、辽阔、孤独、自由、浪漫、苍茫、温暖、神秘或深沉。 画面具有自然的诗意、含蓄的叙事、丰富的色彩关系以及成熟艺术作品特有的克制感。 强调自然景观的精神气质，而不是景物数量与写实细节。 让观者首先感受到画面的情绪与意境，其次发现景观中的故事，最后欣赏颜料、笔触与抽象艺术构成的细节。 整幅作品应具有自然的不完美、艺术创作的偶然性、手工绘画的生命力以及值得长时间凝视的视觉魅力。 ### 9. 输出要求 3:4竖幅构图，高分辨率，画廊级艺术品质，完整的原创油画作品。 画面自然延伸至画布边缘，无文字、无水印、无签名、无边框、无装饰画框。 避免摄影写实、3D渲染、卡通插画、普通数字风景插画、透明水彩效果、全画面均匀厚涂、机械重复纹理、过度细节、僵硬构图、灰浊色彩以及缺乏视觉主次的复杂画面。
 ```
 
-By [@liyue\_ai](https://x.com/liyue_ai/status/2045527750606487877)
+By [CoderLim](https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/poetic-desert-oil-painting.png)
 
 ---
 
-<a id="freestylefly-case-309"></a>
+<a id="prompthero-0b1e8c269a2"></a>
 
-## 创意树叶拼贴构成的角色画像
+## \{ &quot;scene&quot;: \{ &quot;setting&quot;: &quot;inside a swirling t\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case309.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case309.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/v1_a99224c8869cbccfd372051d1a-hero-10-scene-setting-inside-a-swirling-tornado-mood-dramatic-and-surreal-style-hyper-realistic-fashion-editorial-lighting-high-contrast-with-stormy.jpeg"><img src="https://cdn.prompthero.com/v1_a99224c8869cbccfd372051d1a-hero-10-scene-setting-inside-a-swirling-tornado-mood-dramatic-and-surreal-style-hyper-realistic-fashion-editorial-lighting-high-contrast-with-stormy.jpeg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-[中文] { 角色名称 } 完全由天然树叶制成，创意树叶拼贴艺术，分层绿叶和干叶构成身体、面部和衣服，可见叶脉和纹理，手工植物艺术风格，干净的白色背景，俯视平铺构图，高度细节，柔和自然光，逼真树叶纹理，8k [English] { CHARACTER NAME } made entirely from natural leaves, creative leaf collage art, layered green and dry leaves forming body, face and clothes, visible leaf veins and textures, handcrafted botanical art style, clean white background, top-down flat lay composition, highly detailed, soft natural lighting, realistic leaf textures, 8k
+{ "scene": { "setting": "inside a swirling tornado", "mood": "dramatic and surreal", "style": "hyper-realistic, fashion editorial", "lighting": "high contrast with stormy overcast sky", "atmosphere": "intense, with debris flying and motion blur around edges" }, "subject": { "type": "girl", "age": "20", "expression": "focused, intense", "pose": "falling or flying upwards with foot toward camera", "outfit": { "top": "blue gingham dress", "shoes": "bold red Crocs" }, "hair": "braided, swept upward by wind", "accessories": { "animal": "small fluffy dog held under her arm" } }, "camera": { "angle": "extreme wide-angle, low perspective from foot upward", "lens": "ultra wide-angle", "motion": "dynamic motion blur on foot and background debris", "focus": "sharp on girl’s face and dress, blurred background" }, "effects": { "wind": "clothes and hair dramatically lifted", "debris": "leaves and dirt spiraling around", "sky": "dark and stormy with funnel clouds" }, "composition": { "foreground": "large red Croc in extreme perspective", "background": "tornado spiral and flying particles" } }
 ```
 
-By [@meng\_dagg695](https://x.com/meng_dagg695/status/2032019839070716170)
+By [@albertoantoniot](https://prompthero.com/prompt/0b1e8c269a2-hero-10-scene-setting-inside-a-swirling-tornado-mood-dramatic-and-surreal-style-hyper-realistic-fashion-editorial-lighting-high-contrast-with-stormy)
 
 ---
 
-<a id="freestylefly-case-319"></a>
+<a id="prompthero-0b6df7f515f"></a>
 
-## 鸟群织就的梦幻高定时装秀
+## dachshund dog, red, one eye blue, the other brown,\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case319.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case319.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/uf699nqf9m19j8d0q3ne14denx30-midjourney-niji-v6-dachshund-dog-red-one-eye-blue-the-other-brown-wearing-large-marshall-headphones-a-red-down-jacket-standing-on-the.png"><img src="https://cdn.prompthero.com/uf699nqf9m19j8d0q3ne14denx30-midjourney-niji-v6-dachshund-dog-red-one-eye-blue-the-other-brown-wearing-large-marshall-headphones-a-red-down-jacket-standing-on-the.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-[中文] 一个充满趣味的高级时装T台场景，主角是一位自信的女性，正走在奢华时装秀的T台上，身穿一件完全由鸟类制成的非凡高级定制礼服。数百只优雅、色彩鲜艳的鸟类构成了飘逸的雕塑感礼服形状，像活着的羽毛一样层叠，翅膀微微张开，营造出布料和运动的错觉。一些鸟儿在她周围轻轻升入空中，捕捉于飞行瞬间，增添了神奇、超现实的运动感。鸟儿们展现出丰富多样的色彩——彩虹般的蓝色、光芒四射的红色、金黄色和柔和的白色——拥有错综复杂的羽毛细节和自然纹理。她在迈步间摆出姿势，带着快乐、自信的表情，富有表现力的眼睛，以及精致的T台妆容。戏剧性的舞台灯光配以发光的高光，黑暗模糊的观众背景，电影级的景深，奇幻现实主义，超精细纹理，高对比度，清晰聚焦，奇思妙想的奢华时装秀，超现实主义高级定制，4K分辨率，专业调色。 [English] A playful high-fashion runway scene featuring a confident woman walking a luxury fashion show catwalk, wearing an extraordinary couture dress made entirely of birds. Hundreds of elegant, vividly colored birds form the shape of a flowing, sculptural gown, layered like living feathers, with wings partially spread to create the illusion of fabric and motion. Some birds lift gently into the air around her, captured mid-flight, adding a magical, surreal sense of movement. The birds display a rich variety of colors — iridescent blues, radiant reds, golden yellows, and soft whites — with intricate feather details and natural textures. She poses mid-stride with a joyful, confident expression, expressive eyes, and refined runway makeup. Dramatic stage lighting with glowing highlights, dark blurred audience background, cinematic depth of field, fantasy realism, ultra-detailed textures, high contrast, sharp focus, whimsical luxury fashion show, surreal couture, 4K resolution, professional color grading.
+dachshund dog, red, one eye blue, the other brown, wearing large Marshall headphones, a red down jacket, standing on the road against the backdrop of a rainy city, futuristic style --stylize 700
 ```
 
-By [@MrDasOnX](https://x.com/MrDasOnX/status/2026284342549340190)
+[Source](https://prompthero.com/prompt/0b6df7f515f-midjourney-niji-v6-dachshund-dog-red-one-eye-blue-the-other-brown-wearing-large-marshall-headphones-a-red-down-jacket-standing-on-the)
 
 ---
 
-<a id="freestylefly-case-321"></a>
+<a id="prompthero-0c97785b276"></a>
 
-## 都市落日时尚大片
+## Transform to extreme vivid fantasy realism style a\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case321.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case321.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/tji7lpvibmvsu5nykoibu5h8yb4r-flux-flux-11-pro-transform-to-extreme-vivid-fantasy-realism-style-art-ultra-detailed-masterpiece-depiction-of-medusa-from-marvel-inc-in-hyper-realistic.jpg"><img src="https://cdn.prompthero.com/tji7lpvibmvsu5nykoibu5h8yb4r-flux-flux-11-pro-transform-to-extreme-vivid-fantasy-realism-style-art-ultra-detailed-masterpiece-depiction-of-medusa-from-marvel-inc-in-hyper-realistic.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-[中文] 一张超现实电影感时尚照片，一位二十出头惊艳的年轻女性，全身可见，站在现代城市中心，黄金时段。 她随意地单肩靠在交通信号灯杆上，没有意识到相机的存在，仿佛这一刻是自然捕捉的。 她穿着紧身蓝色牛仔裤、棕色皮靴，以及一件短款棕色麂皮夹克，带有柔软羊皮翻领。夹克下，一件极简深色露脐上衣，隐约露出精致的乳沟和紧致的腹部。 她的体型天生女性化，均衡而优雅，姿态自信。 一只手穿过她丰盈的浅棕色长发，将其向后撩起，头部微微转向那一侧，眼睛自然地看向别处，没有摆拍。 肤色为轻微日晒后的奶油般柔和光泽，真实肌肤纹理，细腻毛孔与高光——毫无塑料感。 妆容醒目却精致：清晰的眼部、浓密睫毛、立体腮红、柔和修容，以及自然光泽唇——具备高端美妆广告质感。 光线为温暖金色时段阳光，包裹她的轮廓与发丝，营造柔和高光与电影感对比。 背景为城市街道，汽车与都市灯光以强烈散景呈现，浅景深——焦点锁定在女性身上。 使用全画幅电影摄影机拍摄，85mm镜头，f/1.8，超现实细节，高动态范围，电影级调色，胶片质感，顶级时尚大片美学，高预算电影剧照氛围。 [English] A hyper-realistic cinematic fashion photograph of a stunning young woman in her early 20s, full body visible, standing in a modern city center during golden hour. She leans casually with one shoulder against a traffic light pole, unaware of the camera, as if the moment was captured naturally. She wears skinny blue jeans, brown leather boots, and a cropped brown suede jacket with a soft shearling collar. Under the jacket, a minimal dark crop top reveals a subtle cleavage and toned midriff. Her physique is naturally feminine, balanced and elegant, with confident posture. One hand runs through her long, voluminous curly light-brown hair, lifting it back in motion. Her head is turned slightly toward that side, eyes looking away naturally, not posing. Skin tone is lightly sun-kissed with a soft creamy glow, realistic skin texture, subtle pores and highlights — no plastic look. Makeup is striking but refined: defined eyes, bold lashes, sculpted cheeks, soft contour, and natural glossy lips — editorial beauty campaign quality. Lighting is warm golden hour sunlight, wrapping around her silhouette and hair, creating soft highlights and cinematic contrast. Background is an urban street with cars and city lights rendered in strong bokeh, shallow depth of field — focus locked on the woman. Shot on a full-frame cinema camera, 85mm lens, f/1.8, ultra-realistic detail, high dynamic range, cinematic color grading, film-like tones, premium fashion editorial aesthetic, high-budget movie still feeling.
+Transform to extreme vivid fantasy realism style art, ultra-detailed masterpiece, depiction of Medusa from Marvel Inc., in hyper-realistic fantasy digital photography, meticulously captured with precision and care, centered, perfect composition, overexposed photography creating a striking and ethereal atmosphere, sharp focus ensuring exquisite details, clear and bright elements highlighting her iconic red hair, expressive eyes filled with regal command and inner turmoil, the intricate details showcasing her flowing hair and stoic pose, seamlessly merging realism with fantasy, celebrating the essence of power and her inner conflicts in a visually stunning and imaginative setting.
 ```
 
-By [OpenNana](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-2.md#case-321)
+[Source](https://prompthero.com/prompt/0c97785b276-flux-flux-11-pro-transform-to-extreme-vivid-fantasy-realism-style-art-ultra-detailed-masterpiece-depiction-of-medusa-from-marvel-inc-in-hyper-realistic)
 
 ---
 
-<a id="freestylefly-case-326"></a>
+<a id="prompthero-0d3dd87d153"></a>
 
-## 红蓝撞色高跟诱惑
+## A rapid aerial tracking shot from the drone&\#39;s pers\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case326.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case326.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/cll1ubjksbcfbqs0sv9b0lst9ji9-flux-flux-11-pro-ultra-a-rapid-aerial-tracking-shot-from-the-drones-perspective-captures-a-surreal-dream-sequence-of-an-ancient-chinese-beauty-dressed.jpg"><img src="https://cdn.prompthero.com/cll1ubjksbcfbqs0sv9b0lst9ji9-flux-flux-11-pro-ultra-a-rapid-aerial-tracking-shot-from-the-drones-perspective-captures-a-surreal-dream-sequence-of-an-ancient-chinese-beauty-dressed.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-[中文] { "global_settings": { "resolution": "8K", "quality": "超高清晰度", "aspect_ratio": "2:3", "render_style": "AI编辑、高细节3D渲染", "lighting_quality": "柔和影棚光与逼真阴影", "sharpness": "极致清晰、锐利边缘", "noise": "无", "compression": "无" }, "image_style": { "subject": { "character_type": "风格化3D卡通女性", "pose": "微微后仰靠在背景上", "expression": "俏皮、嘴唇轻撅、眼睛斜视", "hair": { "color": "棕色", "style": "短发、凌乱", "accessories": "红色太阳镜架在头顶" } }, "clothing": { "dress": "贴身蓝色罗纹吊带裙", "footwear": "红色高跟凉鞋配蝴蝶结" }, "color_palette": [ "大胆红色", "深蓝" ], "background": { "color": "纯红色", "texture": "光滑哑光表面" }, "lighting": { "direction": "一侧柔和定向光", "shadow": "在红色背景上投下清晰影子" }, "composition": { "framing": "全身", "pose_emphasis": "弯曲身姿、交叉双腿" } } } [English] { "global_settings": { "resolution": "8K", "quality": "ultra-high definition", "aspect_ratio": "2:3", "render_style": "AI-edited, high-detail 3D render", "lighting_quality": "soft studio lighting with realistic shadows", "sharpness": "extreme clarity, crisp edges", "noise": "none", "compression": "none" }, "image_style": { "subject": { "character_type": "stylized 3D cartoon female", "pose": "leaning slightly backward against background", "expression": "playful, lips slightly pursed, eyes looking sideways", "hair": { "color": "brown", "style": "short, tousled", "accessories": "red sunglasses resting on head" } }, "clothing": { "dress": "form-fitting blue ribbed dress with thin straps", "footwear": "red high-heel sandals with bow detail" }, "color_palette": [ "bold red", "deep blue" ], "background": { "color": "solid red", "texture": "smooth matte surface" }, "lighting": { "direction": "soft directional light from one side", "shadow": "defined shadow cast on red background" }, "composition": { "framing": "full body", "pose_emphasis": "curved posture, crossed legs" } } }
+A rapid aerial tracking shot from the drone's perspective captures a surreal dream sequence of an ancient Chinese beauty dressed in an exquisite Hanfu, flying at high speed in a prone position. She effortlessly glides through the clouds, her body fully extended with arms outstretched to the sides, legs slightly parted, and her head forward, capturing the sensation of smooth horizontal flight. Her Hanfu billows in the wind as the camera closely tracks from a slightly higher angle, moving from the left rear to the right rear, maintaining a continuous view of the prone position as the character swiftly traverses the scene. The environment is dynamic and rapidly changing, with clouds below and white clouds streaking by in the background, a large moon hanging high in the distance, and a sparkling night sky surrounding, with motion blur and light trails enhancing the sense of speed and fluidity. Rapid movement.
 ```
 
-By [@meng\_dagg695](https://x.com/meng_dagg695/status/2012437899955097836)
+[Source](https://prompthero.com/prompt/0d3dd87d153-flux-flux-11-pro-ultra-a-rapid-aerial-tracking-shot-from-the-drones-perspective-captures-a-surreal-dream-sequence-of-an-ancient-chinese-beauty-dressed)
 
 ---
 
-**1** · [2](creative-art-2.md) · [3](creative-art-3.md) · [4](creative-art-4.md) · [5](creative-art-5.md) · [6](creative-art-6.md) · [7](creative-art-7.md) · [8](creative-art-8.md) · [9](creative-art-9.md) · [10](creative-art-10.md) · [11](creative-art-11.md) · [12](creative-art-12.md)
+<a id="prompthero-0e7d898220e"></a>
+
+## Very realistic and stunning Image of cute and ador\.\.\.
+
+<a href="https://cdn.prompthero.com/9fsa5yglkn7wvpn1ewncqqulyr1n-flux-flux-11-pro-ultra-very-realistic-and-stunning-image-of-cute-and-adorable-samurai-girl-big-eyes-battlefield-wearing-magic-fighting-boots-warm-color.jpg"><img src="https://cdn.prompthero.com/9fsa5yglkn7wvpn1ewncqqulyr1n-flux-flux-11-pro-ultra-very-realistic-and-stunning-image-of-cute-and-adorable-samurai-girl-big-eyes-battlefield-wearing-magic-fighting-boots-warm-color.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Very realistic and stunning Image of cute and adorable Samurai Girl. big eyes, Battlefield, wearing magic fighting boots. Warm color gradient, bright color gradient, shallow depth of field, film noir, wide lens shot from below, moody, grainy, noisy, concept art, by Alberto Seveso, Cyril Rolando, Dan Mumford, Meaningful Visual Art, Detailed Painting, Digital Illustration, Unreal Engine 5, 32k maximalist, highly detailed fantasy art, 3d digital art, sharp focus, masterpiece, fine art,
+```
+
+[Source](https://prompthero.com/prompt/0e7d898220e-flux-flux-11-pro-ultra-very-realistic-and-stunning-image-of-cute-and-adorable-samurai-girl-big-eyes-battlefield-wearing-magic-fighting-boots-warm-color)
+
+---
+
+**1** · [2](creative-art-2.md) · [3](creative-art-3.md) · [4](creative-art-4.md) · [5](creative-art-5.md) · [6](creative-art-6.md) · [7](creative-art-7.md) · [8](creative-art-8.md) · [9](creative-art-9.md) · [10](creative-art-10.md) · [11](creative-art-11.md)
 
 [← Home](../README.md)

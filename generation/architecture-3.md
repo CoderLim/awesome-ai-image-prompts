@@ -6,38 +6,6 @@
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
-<a id="prompthero-f0df67413c5"></a>
-
-## architectural photography, striking architectural \.\.\.
-
-<a href="https://cdn.prompthero.com/fefv5d13nroia49d3uanwp66e1bg-midjourney-6-architectural-photography-striking-architectural-space-interplay-of-geometry-and-light-creates-a-visual-symphony-warm-toned-transparent-panels-cascade-intersecting.png"><img src="https://cdn.prompthero.com/fefv5d13nroia49d3uanwp66e1bg-midjourney-6-architectural-photography-striking-architectural-space-interplay-of-geometry-and-light-creates-a-visual-symphony-warm-toned-transparent-panels-cascade-intersecting.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-architectural photography, striking architectural space interplay of geometry and light creates a visual symphony, warm-toned transparent panels cascade, intersecting with robust wooden steps that double as seating, lending a sense of modernity infused with warmth, the space feels open yet intimate, industrial with exposed ceilings and a blend of raw and polished surfaces that converse in harmony, used camera is Sony α7R IV, paired with a Sony FE 24-70mm f/2.8 GM lens, set to an aperture of f/8 for optimal depth of field and sharpness, shutter speed of 1/125 to freeze the ambient light play, keeping ISO at 100 for the finest image quality, RTX 4090 shader, unreal engine 5, realistic lights, hyper detail, high contrast and highlights, ultra realistic, 16K UHD --ar 9:16 --style raw --stylize 750
-```
-
-By [@Grayve](https://prompthero.com/prompt/f0df67413c5-midjourney-6-architectural-photography-striking-architectural-space-interplay-of-geometry-and-light-creates-a-visual-symphony-warm-toned-transparent-panels-cascade-intersecting)
-
----
-
-<a id="prompthero-f1e0328b52d"></a>
-
-## very atractive Bulgarian queen, super exposing que\.\.\.
-
-<a href="https://cdn.prompthero.com/eobdawh3mtsjoxnkwg0dswnknawh-imagen-imagen-4-very-atractive-bulgarian-queen-super-exposing-queen-clothes-young-natural-necklace-high-heels-hyper-realistic-8k-skin-imperfections-skin-texture.jpg"><img src="https://cdn.prompthero.com/eobdawh3mtsjoxnkwg0dswnknawh-imagen-imagen-4-very-atractive-bulgarian-queen-super-exposing-queen-clothes-young-natural-necklace-high-heels-hyper-realistic-8k-skin-imperfections-skin-texture.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-very atractive Bulgarian queen, super exposing queen clothes, young, natural, necklace, high heels, hyper realistic, 8k, skin imperfections, skin texture, flirty eyes, in a greek palace, UHD, ULTRA DETAILS . Hyper-realistic.
-```
-
-[Source](https://prompthero.com/prompt/f1e0328b52d-imagen-imagen-4-very-atractive-bulgarian-queen-super-exposing-queen-clothes-young-natural-necklace-high-heels-hyper-realistic-8k-skin-imperfections-skin-texture)
-
----
-
 <a id="prompthero-f4a46601b05"></a>
 
 ## Medieval serf cottages, timberframed, strawthatche\.\.\.

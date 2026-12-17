@@ -1,298 +1,10 @@
 # creative art
 
-[← Home](../README.md) · Page 4 / 12
+[← Home](../README.md) · Page 4 / 11
 
-[1](creative-art.md) · [2](creative-art-2.md) · [3](creative-art-3.md) · **4** · [5](creative-art-5.md) · [6](creative-art-6.md) · [7](creative-art-7.md) · [8](creative-art-8.md) · [9](creative-art-9.md) · [10](creative-art-10.md) · [11](creative-art-11.md) · [12](creative-art-12.md)
+[1](creative-art.md) · [2](creative-art-2.md) · [3](creative-art-3.md) · **4** · [5](creative-art-5.md) · [6](creative-art-6.md) · [7](creative-art-7.md) · [8](creative-art-8.md) · [9](creative-art-9.md) · [10](creative-art-10.md) · [11](creative-art-11.md)
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
-
-<a id="prompthero-5aacd7954b7"></a>
-
-## A hyper-realistic close-up photograph of a profess\.\.\.
-
-<a href="https://cdn.prompthero.com/unxpehqy6trwmt0hizjhy43x40-flux2-a-hyper-realistic-close-up-photograph-of-a-professional-motorcycle-racer-in-profile-head-bowed-slightly-downward-in-a-moment.jpeg"><img src="https://cdn.prompthero.com/unxpehqy6trwmt0hizjhy43x40-flux2-a-hyper-realistic-close-up-photograph-of-a-professional-motorcycle-racer-in-profile-head-bowed-slightly-downward-in-a-moment.jpeg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-A hyper-realistic close-up photograph of a professional motorcycle racer in profile, head bowed slightly downward in a moment of focus. The rider is wearing a glossy, brightly colored racing helmet featuring a complex geometric design in vibrant yellow, electric blue, orange, and neon lime green. Visible branding includes the 'AGV' logo and a green Monster Energy claw print on the side of the helmet. The rider wears a dark navy blue leather racing suit with white sponsor patches and textured fabric details. The background is a deep, solid black, creating a high-contrast studio effect that highlights the sheen of the helmet and the texture of the leather. Shot on a telephoto lens, sharp focus, 8k resolution
-```
-
-[Source](https://prompthero.com/prompt/5aacd7954b7-flux2-a-hyper-realistic-close-up-photograph-of-a-professional-motorcycle-racer-in-profile-head-bowed-slightly-downward-in-a-moment)
-
----
-
-<a id="prompthero-5db81489467"></a>
-
-## hyper detailed masterpiece photography of a clown \.\.\.
-
-<a href="https://cdn.prompthero.com/l41zmfmuyswn7pjwhwum28m0fv41-midjourney-52-hyper-detailed-masterpiece-photography-of-a-clown-with-a-hellishly-evil-soul-insane-stunning-dramatic-futuristic-creative-absurd-cinematic-shot.png"><img src="https://cdn.prompthero.com/l41zmfmuyswn7pjwhwum28m0fv41-midjourney-52-hyper-detailed-masterpiece-photography-of-a-clown-with-a-hellishly-evil-soul-insane-stunning-dramatic-futuristic-creative-absurd-cinematic-shot.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-hyper detailed masterpiece photography of a clown with a hellishly evil soul, (insane, stunning, dramatic, futuristic, creative, absurd, cinematic shot, concept art character design, cinematic lightning, epic fantasy, hyper realistic, extreme details, detail 8k)
-```
-
-[Source](https://prompthero.com/prompt/5db81489467-midjourney-52-hyper-detailed-masterpiece-photography-of-a-clown-with-a-hellishly-evil-soul-insane-stunning-dramatic-futuristic-creative-absurd-cinematic-shot)
-
----
-
-<a id="prompthero-5defe5deb79"></a>
-
-## futuristic character blending advanced technology \.\.\.
-
-<a href="https://cdn.prompthero.com/jalclgdzf9rsapk2bdzow1zfe56a-midjourney-7-futuristic-character-blending-advanced-technology-with-traditional-rugged-clothing-the-black-background-emphasizes-the-character-giving-it-a-dramatic-and.png"><img src="https://cdn.prompthero.com/jalclgdzf9rsapk2bdzow1zfe56a-midjourney-7-futuristic-character-blending-advanced-technology-with-traditional-rugged-clothing-the-black-background-emphasizes-the-character-giving-it-a-dramatic-and.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-futuristic character blending advanced technology with traditional, rugged clothing. The black background emphasizes the character, giving it a dramatic and striking appearance. Visual Details:  Clothing: Yellow Hoodie: The character is wearing a vibrant yellow hoodie with a rugged texture. The fabric appears durable, with functional details such as zippers and straps, adding a sense of practicality to the design. Torn Pants: The pants are made of coarse, worn-out fabric with intentional tears, suggesting the character operates in a harsh or post-apocalyptic environment. The earthy tones of the pants complement the overall rugged aesthetic. Fabric Belt: A rough, hand-tied fabric belt adds a traditional and handcrafted touch to the outfit, reinforcing the character's resourcefulness.  Mechanical Arm: The left arm is enhanced with advanced technology, featuring intricate details like wires, metallic joints, and panels. This suggests the arm is either a prosthetic or augmented for enhanced functionality. Knee and Footwear: The knee is protected by a metallic brace connected to similar technological elements as the arm. The footwear is a modern, high-top sneaker in yellow, inspired by contemporary athletic shoe designs, adding a sleek and stylish contrast to the rugged outfit
-```
-
-[Source](https://prompthero.com/prompt/5defe5deb79-midjourney-7-futuristic-character-blending-advanced-technology-with-traditional-rugged-clothing-the-black-background-emphasizes-the-character-giving-it-a-dramatic-and)
-
----
-
-<a id="prompthero-5eee619ffdf"></a>
-
-## A playful, surreal 3D illustration of a pink popsi\.\.\.
-
-<a href="https://cdn.prompthero.com/9wp5iod0cfmunyg1iunq5xneqpld-sora-v1-a-playful-surreal-3d-illustration-of-a-pink-popsicle-melting-into-a-glossy-puddle-on-a-pastel-blue-background-with.png"><img src="https://cdn.prompthero.com/9wp5iod0cfmunyg1iunq5xneqpld-sora-v1-a-playful-surreal-3d-illustration-of-a-pink-popsicle-melting-into-a-glossy-puddle-on-a-pastel-blue-background-with.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-A playful, surreal 3D illustration of a pink popsicle melting into a glossy puddle on a pastel blue background with clouds. The popsicle stick remains upright while a tiny inflatable flamingo pool float sits on the melted liquid, adding a whimsical summer vibe. The colors are vibrant and clean, with a soft, smooth aesthetic and minimalistic composition.
-```
-
-By [@chorlo](https://prompthero.com/prompt/5eee619ffdf-sora-v1-a-playful-surreal-3d-illustration-of-a-pink-popsicle-melting-into-a-glossy-puddle-on-a-pastel-blue-background-with)
-
----
-
-<a id="prompthero-5f524bea51b"></a>
-
-## front view of an old 1980 nyc subway car with colo\.\.\.
-
-<a href="https://cdn.prompthero.com/u7txok5ddhdofk82iic9j9c2gwd7-flux-flux-11-pro-ultra-front-view-of-an-old-1980-nyc-subway-car-with-color-highlights-on-it-moving-forward-behind-the-train-in.jpg"><img src="https://cdn.prompthero.com/u7txok5ddhdofk82iic9j9c2gwd7-flux-flux-11-pro-ultra-front-view-of-an-old-1980-nyc-subway-car-with-color-highlights-on-it-moving-forward-behind-the-train-in.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-front view of an old 1980 nyc subway car with color highlights on it moving forward, behind the train in the background you can see the rundown decaying tenement buildings skyline, even though the background is rundown overall there should be bright colors, cinematic, hyper realism, high detail, dynamic, 3d illustration
-```
-
-[Source](https://prompthero.com/prompt/5f524bea51b-flux-flux-11-pro-ultra-front-view-of-an-old-1980-nyc-subway-car-with-color-highlights-on-it-moving-forward-behind-the-train-in)
-
----
-
-<a id="prompthero-6ad258dbbc7"></a>
-
-## An intricate and surreal illustration of the head \.\.\.
-
-<a href="https://cdn.prompthero.com/b4p9n90ewfp5rib9yh9uqnsgmp2w-midjourney-61-an-intricate-and-surreal-illustration-of-the-head-of-an-angel-with-wings-made-from-paper-collage-in-monochrome-shades.png"><img src="https://cdn.prompthero.com/b4p9n90ewfp5rib9yh9uqnsgmp2w-midjourney-61-an-intricate-and-surreal-illustration-of-the-head-of-an-angel-with-wings-made-from-paper-collage-in-monochrome-shades.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-An intricate and surreal illustration of the head of an angel, with wings made from paper collage in monochrome shades of grey. The background is a textured surface that adds depth to the composition. The artwork has soft edges and subtle lighting effects for depth. by abstract drawing, digital art technique. --ar 1:2 --style raw --v 7
-```
-
-[Source](https://prompthero.com/prompt/6ad258dbbc7-midjourney-61-an-intricate-and-surreal-illustration-of-the-head-of-an-angel-with-wings-made-from-paper-collage-in-monochrome-shades)
-
----
-
-<a id="prompthero-6bd27262803"></a>
-
-## A crystal skull surrounded by roses\. Dark Fantasy \.\.\.
-
-<a href="https://cdn.prompthero.com/o87c2shz1nodq5uk28u6pzpe08up-dreamshaper-5-inpainting-fey-comfyui-dreamshaperxl-a-crystal-skull-surrounded-by-roses-dark-fantasy-ethereal-and-magical-an-epic-shot-with-cinematic-lighting-wallpaper-extreme-detail.png"><img src="https://cdn.prompthero.com/o87c2shz1nodq5uk28u6pzpe08up-dreamshaper-5-inpainting-fey-comfyui-dreamshaperxl-a-crystal-skull-surrounded-by-roses-dark-fantasy-ethereal-and-magical-an-epic-shot-with-cinematic-lighting-wallpaper-extreme-detail.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-A crystal skull surrounded by roses. Dark Fantasy ethereal and magical, an epic shot with cinematic lighting, Wallpaper , extreme detail, very ornate, A crystal skull surrounded by roses. Dark Fantasy ethereal and magical, an epic shot with cinematic lighting, Wallpaper , extreme detail, very ornate, style of Brian Froud, ~*~enhance~*~,~*~Fantasy Art~*~, UHD, HDR, 8k,
-```
-
-By [@ScArecrow23](https://prompthero.com/prompt/6bd27262803-dreamshaper-5-inpainting-fey-comfyui-dreamshaperxl-a-crystal-skull-surrounded-by-roses-dark-fantasy-ethereal-and-magical-an-epic-shot-with-cinematic-lighting-wallpaper-extreme-detail)
-
----
-
-<a id="prompthero-6c08a9397b1"></a>
-
-## a lion walking in the savana, side view, Dark fant\.\.\.
-
-<a href="https://cdn.prompthero.com/c0nne6zuzqe9rk8cssmgx7va7z-a-lion-walking-in-the-savana-side-view-dark-fantasy-highly-detailed-anatomy-hyper-realistic-muscles-strong-chiaroscuro-lighting-top.jpeg"><img src="https://cdn.prompthero.com/c0nne6zuzqe9rk8cssmgx7va7z-a-lion-walking-in-the-savana-side-view-dark-fantasy-highly-detailed-anatomy-hyper-realistic-muscles-strong-chiaroscuro-lighting-top.jpeg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-a lion walking in the savana, side view, Dark fantasy, highly detailed anatomy, hyper-realistic muscles, strong chiaroscuro lighting, top-down light, deep shadows, sculptural form, cinematic contrast, black and white illustration, grayscale palette, painterly digital art, textured brushwork, realistic skin and metal rendering, misty background, atmospheric fog, floating particles (snow or dust), soft depth of field, epic and moody ambiance, centered composition, symmetrical framing, heroic scale, concept art, ultra-detailed, 4k, sharp focus. format9:16
-```
-
-[Source](https://prompthero.com/prompt/6c08a9397b1-a-lion-walking-in-the-savana-side-view-dark-fantasy-highly-detailed-anatomy-hyper-realistic-muscles-strong-chiaroscuro-lighting-top)
-
----
-
-<a id="prompthero-06d24cf5f09"></a>
-
-## Enchanted forest
-
-<a href="https://cdn.prompthero.com/k27u1b7ga1l5h4d3ri3qtgor8323-midjourney-52-enchanted-forest.png"><img src="https://cdn.prompthero.com/k27u1b7ga1l5h4d3ri3qtgor8323-midjourney-52-enchanted-forest.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-Oscar winning detailed photography, cinematic scene, Enchanted forest, with elves, with a giant fantastical flowers, creative, absurd, cinematic shot, concept art, --ar 14:9 --s 750 --chaos 100
-```
-
-[Source](https://prompthero.com/prompt/06d24cf5f09-midjourney-52-enchanted-forest)
-
----
-
-<a id="prompthero-6fd7bb4a9cd"></a>
-
-## Spiderwoman
-
-<a href="https://cdn.prompthero.com/tfx3r5z80gkfv4wntzjqtibba1u2-midjourney-6-spiderwoman.png"><img src="https://cdn.prompthero.com/tfx3r5z80gkfv4wntzjqtibba1u2-midjourney-6-spiderwoman.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-Spiderwoman with Power to change reality, neon lights on costume, neon glowing, ultra realistic, 8k, hyper realistic, perfect rendered, perfect composition, 8k, extremely detailed, sharp focus, intimidating lighting, beautiful picture, Ultra Realistic, 4k, Highly Detail, Cinematic Lighting, Extreme Detail, Digital Art, 4k, Ultra Hd
-```
-
-[Source](https://prompthero.com/prompt/6fd7bb4a9cd-midjourney-6-spiderwoman)
-
----
-
-<a id="prompthero-6fd97df811d"></a>
-
-## photography, sleek and minimalist elevator lobby i\.\.\.
-
-<a href="https://cdn.prompthero.com/68372y4j80cc9yxt3ph9lsp2ric9-midjourney-6-more-info-wwwgraytheorystudiocom-admingraytheorystudiocom-wwwpromptbasecomprofilespacemakergrayve-wwwinstagramcomspacemakergrayve-photography-sleek-and-minimalist-elevator-lobby-in-a-corporate-building-front-view-eye-level-shot-canon-eos-5d-mark-iv.png"><img src="https://cdn.prompthero.com/68372y4j80cc9yxt3ph9lsp2ric9-midjourney-6-more-info-wwwgraytheorystudiocom-admingraytheorystudiocom-wwwpromptbasecomprofilespacemakergrayve-wwwinstagramcomspacemakergrayve-photography-sleek-and-minimalist-elevator-lobby-in-a-corporate-building-front-view-eye-level-shot-canon-eos-5d-mark-iv.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-photography, sleek and minimalist elevator lobby in a corporate building, front view, eye level shot, Canon EOS 5D Mark IV, EF 24mm f/1.4L II USM lens, f/2.8, vertical media art installation as the centerpiece, the art should exude a fluid, metallic sheen with shades of blue that ripple across its surface, providing a vibrant contrast to the understated elegance of the surroundings, lobby is defined by clean lines with a modern control gate system for secure access, materials used throughout are premium and carefully chosen for their texture and reflective qualities, enhancing the luxurious feel of the space, showcasing the height and grandeur of the lobby, with a focus on the harmony between technology and art, ultra resolution detail to emphasize the material finishes and the ambient lighting of the setting, realism light --ar 9:16 --style raw --stylize 700 --chaos 1 --v 6
-```
-
-By [@Grayve](https://prompthero.com/prompt/6fd97df811d-midjourney-6-more-info-wwwgraytheorystudiocom-admingraytheorystudiocom-wwwpromptbasecomprofilespacemakergrayve-wwwinstagramcomspacemakergrayve-photography-sleek-and-minimalist-elevator-lobby-in-a-corporate-building-front-view-eye-level-shot-canon-eos-5d-mark-iv)
-
----
-
-<a id="prompthero-7a8d18dc8ac"></a>
-
-## A whimsical and surreal illustration featuring a D\.\.\.
-
-<a href="https://cdn.prompthero.com/ad7a60s8yccp4ukufxgkacppno1d-flux-schnell-a-whimsical-and-surreal-illustration-featuring-a-dr-seuss-inspired-safari-queen-adorned-in-an-eclectic-array-of-animal-prints.png"><img src="https://cdn.prompthero.com/ad7a60s8yccp4ukufxgkacppno1d-flux-schnell-a-whimsical-and-surreal-illustration-featuring-a-dr-seuss-inspired-safari-queen-adorned-in-an-eclectic-array-of-animal-prints.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-A whimsical and surreal illustration featuring a Dr. Seuss-inspired Safari Queen, adorned in an eclectic array of animal prints and wild patterns. Her vibrant, swirling hair is a kaleidoscope of colors, and she exudes confidence with a fierce, yet playful expression. The background is an enchanting jungle, teeming with life, where talking animals, oversized plants, and floating islands create a mesmerizing scene. This 3D render combines elements of anime, fashion, and dark fantasy, with an emphasis on dynamic composition, vibrant colors, and conceptual art. The artist's signature, "Chandara," is delicately placed on the right, adding a touch of personal flair to this captivating masterpiece., 3d render, photo, conceptual art, product, fashion, architecture, illustration
-```
-
-[Source](https://prompthero.com/prompt/7a8d18dc8ac-flux-schnell-a-whimsical-and-surreal-illustration-featuring-a-dr-seuss-inspired-safari-queen-adorned-in-an-eclectic-array-of-animal-prints)
-
----
-
-<a id="prompthero-07ae9c76f5c"></a>
-
-## A surreal, abstract artwork featuring three figure\.\.\.
-
-<a href="https://cdn.prompthero.com/x30aad0z3py9e9iexewtzgo6ilr7-flux-flux-11-pro-ultra-a-surreal-abstract-artwork-featuring-three-figures-the-central-figure-is-seated-in-a-dark-suit-with-an-eerie-faceless.jpg"><img src="https://cdn.prompthero.com/x30aad0z3py9e9iexewtzgo6ilr7-flux-flux-11-pro-ultra-a-surreal-abstract-artwork-featuring-three-figures-the-central-figure-is-seated-in-a-dark-suit-with-an-eerie-faceless.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-A surreal, abstract artwork featuring three figures. The central figure is seated in a dark suit, with an eerie, faceless head and shadowy features. The figure on the left is a distorted humanoid with intricate textures and layers blending with the background. The figure on the right is hunched, wearing dark clothing, with elements of chaos and fragmentation in their form. The background transitions between vibrant blue, red, green, and pink, with digital glitches and abstract strokes blending seamlessly. The overall style is expressive, emotional, and visually fragmented with heavy textures and bold colors.
-```
-
-[Source](https://prompthero.com/prompt/07ae9c76f5c-flux-flux-11-pro-ultra-a-surreal-abstract-artwork-featuring-three-figures-the-central-figure-is-seated-in-a-dark-suit-with-an-eerie-faceless)
-
----
-
-<a id="prompthero-7c6c4e727b6"></a>
-
-## surrealism, central composition, man, gaze, upper-\.\.\.
-
-<a href="https://cdn.prompthero.com/r1qlf3qsj7pduiyuitdrw9ona0-midjourney-shatter-surrealism-central-composition-man-gaze-upper-body-transparent-skin-revealing-man-skull-glowing-with-a-neon-green-bio-luminescent-effect.png"><img src="https://cdn.prompthero.com/r1qlf3qsj7pduiyuitdrw9ona0-midjourney-shatter-surrealism-central-composition-man-gaze-upper-body-transparent-skin-revealing-man-skull-glowing-with-a-neon-green-bio-luminescent-effect.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-surrealism, central composition, man, gaze, upper-body, transparent skin revealing man skull, glowing with a neon green bio-luminescent effect, minimalist style, sharp details of his bones, background is surreal and sci-fi moody with deep fog, lighting is soft with a cool green tone, illuminating the skeletal structure, translucent textures, cinematic lighting, x-ray vision style --ar 9:16 --raw
-```
-
-By [@Grayve](https://prompthero.com/prompt/7c6c4e727b6-midjourney-shatter-surrealism-central-composition-man-gaze-upper-body-transparent-skin-revealing-man-skull-glowing-with-a-neon-green-bio-luminescent-effect)
-
----
-
-<a id="prompthero-8a6acd3f4fd"></a>
-
-## Pastel colors, abstract styles, ethereal photo of \.\.\.
-
-<a href="https://cdn.prompthero.com/44oq4qg114ni4oqgfr5et922zhst-stable-diffusion-xl-base-09-pastel-colors-abstract-styles-ethereal-photo-of-mystical-figures-draped-in-twinkling-lights-in-a-dreamy-swirl-of-colorful-smog.png"><img src="https://cdn.prompthero.com/44oq4qg114ni4oqgfr5et922zhst-stable-diffusion-xl-base-09-pastel-colors-abstract-styles-ethereal-photo-of-mystical-figures-draped-in-twinkling-lights-in-a-dreamy-swirl-of-colorful-smog.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-Pastel colors, abstract styles, ethereal photo of mystical figures draped in twinkling lights in a dreamy swirl of colorful smog, crystals adorning the head. Stillness and elusive beauty, surrealism, color and form, emotional expression, imagination, (ghostly effect:1.4), Official art, masterpiece, perfect anatomy, 32k UHD resolution, best quality, highres, realistic photo, professional photography,cinematic angle, cinematic lights,whole body from far away, cowboy shot, looking at viewer,  <lora:DetailedEyes_V3:1>
-```
-
-[Source](https://prompthero.com/prompt/8a6acd3f4fd-stable-diffusion-xl-base-09-pastel-colors-abstract-styles-ethereal-photo-of-mystical-figures-draped-in-twinkling-lights-in-a-dreamy-swirl-of-colorful-smog)
-
----
-
-<a id="prompthero-8bb5bc46995"></a>
-
-## very beautiful portrait of an extremely cute and a\.\.\.
-
-<a href="https://cdn.prompthero.com/0e617nac3212ybhkayx9pd6262ib-dreamshaper-7-very-beautiful-portrait-of-an-extremely-cute-and-adorable-golden-hamster-who-is-waving-goodbye-while-writing-a-blog-post.png"><img src="https://cdn.prompthero.com/0e617nac3212ybhkayx9pd6262ib-dreamshaper-7-very-beautiful-portrait-of-an-extremely-cute-and-adorable-golden-hamster-who-is-waving-goodbye-while-writing-a-blog-post.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-very beautiful portrait of an extremely cute and adorable golden hamster who is waving goodbye while writing a blog post, smooth, perfect face, fantasy, character design by mark ryden and pixar and hayao miyazaki, sharp focus, concept art, harvest fall vibrancy, intricate detail, cinematic lighting, hyperrealistic, 3 5 mm, diorama macro photography, 8 k, 4 k
-```
-
-[Source](https://prompthero.com/prompt/8bb5bc46995-dreamshaper-7-very-beautiful-portrait-of-an-extremely-cute-and-adorable-golden-hamster-who-is-waving-goodbye-while-writing-a-blog-post)
-
----
-
-<a id="prompthero-8c2266bbe7b"></a>
-
-## A sleek, white humanoid robot with glowing blue ey\.\.\.
-
-<a href="https://cdn.prompthero.com/d0jkd653b2tcdypqr8ejeambq4fa-midjourney-6-a-sleek-white-humanoid-robot-with-glowing-blue-eyes-and-no-mouth-standing-in-front-of-an-illuminated-window-overlooking.png"><img src="https://cdn.prompthero.com/d0jkd653b2tcdypqr8ejeambq4fa-midjourney-6-a-sleek-white-humanoid-robot-with-glowing-blue-eyes-and-no-mouth-standing-in-front-of-an-illuminated-window-overlooking.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-A sleek, white humanoid robot with glowing blue eyes and no mouth, standing in front of an illuminated window overlooking the city at night, dark background with lights from buildings reflecting on raindrops on the glass, cinematic style, the scene has soft lighting that casts gentle shadows across its face, robot is looking out into the distance, adding to the feeling of it being lost or longing for something outside itself --ar 63:128 --stylize 750 --v 6
-```
-
-By [@NorthmoorAI](https://prompthero.com/prompt/8c2266bbe7b-midjourney-6-a-sleek-white-humanoid-robot-with-glowing-blue-eyes-and-no-mouth-standing-in-front-of-an-illuminated-window-overlooking)
-
----
-
-<a id="prompthero-8c2986c5924"></a>
-
-## surreal semi realistic landscape photograph, cool \.\.\.
-
-<a href="https://cdn.prompthero.com/p2pen1oqlgokreo9i5jls2dl8i61-flux-flux-11-pro-ultra-surreal-semi-realistic-landscape-photograph-cool-blue-light-to-dark-gradients-muted-soft-tones-dark-blue-light-blue-midnight-blue.jpg"><img src="https://cdn.prompthero.com/p2pen1oqlgokreo9i5jls2dl8i61-flux-flux-11-pro-ultra-surreal-semi-realistic-landscape-photograph-cool-blue-light-to-dark-gradients-muted-soft-tones-dark-blue-light-blue-midnight-blue.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-surreal semi realistic landscape photograph, cool blue light to dark gradients, muted soft tones, dark blue light blue midnight blue gradient tones just after the sun sets, blue hour twilight, featuring a surreal and ethereal double exposure style. It depicts the profile of a female figure with a serene expression, her skin appearing smooth and luminous.  a large, wispy trailing wave of faint translucent wispy shapes that resembles mares tail cirrus clouds, star filled  filled night sky integrated into the design. The color palette is a blend of blues, light and dark contrasting shades and shadows, and faint wispy diffused muted hues, creating a dark emotionally charged atmosphere. The background is a dark gradient, enhancing the powerful tumultuous quality of the scene. The overall composition is balanced but powerful, with intricate details and a sense of elemental power, cool luminous glow., adding a serene tone to the image. The overall composition is rich in color and detail, creating a soothing and meditative atmosphere.
-```
-
-[Source](https://prompthero.com/prompt/8c2986c5924-flux-flux-11-pro-ultra-surreal-semi-realistic-landscape-photograph-cool-blue-light-to-dark-gradients-muted-soft-tones-dark-blue-light-blue-midnight-blue)
-
----
 
 <a id="prompthero-08ca4a33055"></a>
 
@@ -326,6 +38,294 @@ cinematic and photorealistic image of an epic fantasy battle scene in a vibrant,
 
 ---
 
-[1](creative-art.md) · [2](creative-art-2.md) · [3](creative-art-3.md) · **4** · [5](creative-art-5.md) · [6](creative-art-6.md) · [7](creative-art-7.md) · [8](creative-art-8.md) · [9](creative-art-9.md) · [10](creative-art-10.md) · [11](creative-art-11.md) · [12](creative-art-12.md)
+<a id="prompthero-08dce1b8d2d"></a>
+
+## &quot;An enchanting illustration featuring a young girl\.\.\.
+
+<a href="https://cdn.prompthero.com/7l9vo7vtlqg4mhebl024kwn9a05x-flux-flux-11-pro-an-enchanting-illustration-featuring-a-young-girl-with-delicate-features-and-large-green-eyes-wearing-a-textured-orange-patterned-headscarf.jpg"><img src="https://cdn.prompthero.com/7l9vo7vtlqg4mhebl024kwn9a05x-flux-flux-11-pro-an-enchanting-illustration-featuring-a-young-girl-with-delicate-features-and-large-green-eyes-wearing-a-textured-orange-patterned-headscarf.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+"An enchanting illustration featuring a young girl with delicate features and large green eyes, wearing a textured, orange-patterned headscarf and a matching cloak with cracks resembling aged paint. She rests her chin on her hand in a contemplative pose, gazing thoughtfully at a small, vibrant yellow bird perched on a wooden railing. The background consists of a muted, artistic blue-toned textured wall with abstract, faded shapes resembling an ancient mural. The scene exudes a blend of whimsy, nostalgia, and fantasy, with fine details and a soft painterly quality. The word 'MORGANA written at the top right corner, possibly indicating the source or creator of the artwork.
+```
+
+[Source](https://prompthero.com/prompt/08dce1b8d2d-flux-flux-11-pro-an-enchanting-illustration-featuring-a-young-girl-with-delicate-features-and-large-green-eyes-wearing-a-textured-orange-patterned-headscarf)
+
+---
+
+<a id="prompthero-8f3f7e2afc4"></a>
+
+## vw bus, canvas art, abstract art printing, in the \.\.\.
+
+<a href="https://cdn.prompthero.com/y5hpomgukhlvdr0c9vkanht9to0x-midjourney-6-vw-bus-canvas-art-abstract-art-printing-in-the-style-of-brian-mashburn-light-red-and-light-brown-theo-prins.png"><img src="https://cdn.prompthero.com/y5hpomgukhlvdr0c9vkanht9to0x-midjourney-6-vw-bus-canvas-art-abstract-art-printing-in-the-style-of-brian-mashburn-light-red-and-light-brown-theo-prins.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+vw bus, canvas art, abstract art printing, in the style of brian mashburn, light red and light brown, theo prins, charming character illustrations, pierre pellegrini, vintage cut-and-paste, rusty debris --ar 73:92 --stylize 750 --v 6
+```
+
+By [@NorthmoorAI](https://prompthero.com/prompt/8f3f7e2afc4-midjourney-6-vw-bus-canvas-art-abstract-art-printing-in-the-style-of-brian-mashburn-light-red-and-light-brown-theo-prins)
+
+---
+
+<a id="prompthero-8f49b476a71"></a>
+
+## \(A shimmering cosmic Tree of Life, its golden bran\.\.\.
+
+<a href="https://cdn.prompthero.com/tvcn73cmskqd6o032wdod9977dqk-stable-diffusion-xl-base-09-a-shimmering-cosmic-tree-of-life-its-golden-branches-reaching-towards-the-heavens-enclosed-within-a-translucent-crystal-sphere-this.jpeg"><img src="https://cdn.prompthero.com/tvcn73cmskqd6o032wdod9977dqk-stable-diffusion-xl-base-09-a-shimmering-cosmic-tree-of-life-its-golden-branches-reaching-towards-the-heavens-enclosed-within-a-translucent-crystal-sphere-this.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+(A shimmering cosmic Tree of Life, its golden branches reaching towards the heavens, enclosed within a translucent crystal sphere. This bewitching image is a digital artwork that portrays the ethereal beauty of a sacred tree, signifying life and growth. The intricate details of the tree's branches and leaves shimmer with a beautiful light, symbolizing hope and renewal. The overall composition is a masterful blend of light and shadow, creating a mesmerizing and otherworldly atmosphere that captivates the viewer's imagination), Detailed Textures, high quality, high resolution, high Accuracy, realism, color correction, Proper lighting settings, harmonious composition, Behance works
+```
+
+[Source](https://prompthero.com/prompt/8f49b476a71-stable-diffusion-xl-base-09-a-shimmering-cosmic-tree-of-life-its-golden-branches-reaching-towards-the-heavens-enclosed-within-a-translucent-crystal-sphere-this)
+
+---
+
+<a id="prompthero-9a43dcb296b"></a>
+
+## a full body bio limerent woman looking at viewer, \.\.\.
+
+<a href="https://cdn.prompthero.com/gqzk20pf7sjlbon2o7aqo3wtaizv-flux-flux-11-pro-a-full-body-bio-limerent-woman-looking-at-viewer-futuristic-retro-vaporwavewonder-women-futuristic-masterpiece-realistic-perfect-anatomy-full-body.jpg"><img src="https://cdn.prompthero.com/gqzk20pf7sjlbon2o7aqo3wtaizv-flux-flux-11-pro-a-full-body-bio-limerent-woman-looking-at-viewer-futuristic-retro-vaporwavewonder-women-futuristic-masterpiece-realistic-perfect-anatomy-full-body.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+a full body bio limerent woman looking at viewer, Futuristic retro vaporwave,wonder women, (futuristic) , (masterpiece) , (realistic) , (perfect anatomy) , (Full body viewing from head to feet), neon woman with long messy wavy hair, wears red sunglasses, lights densely packed, mimicking the contours and features of a woman's body, bio-luminescent, translucent, cinematic, Film light, surreal hallucinatory intricately detailed, fairy lights, captures viewers with beauty and mesmerism, Hyper detailed, Hyper realistic, masterpiece, atmospheric, High resolution, Vibrant, CLEAR CRIMSON/AMBER/Cyan/purple, light particles, colorful, backlit, cyberpunk. The whole composition should feel vibrant, chaotic, and energetic, perfect for a t-shirt or poster with a neo-vintage comic and psychedelic urban aesthetic. ((best quality master piece. deep lines, heavy strokes,) ) Her expressive, charming eyes and soft, delicate facial features arouse admiration, creating a welcoming and adorable presence. The epic scene with lens glow lighting in a modern futuristic grand setting depicts an intricate with volumetric lighting. (highest quality face) , (highest quality clothes) , (best shadow) high-resolution photography, ultra-realistic --ar 2:3 --stylize 750 --v 6. 1
+```
+
+[Source](https://prompthero.com/prompt/9a43dcb296b-flux-flux-11-pro-a-full-body-bio-limerent-woman-looking-at-viewer-futuristic-retro-vaporwavewonder-women-futuristic-masterpiece-realistic-perfect-anatomy-full-body)
+
+---
+
+<a id="prompthero-9a405c6454b"></a>
+
+## Codename: Warlord
+
+<a href="https://cdn.prompthero.com/qgiigcm5m52qrmtb4htu36bo0ovz-midjourney-5-codename-warlord.jpg"><img src="https://cdn.prompthero.com/qgiigcm5m52qrmtb4htu36bo0ovz-midjourney-5-codename-warlord.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Futuristic soldier with hi-tech armor and weaponry, holograms navigations, street, overcast, reflection mapping, intricate design and details, dramatic lighting, hyperrealism, photorealistic, cinematic, 8k, unreal engine
+```
+
+By [@abyishot](https://prompthero.com/prompt/9a405c6454b-midjourney-5-codename-warlord)
+
+---
+
+<a id="prompthero-9b437b4f37d"></a>
+
+## Digital artwork, concept art, a cyberpunk girl wit\.\.\.
+
+<a href="https://cdn.prompthero.com/xsyyqu4npj34milost1qte1ri6tg-flux-flux1-dev-digital-artwork-concept-art-a-cyberpunk-girl-with-prompt-hero-text-on-her-chest-standing-on-rooftop-with-a-dark.png"><img src="https://cdn.prompthero.com/xsyyqu4npj34milost1qte1ri6tg-flux-flux1-dev-digital-artwork-concept-art-a-cyberpunk-girl-with-prompt-hero-text-on-her-chest-standing-on-rooftop-with-a-dark.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Digital artwork, concept art, a cyberpunk girl with Prompt Hero text on her chest, standing on rooftop with a dark dystopian city in the background, dynamic pose, fierce, comics style, extremely intricate, extremely detailed, ominous lighting, dramatic lighting, dark stormy night, shot with Hasselblad, long exposure
+```
+
+[Source](https://prompthero.com/prompt/9b437b4f37d-flux-flux1-dev-digital-artwork-concept-art-a-cyberpunk-girl-with-prompt-hero-text-on-her-chest-standing-on-rooftop-with-a-dark)
+
+---
+
+<a id="prompthero-9f256674537"></a>
+
+## Marvel Comics&\#39; Venom, a 4K, 3D revelation, standin\.\.\.
+
+<a href="https://cdn.prompthero.com/7rs3lbh159d9wijv8r92cv8pa2ws-midjourney-6-marvel-comics-venom-a-4k-3d-revelation-standing-character-basking-in-soft-smooth-lighting-a-celestial-embrace-for-its-hyper.jpg"><img src="https://cdn.prompthero.com/7rs3lbh159d9wijv8r92cv8pa2ws-midjourney-6-marvel-comics-venom-a-4k-3d-revelation-standing-character-basking-in-soft-smooth-lighting-a-celestial-embrace-for-its-hyper.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Marvel Comics' Venom, a 4K, 3D revelation, standing character basking in soft smooth lighting, a celestial embrace for its Hyper-detailed form. Soft pastel colors, like whispered secrets, paint a tableau of Venom's storytelling photo. In the whimsical essence of Skottie Young, this 3D Blender render unravels Venom's epic narrative, each detail an eloquent stroke in the cinematic tapestry. The polycount orchestrates a symphony of modular constructivism, a ballet of Pop Surrealism in a physically based rendering showcase. The result, a square image, a vibrant level, an epic and cinematic journey captured in Venom's lifelike form.
+```
+
+[Source](https://prompthero.com/prompt/9f256674537-midjourney-6-marvel-comics-venom-a-4k-3d-revelation-standing-character-basking-in-soft-smooth-lighting-a-celestial-embrace-for-its-hyper)
+
+---
+
+<a id="prompthero-9fbe230c84a"></a>
+
+## a close-up dragon statue, made of marble, gold and\.\.\.
+
+<a href="https://cdn.prompthero.com/m54aol6v3eq1mvku5l08ub858rcw-rev-animated-v122-a-close-up-dragon-statue-made-of-marble-gold-and-white-details-complicated-patterns-complicated-design-3d-render-cinematic-lighting.png"><img src="https://cdn.prompthero.com/m54aol6v3eq1mvku5l08ub858rcw-rev-animated-v122-a-close-up-dragon-statue-made-of-marble-gold-and-white-details-complicated-patterns-complicated-design-3d-render-cinematic-lighting.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+a close-up dragon statue, made of marble, gold and white details, complicated patterns, complicated design, 3d render, cinematic lighting, angry look, light reflections, octane render, hyper detailed 3d render, focused, 8k, depth of field, real shadow, sharp focus, exteremely-detailed,8K, (masterpiece*high detailed*highres), cinemeatic, movie quality, photography lighting, overcast reflection mapping, ultra detailed, highest detail quality, ultra realistic
+```
+
+[Source](https://prompthero.com/prompt/9fbe230c84a-rev-animated-v122-a-close-up-dragon-statue-made-of-marble-gold-and-white-details-complicated-patterns-complicated-design-3d-render-cinematic-lighting)
+
+---
+
+<a id="prompthero-12df2c425f9"></a>
+
+## \(Masterpiece:1\.2\), \(Best Quality:1\.1\), \(Dynamic Si\.\.\.
+
+<a href="https://cdn.prompthero.com/tgatisvtxorf7heug92etfnawhgy-flux-flux-11-pro-masterpiece12-best-quality11-dynamic-silhouette12-detailed-runner-against-glowing-sunrise-dramatic-high-contrast-lighting-vivid-fiery-orange-and-bright-yellow.jpg"><img src="https://cdn.prompthero.com/tgatisvtxorf7heug92etfnawhgy-flux-flux-11-pro-masterpiece12-best-quality11-dynamic-silhouette12-detailed-runner-against-glowing-sunrise-dramatic-high-contrast-lighting-vivid-fiery-orange-and-bright-yellow.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+(Masterpiece:1.2), (Best Quality:1.1), (Dynamic Silhouette:1.2), detailed runner against glowing sunrise, dramatic high-contrast lighting, vivid fiery orange and bright yellow highlights, textured shadows, cinematic motion blur, professional athletic branding style, centered.
+```
+
+[Source](https://prompthero.com/prompt/12df2c425f9-flux-flux-11-pro-masterpiece12-best-quality11-dynamic-silhouette12-detailed-runner-against-glowing-sunrise-dramatic-high-contrast-lighting-vivid-fiery-orange-and-bright-yellow)
+
+---
+
+<a id="prompthero-26fc1da943b"></a>
+
+## Codename: Destructo
+
+<a href="https://cdn.prompthero.com/5b2m1x8wyg6ibez43ij77j8aed8a-midjourney-51-codename-destructo.jpg"><img src="https://cdn.prompthero.com/5b2m1x8wyg6ibez43ij77j8aed8a-midjourney-51-codename-destructo.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Futuristic soldier with advanced armor, weaponry, and helmet, dark army green, street, overcast, reflection mapping, intricate design and details, dramatic lighting, hyperrealism, photorealistic, cinematic, 8k, unreal engine --ar 9:16 --s 750
+```
+
+By [@abyishot](https://prompthero.com/prompt/26fc1da943b-midjourney-51-codename-destructo)
+
+---
+
+<a id="prompthero-27e141ad9e7"></a>
+
+## A mesmerizing photograph capturing the ethereal be\.\.\.
+
+<a href="https://cdn.prompthero.com/2u2znk2cgbkwxbkb6cr90tqbbn8f-midjourney-6-a-mesmerizing-photograph-capturing-the-ethereal-beauty-of-the-terminator-girl-with-her-cyborg-features-half-shrouded-in-shadow-as.png"><img src="https://cdn.prompthero.com/2u2znk2cgbkwxbkb6cr90tqbbn8f-midjourney-6-a-mesmerizing-photograph-capturing-the-ethereal-beauty-of-the-terminator-girl-with-her-cyborg-features-half-shrouded-in-shadow-as.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A mesmerizing photograph capturing the ethereal beauty of the Terminator Girl, with her cyborg features half-shrouded in shadow as she stands defiantly against a stark, desolate landscape, her glowing Yellow eye piercing through the gloom. Canon L Series 70-200mm f/2.8 lens, ISO 1600, monochromatic futuristic style --ar 9:16 --v 6.0
+```
+
+[Source](https://prompthero.com/prompt/27e141ad9e7-midjourney-6-a-mesmerizing-photograph-capturing-the-ethereal-beauty-of-the-terminator-girl-with-her-cyborg-features-half-shrouded-in-shadow-as)
+
+---
+
+<a id="prompthero-27eeca8f0b7"></a>
+
+## Delicate magical fairy dust in a bottle smoking wi\.\.\.
+
+<a href="https://cdn.prompthero.com/gsct0v27sv345ux0f761pth8u0z9-stable-diffusion-xl-base-09-delicate-magical-fairy-dust-in-a-bottle-smoking-with-cosmic-magical-energy-highly-detailed-painting-deep-color-fantastical-intricate-detail.png"><img src="https://cdn.prompthero.com/gsct0v27sv345ux0f761pth8u0z9-stable-diffusion-xl-base-09-delicate-magical-fairy-dust-in-a-bottle-smoking-with-cosmic-magical-energy-highly-detailed-painting-deep-color-fantastical-intricate-detail.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Delicate magical fairy dust in a bottle smoking with cosmic magical energy, highly detailed painting, deep color, fantastical, intricate detail, complementary colors, fantasy concept art, trending on Artstation Unreal Engine 5, by artist "anime", Anime Key Visual, Japanese Manga, Pixiv, Zerochan, Anime art, Fantia, Hyperrealistic, splash art, concept art, mid shot, intricately detailed, color depth, dramatic, 2/3 face angle, side light, colorful background, SAI Pixel Art
+```
+
+[Source](https://prompthero.com/prompt/27eeca8f0b7-stable-diffusion-xl-base-09-delicate-magical-fairy-dust-in-a-bottle-smoking-with-cosmic-magical-energy-highly-detailed-painting-deep-color-fantastical-intricate-detail)
+
+---
+
+<a id="prompthero-36d4a0cca0f"></a>
+
+## Cute Baby cat with huge eyes, sad eyes, holding a \.\.\.
+
+<a href="https://cdn.prompthero.com/r829xbnrn7pb9ddyiyvjrcj3pho8-flux-flux-11-pro-cute-baby-cat-with-huge-eyes-sad-eyes-holding-a-flat-lay-mockup-of-a-futuristic-metal-sign-with-text.jpg"><img src="https://cdn.prompthero.com/r829xbnrn7pb9ddyiyvjrcj3pho8-flux-flux-11-pro-cute-baby-cat-with-huge-eyes-sad-eyes-holding-a-flat-lay-mockup-of-a-futuristic-metal-sign-with-text.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Cute Baby cat with huge eyes, sad eyes, holding a Flat lay mockup of [a futuristic metal sign] (with text "Flux now on Promthero) " , background with [strange geometric shapes and colors, glowing] , flatlay photography style, minimalistic design, professional studio lighting, overhead shot from above, hyper-realistic, chibi animal, detailmaximizer
+```
+
+[Source](https://prompthero.com/prompt/36d4a0cca0f-flux-flux-11-pro-cute-baby-cat-with-huge-eyes-sad-eyes-holding-a-flat-lay-mockup-of-a-futuristic-metal-sign-with-text)
+
+---
+
+<a id="prompthero-40b50c6e772"></a>
+
+## Cinematic vertical 9:16 composition\.A heavily equi\.\.\.
+
+<a href="https://cdn.prompthero.com/x8werhprtt1u05fvy34jsavick-cinematic-vertical-916-compositiona-heavily-equipped-tactical-soldier-stands-in-a-calm-three-quarter-profile-stance-wearing-advanced-combat-gear.png"><img src="https://cdn.prompthero.com/x8werhprtt1u05fvy34jsavick-cinematic-vertical-916-compositiona-heavily-equipped-tactical-soldier-stands-in-a-calm-three-quarter-profile-stance-wearing-advanced-combat-gear.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Cinematic vertical 9:16 composition.A heavily equipped tactical soldier stands in a calm three-quarter profile stance, wearing advanced combat gear, helmet headset and a skull-pattern mask. He holds a rifle across his chest while the rest of his equipment hangs from a detailed tactical vest.The entire scene is flooded with a dominant radiant golden-yellow energy field acting as the primary emissive light source, saturating the atmosphere and background.Subtle neon plasma currents drift through the glowing haze, introducing secondary colors — amber, molten orange, hints of magenta and faint cyan — blending softly into the dominant golden glow.The intense light spills across the armor plates, fabric folds and weapon surfaces, creating glowing color gradients and strong rim lighting along the silhouette.Soft bloom and glow diffusion allow the radiant colors to bleed into the surrounding atmosphere while luminous particles and sparks drift around the figure.Dark cinematic contrast, ultra-detailed painterly realism, vibrant multi-color emissive lighting with dominant radiant yellow palette.
+```
+
+[Source](https://prompthero.com/prompt/40b50c6e772-cinematic-vertical-916-compositiona-heavily-equipped-tactical-soldier-stands-in-a-calm-three-quarter-profile-stance-wearing-advanced-combat-gear)
+
+---
+
+<a id="prompthero-43ca0c59954"></a>
+
+## A playful cat featured in a 3x3 collage grid, each\.\.\.
+
+<a href="https://cdn.prompthero.com/v1_e77a112393e0f15fa5175bbdae-hero-10-a-playful-cat-featured-in-a-3x3-collage-grid-each-frame-showing-the-cat-in-dynamic-poses-jumping-stretching-paws.jpg"><img src="https://cdn.prompthero.com/v1_e77a112393e0f15fa5175bbdae-hero-10-a-playful-cat-featured-in-a-3x3-collage-grid-each-frame-showing-the-cat-in-dynamic-poses-jumping-stretching-paws.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A playful cat featured in a 3x3 collage grid, each frame showing the cat in dynamic poses: jumping, stretching paws, looking curious, lying on its back, reaching toward the camera, and making expressive gestures. Background: bright blue sky with scattered white clouds. Add whimsical pastel doodles (hearts, stars, flowers, clouds, paper airplanes) around the cat to enhance the cheerful, youthful vibe. The overall aesthetic should feel energetic, fun, and Instagram‑ready.
+```
+
+[Source](https://prompthero.com/prompt/43ca0c59954-hero-10-a-playful-cat-featured-in-a-3x3-collage-grid-each-frame-showing-the-cat-in-dynamic-poses-jumping-stretching-paws)
+
+---
+
+<a id="prompthero-46c0af6e75f"></a>
+
+## Photo of a ultra realistic missile on rote, bright\.\.\.
+
+<a href="https://cdn.prompthero.com/hi8eo7xufzv4dl3gwhezow8dj5q0-epicrealism-pure-evolution-v3-photo-of-a-ultra-realistic-missile-on-rote-bright-light-cinematic-lighting-battered-low-angle-trending-on-artstation-8k-ultra.png"><img src="https://cdn.prompthero.com/hi8eo7xufzv4dl3gwhezow8dj5q0-epicrealism-pure-evolution-v3-photo-of-a-ultra-realistic-missile-on-rote-bright-light-cinematic-lighting-battered-low-angle-trending-on-artstation-8k-ultra.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Photo of a ultra realistic missile on rote, bright light, cinematic lighting, battered, low angle, trending on artstation, 8k ultra HD, hyper realistic, focused, extreme details, unreal engine 5, cinematic, masterpiece, art by studio ghibli, intricate artwork by john william turner
+```
+
+[Source](https://prompthero.com/prompt/46c0af6e75f-epicrealism-pure-evolution-v3-photo-of-a-ultra-realistic-missile-on-rote-bright-light-cinematic-lighting-battered-low-angle-trending-on-artstation-8k-ultra)
+
+---
+
+<a id="prompthero-49df909fb6f"></a>
+
+## A wicked alien with neon glowing eyes in a corner \.\.\.
+
+<a href="https://cdn.prompthero.com/v315y7kc3pzk4oyybswygzjs5qvo-midjourney-52-a-wicked-alien-with-neon-glowing-eyes-in-a-corner-of-a-room-roaring-gnarling-mouth-salivating-sharp-fangs-with.png"><img src="https://cdn.prompthero.com/v315y7kc3pzk4oyybswygzjs5qvo-midjourney-52-a-wicked-alien-with-neon-glowing-eyes-in-a-corner-of-a-room-roaring-gnarling-mouth-salivating-sharp-fangs-with.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A wicked alien with neon glowing eyes in a corner of a room, roaring, gnarling, mouth salivating, sharp fangs, with a hellishly evil soul, translucent, haunting, creepy, horror, dark, intricate design and details, dramatic lighting, photorealistic, cinematic, 8k,   –upbeta, epic, hyper realistic, unreal engine 5.2, 8k quality
+```
+
+[Source](https://prompthero.com/prompt/49df909fb6f-midjourney-52-a-wicked-alien-with-neon-glowing-eyes-in-a-corner-of-a-room-roaring-gnarling-mouth-salivating-sharp-fangs-with)
+
+---
+
+<a id="prompthero-50b8d2d2b05"></a>
+
+## A surreal, apocalyptic war scene featuring a massi\.\.\.
+
+<a href="https://cdn.prompthero.com/3oykxy7un97c5wqlb9qui3nk85v4-flux-flux-11-pro-a-surreal-apocalyptic-war-scene-featuring-a-massive-tree-shaped-like-human-kedney-at-the-center-its-branches-resembling-intricate.jpg"><img src="https://cdn.prompthero.com/3oykxy7un97c5wqlb9qui3nk85v4-flux-flux-11-pro-a-surreal-apocalyptic-war-scene-featuring-a-massive-tree-shaped-like-human-kedney-at-the-center-its-branches-resembling-intricate.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A surreal, apocalyptic war scene featuring a massive tree shaped like human kedney at the center, its branches resembling intricate alveoli patterns glowing faintly with fiery cracks. The tree symbolizes life and vulnerability, standing amidst chaos as it faces an intense attack. Fiery fireballs streak through the darkened, smoke-filled sky, leaving glowing trails of embers and ash. Several fireballs are mid-flight, while others have struck the ground, creating massive explosions with flying debris, smoke, and flames engulfing the surrounding area. The lake below, once calm and reflective, now ripples violently, with parts evaporating into mist due to the heat and explosions. The landscape is war-torn, with scorched and blackened hills in the background, smoke rising ominously, and impact craters surrounding the tree. The sky is a chaotic blend of dark gray clouds, vibrant fiery reds, and faint orange tones from the remnants of a setting sun, struggling to pierce through the destruction. Bright flashes from the fireballs and explosions cast harsh shadows and illuminate the battlefield with an intense, cinematic glow. The scene evokes a feeling of a desperate battle, like a climactic war moment from an epic movie, with chaos, destruction, and the fragile symbol of life at the heart of the conflict. The style is hyper-realistic and cinematic, capturing dynamic movement, vivid colors, and intricate details of fire, smoke, and the shattered environment.
+```
+
+[Source](https://prompthero.com/prompt/50b8d2d2b05-flux-flux-11-pro-a-surreal-apocalyptic-war-scene-featuring-a-massive-tree-shaped-like-human-kedney-at-the-center-its-branches-resembling-intricate)
+
+---
+
+[1](creative-art.md) · [2](creative-art-2.md) · [3](creative-art-3.md) · **4** · [5](creative-art-5.md) · [6](creative-art-6.md) · [7](creative-art-7.md) · [8](creative-art-8.md) · [9](creative-art-9.md) · [10](creative-art-10.md) · [11](creative-art-11.md)
 
 [← Home](../README.md)

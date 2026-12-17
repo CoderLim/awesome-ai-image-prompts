@@ -1,8 +1,8 @@
 # AI 图片生成与编辑提示词
 
-![Prompts](https://img.shields.io/badge/prompts-1729-blue)
+![Prompts](https://img.shields.io/badge/prompts-1413-blue)
 
-一个不局限于单一模型的 AI 图片提示词精选库，收录 1729 个可浏览案例，涵盖图片生成、照片编辑、人像、插画、产品摄影、海报、角色设计及参考图创作。通过原始示例图浏览案例、复制完整提示词，并查看创作者及来源。
+一个不局限于单一模型的 AI 图片提示词精选库，收录 1413 个可浏览案例，涵盖图片生成、照片编辑、人像、插画、产品摄影、海报、角色设计及参考图创作。通过原始示例图浏览案例、复制完整提示词，并查看创作者及来源。
 
 **[在线体验 AI Photo Editor](https://getaiphotoeditor.com/?utm_source=github&utm_medium=repository&utm_campaign=awesome-ai-image-prompts)** · [English](README.md) · [分类浏览](#分类浏览) · [来源](SOURCES.md) · [贡献指南](CONTRIBUTING.md)
 
@@ -62,54 +62,49 @@
 
 <table><tr>
 <td width="33%" valign="top" align="center"><a href="generation/creative-art.md#evolink-travel-journals-case-233"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-image-2-5-prompts/assets/media/2101138653351407616.jpg" width="230" alt="Source example"></a><br><a href="generation/creative-art.md#evolink-travel-journals-case-233"><strong>Travel Photography Scrapbook</strong></a></td>
-<td width="33%" valign="top" align="center"><a href="generation/portraits-3.md#freestylefly-case-187"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case187.jpg" width="230" alt="Source example"></a><br><a href="generation/portraits-3.md#freestylefly-case-187"><strong>韩系极简氛围感少女写真</strong></a></td>
 <td width="33%" valign="top" align="center"><a href="generation/portraits.md#evolink-portraits-case-29"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-image-2-5-prompts/assets/media/2103789510555549696.jpg" width="230" alt="Source example"></a><br><a href="generation/portraits.md#evolink-portraits-case-29"><strong>Twenty-Third Birthday Portrait</strong></a></td>
+<td width="33%" valign="top" align="center"><a href="generation/portraits-2.md#evolink-portraits-case-31"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-image-2-5-prompts/assets/media/2103789227981045760.jpg" width="230" alt="Source example"></a><br><a href="generation/portraits-2.md#evolink-portraits-case-31"><strong>Pop-Through Calendar Birthday Portrait</strong></a></td>
 </tr></table>
 
 <table><tr>
-<td width="33%" valign="top" align="center"><a href="generation/portraits-2.md#evolink-portraits-case-31"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-image-2-5-prompts/assets/media/2103789227981045760.jpg" width="230" alt="Source example"></a><br><a href="generation/portraits-2.md#evolink-portraits-case-31"><strong>Pop-Through Calendar Birthday Portrait</strong></a></td>
 <td width="33%" valign="top" align="center"><a href="reference/posters.md#aweniai-2105661058765770857"><img src="https://pbs.twimg.com/media/HTjPb2taEAAu2oX.jpg" width="230" alt="Source example"></a><br><a href="reference/posters.md#aweniai-2105661058765770857"><strong>橡胶印章旅行海报</strong></a></td>
 <td width="33%" valign="top" align="center"><a href="reference/illustrations.md#aweniai-2108180883320823867"><img src="https://pbs.twimg.com/media/HUHDLSBbgAALbmc.jpg" width="230" alt="Source example"></a><br><a href="reference/illustrations.md#aweniai-2108180883320823867"><strong>超大物件扁平几何插画</strong></a></td>
+<td width="33%" valign="top" align="center"><a href="reference/posters.md#aweniai-2107487152556966350"><img src="https://pbs.twimg.com/media/HT9MGbIaYAAMvvF.jpg" width="230" alt="Source example"></a><br><a href="reference/posters.md#aweniai-2107487152556966350"><strong>丝网印刷旅行海报</strong></a></td>
 </tr></table>
 
 ## 分类浏览
 
 ### 图片生成
 
-- [portraits](generation/portraits.md) (653)
-- [avatars](generation/avatars.md) (6)
-- [illustrations](generation/illustrations.md) (192)
-- [products](generation/products.md) (37)
-- [posters](generation/posters.md) (107)
-- [characters](generation/characters.md) (102)
-- [architecture](generation/architecture.md) (44)
-- [infographics](generation/infographics.md) (31)
-- [logos](generation/logos.md) (15)
-- [travel](generation/travel.md) (59)
-- [ui mockups](generation/ui-mockups.md) (10)
-- [comics storyboards](generation/comics-storyboards.md) (14)
-- [creative art](generation/creative-art.md) (233)
-- [other](generation/other.md) (23)
+- [portraits](generation/portraits.md) (597)
+- [avatars](generation/avatars.md) (3)
+- [illustrations](generation/illustrations.md) (157)
+- [products](generation/products.md) (31)
+- [posters](generation/posters.md) (47)
+- [characters](generation/characters.md) (97)
+- [architecture](generation/architecture.md) (42)
+- [infographics](generation/infographics.md) (5)
+- [logos](generation/logos.md) (5)
+- [travel](generation/travel.md) (50)
+- [comics storyboards](generation/comics-storyboards.md) (4)
+- [creative art](generation/creative-art.md) (215)
+- [other](generation/other.md) (5)
 
 ### 参考图生成
 
-- [portraits](reference/portraits.md) (53)
-- [illustrations](reference/illustrations.md) (22)
-- [products](reference/products.md) (4)
-- [posters](reference/posters.md) (33)
-- [characters](reference/characters.md) (21)
+- [portraits](reference/portraits.md) (43)
+- [illustrations](reference/illustrations.md) (16)
+- [products](reference/products.md) (2)
+- [posters](reference/posters.md) (29)
+- [characters](reference/characters.md) (16)
 - [architecture](reference/architecture.md) (1)
-- [infographics](reference/infographics.md) (2)
-- [logos](reference/logos.md) (2)
-- [travel](reference/travel.md) (3)
-- [comics storyboards](reference/comics-storyboards.md) (2)
-- [creative art](reference/creative-art.md) (19)
-- [other](reference/other.md) (4)
-- [restyle](reference/restyle.md) (19)
-- [portrait editing](reference/portrait-editing.md) (4)
-- [outfit change](reference/outfit-change.md) (3)
+- [travel](reference/travel.md) (2)
+- [comics storyboards](reference/comics-storyboards.md) (1)
+- [creative art](reference/creative-art.md) (18)
+- [restyle](reference/restyle.md) (12)
+- [portrait editing](reference/portrait-editing.md) (3)
+- [outfit change](reference/outfit-change.md) (2)
 - [background change](reference/background-change.md) (2)
-- [object removal](reference/object-removal.md) (1)
 - [object replacement](reference/object-replacement.md) (1)
 - [composition](reference/composition.md) (7)
 

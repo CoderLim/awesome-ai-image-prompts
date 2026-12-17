@@ -1,331 +1,331 @@
 # illustrations
 
-[← Home](../README.md) · Page 7 / 10
+[← Home](../README.md) · Page 7 / 8
 
-[1](illustrations.md) · [2](illustrations-2.md) · [3](illustrations-3.md) · [4](illustrations-4.md) · [5](illustrations-5.md) · [6](illustrations-6.md) · **7** · [8](illustrations-8.md) · [9](illustrations-9.md) · [10](illustrations-10.md)
+[1](illustrations.md) · [2](illustrations-2.md) · [3](illustrations-3.md) · [4](illustrations-4.md) · [5](illustrations-5.md) · [6](illustrations-6.md) · **7** · [8](illustrations-8.md)
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
-<a id="prompthero-3235d192ddf"></a>
+<a id="prompthero-c5c6c16c30a"></a>
 
-## an extremely delicate and beautiful,masterpiece,be\.\.\.
+## A high ground angle shot, skyscrappers on low grou\.\.\.
 
-<a href="https://cdn.prompthero.com/1lz2iewaxv7anb0xit8lekz6qw6j-mix-pro-v4-v4-an-extremely-delicate-and-beautifulmasterpiecebest-quality-ultra-detailed-illustrationgorgeous-and-rich-graphicswatercolorrealisticfloatingdisheveled-hair-liquid-hairsoloa-girlbeautiful-detailed-girlwitch-hatholdingmagiccane-colorful.jpeg"><img src="https://cdn.prompthero.com/1lz2iewaxv7anb0xit8lekz6qw6j-mix-pro-v4-v4-an-extremely-delicate-and-beautifulmasterpiecebest-quality-ultra-detailed-illustrationgorgeous-and-rich-graphicswatercolorrealisticfloatingdisheveled-hair-liquid-hairsoloa-girlbeautiful-detailed-girlwitch-hatholdingmagiccane-colorful.jpeg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-an extremely delicate and beautiful,masterpiece,best quality, ultra-detailed, illustration,Gorgeous and rich graphics,watercolor,realistic,floating,disheveled hair, liquid hair,solo,a girl,beautiful detailed girl,witch hat,holding_magic_cane ,colorful eyes,beautiful detailed eyes,platinum hair,multicolored hair,streaked hair, multicolored clothes,halloween,shining, sunlight,colorful bubble, colorful background,high saturation,surrounded by colorful splashes,<lora:SilvermoonMix08:1>
-```
-
-By [@heeyrina](https://prompthero.com/prompt/3235d192ddf-mix-pro-v4-v4-an-extremely-delicate-and-beautifulmasterpiecebest-quality-ultra-detailed-illustrationgorgeous-and-rich-graphicswatercolorrealisticfloatingdisheveled-hair-liquid-hairsoloa-girlbeautiful-detailed-girlwitch-hatholdingmagiccane-colorful)
-
----
-
-<a id="prompthero-4191eae96aa"></a>
-
-## digital wallpaper portrait of batman, dark knight,\.\.\.
-
-<a href="https://cdn.prompthero.com/xebgbguzydjfg3wlj23tpo7wnctn-stable-diffusion-xl-base-09-digital-wallpaper-portrait-of-batman-dark-knight-in-the-style-of-comics-8k-rough-marvel-comics-desperate-dark-background-muted.png"><img src="https://cdn.prompthero.com/xebgbguzydjfg3wlj23tpo7wnctn-stable-diffusion-xl-base-09-digital-wallpaper-portrait-of-batman-dark-knight-in-the-style-of-comics-8k-rough-marvel-comics-desperate-dark-background-muted.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/6owks2i1vwpsd6oy5x5fld4pjvco-dalle-3-spiderman-a-high-ground-angle-shot-skyscrappers-on-low-ground-spiderman-fighting-at-war-raging-character-design-body-is-adorned-with.jpeg"><img src="https://cdn.prompthero.com/6owks2i1vwpsd6oy5x5fld4pjvco-dalle-3-spiderman-a-high-ground-angle-shot-skyscrappers-on-low-ground-spiderman-fighting-at-war-raging-character-design-body-is-adorned-with.jpeg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-digital wallpaper portrait of batman, dark knight, in the style of comics, 8k, rough, marvel comics, desperate, dark background, muted colors, epic composition, dramatic, digital painting, emotionally profound, very intricate
+A high ground angle shot, skyscrappers on low ground, Spiderman fighting at war, raging, character design, body is adorned with glowing golden runes, red and blue aura around him, body dynamic epic action pose, detailed anime style, fw murano style, full body GALAXY armour, plumes of jet black plumes smokes, In the style of Prokoko, with a focus on bold, expressive brushstrokes and vivid colors, china ink effect, The modifier is CarnageStyle, the color is blood_red, and the intensity is 1.6, the lighting is cinematic, the angle is dynamic, the details are extreme
 ```
 
-By [@ArtEnthusiast](https://prompthero.com/prompt/4191eae96aa-stable-diffusion-xl-base-09-digital-wallpaper-portrait-of-batman-dark-knight-in-the-style-of-comics-8k-rough-marvel-comics-desperate-dark-background-muted)
+[Source](https://prompthero.com/prompt/c5c6c16c30a-dalle-3-spiderman-a-high-ground-angle-shot-skyscrappers-on-low-ground-spiderman-fighting-at-war-raging-character-design-body-is-adorned-with)
 
 ---
 
-<a id="prompthero-7795e68b6c2"></a>
+<a id="prompthero-c6e777c2b3d"></a>
 
-## portrait of a badass supervillain in skeleton mask\.\.\.
+## An oil painting man and woman are dancing the tang\.\.\.
 
-<a href="https://cdn.prompthero.com/2hjqo8sg9jexin2htcs4tbdcruyf-stable-diffusion-xl-base-09-portrait-of-a-badass-supervillain-in-skeleton-mask-brutal-techno-light-colors-smoke-anime-in-the-style-of-comics-8k.png"><img src="https://cdn.prompthero.com/2hjqo8sg9jexin2htcs4tbdcruyf-stable-diffusion-xl-base-09-portrait-of-a-badass-supervillain-in-skeleton-mask-brutal-techno-light-colors-smoke-anime-in-the-style-of-comics-8k.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/g91hg5jagzt2liuw7b2dn8exif2x-midjourney-61-pareja-an-oil-painting-man-and-woman-are-dancing-the-tango-both-dressed-in-formal-attire-with-the-woman-wearing-a.png"><img src="https://cdn.prompthero.com/g91hg5jagzt2liuw7b2dn8exif2x-midjourney-61-pareja-an-oil-painting-man-and-woman-are-dancing-the-tango-both-dressed-in-formal-attire-with-the-woman-wearing-a.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-portrait of a badass supervillain in skeleton mask, brutal, techno, light colors, smoke, anime, in the style of comics, 8k, muted colors, epic composition, dramatic, digital painting, very intricate, attention to detail
+An oil painting man and woman are dancing the tango, both dressed in formal attire with the woman wearing a red dress. The background is a dark gray, creating an atmosphere of mystery and elegance, --s 500 --v 6.0 --style raw --ar 51:91
 ```
 
-By [@ArtEnthusiast](https://prompthero.com/prompt/7795e68b6c2-stable-diffusion-xl-base-09-portrait-of-a-badass-supervillain-in-skeleton-mask-brutal-techno-light-colors-smoke-anime-in-the-style-of-comics-8k)
+[Source](https://prompthero.com/prompt/c6e777c2b3d-midjourney-61-pareja-an-oil-painting-man-and-woman-are-dancing-the-tango-both-dressed-in-formal-attire-with-the-woman-wearing-a)
 
 ---
 
-<a id="prompthero-8887d8e2e22"></a>
+<a id="prompthero-c3378d825db"></a>
 
-## 1 girl, beautiful Korean girl, \(Cute Loose Bob hai\.\.\.
+## A detailed illustration featured on ArtStation, in\.\.\.
 
-<a href="https://cdn.prompthero.com/rl1ul2i0eqithy4gp45cj83e11ga-stable-diffusion-15-1-girl-beautiful-korean-girl-cute-loose-bob-hair-wearing-a-cropped-hoodie-capri-sweatpants1-5-hands-in-pockets1-5.png"><img src="https://cdn.prompthero.com/rl1ul2i0eqithy4gp45cj83e11ga-stable-diffusion-15-1-girl-beautiful-korean-girl-cute-loose-bob-hair-wearing-a-cropped-hoodie-capri-sweatpants1-5-hands-in-pockets1-5.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/qh55j883e0cetq3pbdabuu15rzq1-flux-flux-11-pro-a-detailed-illustration-featured-on-artstation-in-the-style-of-alphonse-mucha-and-moebius-is-a-highly-detailed-oil-painting.png"><img src="https://cdn.prompthero.com/qh55j883e0cetq3pbdabuu15rzq1-flux-flux-11-pro-a-detailed-illustration-featured-on-artstation-in-the-style-of-alphonse-mucha-and-moebius-is-a-highly-detailed-oil-painting.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-1 girl, beautiful Korean girl, (Cute Loose Bob hair), (wearing a cropped hoodie, capri sweatpants:1. 5), (hands in pockets:1. 5), (red lips:1. 3), (small breasts:1. 3), (toned stomach:1. 3), (eyelashes:1. 2), (aegyo sal:1. 2), beautiful detailed eyes, symmetrical eyes, (detailed face), immersive background, volumetric haze, global illumination, soft lighting, (flowing hair), (bright smile), natural lighting, (realistic:1.5), (lifelike:1.4), (4k, digital art, masterpiece), High detail digital painting, realistic, (top quality), (soft shadows), (best character art), ultra high resolution, highly detailed digital artwork, physically-based rendering, realism with an artistic touch, vibrant colors, f2.2 lens, soft palette, natural beauty.
+A detailed illustration featured on ArtStation, in the style of Alphonse Mucha and Moebius, is a highly detailed oil painting portrait in the style of John Singer Sargent. A sad figure sits in the desert with two large dinosaur eggs lying next to him. The background is an alien planet landscape with a blue sky. In the distance, you can see ruins from an ancient civilization. --ar 45:64 --s 250 --style raw
 ```
 
-[Source](https://prompthero.com/prompt/8887d8e2e22-stable-diffusion-15-1-girl-beautiful-korean-girl-cute-loose-bob-hair-wearing-a-cropped-hoodie-capri-sweatpants1-5-hands-in-pockets1-5)
+[Source](https://prompthero.com/prompt/c3378d825db-flux-flux-11-pro-a-detailed-illustration-featured-on-artstation-in-the-style-of-alphonse-mucha-and-moebius-is-a-highly-detailed-oil-painting)
 
 ---
 
-<a id="prompthero-31602a0be0f"></a>
+<a id="prompthero-ca74ee4df24"></a>
 
-## far view wide angle shot of an uniform astronaut g\.\.\.
+## half-body portrait of a dark knight rising from th\.\.\.
 
-<a href="https://cdn.prompthero.com/hf6ci7htkviadsb4kd2oq50t1mne-stable-diffusion-15-far-view-wide-angle-shot-of-an-uniform-astronaut-girl-inside-spaceship-command-room-viewing-galaxyfar-view-shot-ssci-fi.png"><img src="https://cdn.prompthero.com/hf6ci7htkviadsb4kd2oq50t1mne-stable-diffusion-15-far-view-wide-angle-shot-of-an-uniform-astronaut-girl-inside-spaceship-command-room-viewing-galaxyfar-view-shot-ssci-fi.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/d4qwby73nkdqrvhwef7ivt1w9s1u-stable-diffusion-xl-base-09-half-body-portrait-of-a-dark-knight-rising-from-the-ashes-villain-burning-sharp-focus-intricate-details-muted-colors-looking.png"><img src="https://cdn.prompthero.com/d4qwby73nkdqrvhwef7ivt1w9s1u-stable-diffusion-xl-base-09-half-body-portrait-of-a-dark-knight-rising-from-the-ashes-villain-burning-sharp-focus-intricate-details-muted-colors-looking.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-far view wide angle shot of an uniform astronaut girl, inside spaceship command room viewing galaxy,Far view shot, ssci-fi neon light effect flushing and fantasy, intricate and very very beautiful and elegant, highly detailed, digital painting, artstation, concept art, smooth and sharp focus, illustration, art by tian zi and WLOP and alphonse mucha <lora:add_detail:1> <lora:Android18DB:1> <lora:concept_indexfingerstogether-10:1>
+half-body portrait of a dark knight rising from the ashes, villain, burning, sharp focus, intricate details, muted colors, looking at viewer, photography, realistic, emotionally profound, highly detailed, soft lighting, 8k, extreme detail, digital painting
 ```
 
-[Source](https://prompthero.com/prompt/31602a0be0f-stable-diffusion-15-far-view-wide-angle-shot-of-an-uniform-astronaut-girl-inside-spaceship-command-room-viewing-galaxyfar-view-shot-ssci-fi)
+By [@ArtEnthusiast](https://prompthero.com/prompt/ca74ee4df24-stable-diffusion-xl-base-09-half-body-portrait-of-a-dark-knight-rising-from-the-ashes-villain-burning-sharp-focus-intricate-details-muted-colors-looking)
 
 ---
 
-<a id="prompthero-40027a6637d"></a>
+<a id="prompthero-cbb0abb46fa"></a>
 
-## stunning sketch portrait by Michelangelo, charcoal\.\.\.
+## Hawaiian artists, modern portrait series of a nelo\.\.\.
 
-<a href="https://cdn.prompthero.com/oq93rt9bfrm51ze870nkaa0t0xyb-midjourney-52-stunning-sketch-portrait-by-michelangelo-charcoal-drawing-face-only-an-absolutely-gorgeous-woman-side-view-ultra-detailed-hint-of-a.png"><img src="https://cdn.prompthero.com/oq93rt9bfrm51ze870nkaa0t0xyb-midjourney-52-stunning-sketch-portrait-by-michelangelo-charcoal-drawing-face-only-an-absolutely-gorgeous-woman-side-view-ultra-detailed-hint-of-a.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/oe8hic7qyl75tkr0ow8wsjqubq4d-midjourney-6-hawaiian-artists-modern-portrait-series-of-a-nelore-cattle-in-colorful-wear-in-the-style-of-aggressive-digital-illustration-bold.png"><img src="https://cdn.prompthero.com/oe8hic7qyl75tkr0ow8wsjqubq4d-midjourney-6-hawaiian-artists-modern-portrait-series-of-a-nelore-cattle-in-colorful-wear-in-the-style-of-aggressive-digital-illustration-bold.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-stunning sketch portrait by Michelangelo, charcoal drawing, face only, an absolutely gorgeous woman, side view, ultra-detailed, hint of a smile, no coloring, no color--quality 2 --s 750 --v 5.2
+Hawaiian artists, modern portrait series of a nelore cattle in colorful wear, in the style of aggressive digital illustration, bold shadows, airbrush art, close-up, pop art color palette, ultra hd, comic art --ar 1:2 --stylize 750 --v 6.0 - Image
 ```
 
-By [@NorthmoorAI](https://prompthero.com/prompt/40027a6637d-midjourney-52-stunning-sketch-portrait-by-michelangelo-charcoal-drawing-face-only-an-absolutely-gorgeous-woman-side-view-ultra-detailed-hint-of-a)
+[Source](https://prompthero.com/prompt/cbb0abb46fa-midjourney-6-hawaiian-artists-modern-portrait-series-of-a-nelore-cattle-in-colorful-wear-in-the-style-of-aggressive-digital-illustration-bold)
 
 ---
 
-<a id="prompthero-43904a9f706"></a>
+<a id="prompthero-cc9232d3803"></a>
 
-## a close up of a cartoon character with a bunch of \.\.\.
+## Prompt: &gt; &quot;Masterpiece, high-quality anime illustr\.\.\.
 
-<a href="https://cdn.prompthero.com/a3nur5key0kn01iz74gnxd5d5gho-rev-animated-v10-a-close-up-of-a-cartoon-character-with-a-bunch-of-skulls-lois-van-baarle-and-rossdraws-beeple-and-jeremiah.png"><img src="https://cdn.prompthero.com/a3nur5key0kn01iz74gnxd5d5gho-rev-animated-v10-a-close-up-of-a-cartoon-character-with-a-bunch-of-skulls-lois-van-baarle-and-rossdraws-beeple-and-jeremiah.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/c69p5onf0gi4s8fyloccirxx7s-hero-10-prompt-masterpiece-high-quality-anime-illustration-a-beautiful-girl-looking-up-towards-the-sky-with-her-eyes-gently-closed-serene.jpeg"><img src="https://cdn.prompthero.com/c69p5onf0gi4s8fyloccirxx7s-hero-10-prompt-masterpiece-high-quality-anime-illustration-a-beautiful-girl-looking-up-towards-the-sky-with-her-eyes-gently-closed-serene.jpeg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-a close up of a cartoon character with a bunch of skulls, lois van baarle and rossdraws, beeple and jeremiah ketner, artgerm and lois van baarle, adorable digital painting, cute detailed digital art, ross tran style, cute character, loish and ross tran, rossdraws global illumination, cute digital art, 3 d character art
+Prompt: > "Masterpiece, high-quality anime illustration, a beautiful girl looking up towards the sky with her eyes gently closed, serene and peaceful facial expression, soft eyelashes, detailed hair flowing in a light breeze, cinematic lighting, sunbeams filtering through clouds, ethereal atmosphere, vibrant colors, Makoto Shinkai art style, 8k resolution, highly detailed background."
 ```
 
-By [@heeyrina](https://prompthero.com/prompt/43904a9f706-rev-animated-v10-a-close-up-of-a-cartoon-character-with-a-bunch-of-skulls-lois-van-baarle-and-rossdraws-beeple-and-jeremiah)
+[Source](https://prompthero.com/prompt/cc9232d3803-hero-10-prompt-masterpiece-high-quality-anime-illustration-a-beautiful-girl-looking-up-towards-the-sky-with-her-eyes-gently-closed-serene)
 
 ---
 
-<a id="prompthero-068833f3226"></a>
+<a id="prompthero-ccb6ff79eb9"></a>
 
-## an illustration of a girl walking down a street, i\.\.\.
+## with a beautiful view, misty forest, night, high d\.\.\.
 
-<a href="https://cdn.prompthero.com/78joqa6e7l7t3fmwzq2re4vk99nb-midjourney-6-an-illustration-of-a-girl-walking-down-a-street-in-the-style-of-disney-animation-pre-world-war-ii-school.png"><img src="https://cdn.prompthero.com/78joqa6e7l7t3fmwzq2re4vk99nb-midjourney-6-an-illustration-of-a-girl-walking-down-a-street-in-the-style-of-disney-animation-pre-world-war-ii-school.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/t5p6zouoms0lwxz0ghb5nteks4j0-openjourney-15-with-a-beautiful-view-misty-forest-night-high-detail-digital-painting-artstation-concept-art-smooth-clear-focus-a-girl-in.png"><img src="https://cdn.prompthero.com/t5p6zouoms0lwxz0ghb5nteks4j0-openjourney-15-with-a-beautiful-view-misty-forest-night-high-detail-digital-painting-artstation-concept-art-smooth-clear-focus-a-girl-in.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-an illustration of a girl walking down a street, in the style of disney animation, pre-world war ii school of paris, 32k uhd, red and emerald, character caricatures, mysterious backdrops, lively tableaus --ar 1:2 --stylize 750 --v 6
+with a beautiful view, misty forest, night, high detail, digital painting, artstation, concept art, smooth, clear focus, a girl in a carved red kokoshnik with a beautiful golden ornament, in a Russian folk dress illustration, works by the author: artgerm, Greg Rutkowski and Alphonse of the Fly, 8 thousand, A real perfect female anatomy , hyper details , photobashing, epic cinematic, octane render, extremely high detail, post processing, denoise, upbeta, q 2, v 4
 ```
 
-By [@NorthmoorAI](https://prompthero.com/prompt/068833f3226-midjourney-6-an-illustration-of-a-girl-walking-down-a-street-in-the-style-of-disney-animation-pre-world-war-ii-school)
+[Source](https://prompthero.com/prompt/ccb6ff79eb9-openjourney-15-with-a-beautiful-view-misty-forest-night-high-detail-digital-painting-artstation-concept-art-smooth-clear-focus-a-girl-in)
 
 ---
 
-<a id="prompthero-95438c73a77"></a>
+<a id="prompthero-cd8da2f2364"></a>
 
-## abyssorangemix2\_Hard Portrait Series
+## digital wallpaper portrait of a spartan warrior, n\.\.\.
 
-<a href="https://cdn.prompthero.com/t9kjfaohinwrrsi2nn9jxtxq4979-stable-diffusion-15-abyssorangemix2hard-portrait-series.png"><img src="https://cdn.prompthero.com/t9kjfaohinwrrsi2nn9jxtxq4979-stable-diffusion-15-abyssorangemix2hard-portrait-series.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/c8445gziiwa3t33gw7j8yhvbw3gv-stable-diffusion-xl-base-09-digital-wallpaper-portrait-of-a-spartan-warrior-no-face-gloomy-background-brutal-majestic-dramatic-digital-painting-expressionism-emotionally-profound-close.png"><img src="https://cdn.prompthero.com/c8445gziiwa3t33gw7j8yhvbw3gv-stable-diffusion-xl-base-09-digital-wallpaper-portrait-of-a-spartan-warrior-no-face-gloomy-background-brutal-majestic-dramatic-digital-painting-expressionism-emotionally-profound-close.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-abyssorangemix2_Hard, (greyscale, traditional media, sketch), portrait, 1girl, cover - perfect tone, style of drawing graphics, (Ingres Jean Auguste Dominique), artistic photography 8k, photorealistic concept art, bokeh, soft natural surround, cinematic perfect light, Monochrome style
+digital wallpaper portrait of a spartan warrior, no face, gloomy background, brutal, majestic, dramatic, digital painting, expressionism, emotionally profound, close up, unforgettable, high quality, splatter and drip painting technique
 ```
 
-[Source](https://prompthero.com/prompt/95438c73a77-stable-diffusion-15-abyssorangemix2hard-portrait-series)
+By [@ArtEnthusiast](https://prompthero.com/prompt/cd8da2f2364-stable-diffusion-xl-base-09-digital-wallpaper-portrait-of-a-spartan-warrior-no-face-gloomy-background-brutal-majestic-dramatic-digital-painting-expressionism-emotionally-profound-close)
 
 ---
 
-<a id="prompthero-222752c8117"></a>
+<a id="prompthero-cd10dfb8254"></a>
 
-## Enchanted forest
+## a woman with long red hair in a gold painting, in \.\.\.
 
-<a href="https://cdn.prompthero.com/1h7lx2x3j9jiro5fsf9tf0imfsps-midjourney-52-enchanted-forest.png"><img src="https://cdn.prompthero.com/1h7lx2x3j9jiro5fsf9tf0imfsps-midjourney-52-enchanted-forest.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/fhwspjkxptd3rd4i0iqtk7bcsi-seedream-4-seedream-45-a-woman-with-long-red-hair-in-a-gold-painting-in-the-style-of-charlie-bowater-dark-blue-and-dark.jpeg"><img src="https://cdn.prompthero.com/fhwspjkxptd3rd4i0iqtk7bcsi-seedream-4-seedream-45-a-woman-with-long-red-hair-in-a-gold-painting-in-the-style-of-charlie-bowater-dark-blue-and-dark.jpeg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-Oil painting, enchanted forest,Enchanting descriptions of bubblegum clouds, Mystical woodland with confetti rivers, Bizarrely interdimensional setting with floating tree men, Hilariously enchanting vibes with polka-dotted squirrels, Technical specs of a color-changing paint palette::3 chromatic::3 flower of life::3 ultra wide angle lens::3
+a woman with long red hair in a gold painting, in the style of charlie bowater, dark blue and dark black, michael garmash, comic art, realistic color palette, dark black and beige, soft-focused realism --ar 24:37 --stylize 750 --v 6
 ```
 
-[Source](https://prompthero.com/prompt/222752c8117-midjourney-52-enchanted-forest)
+[Source](https://prompthero.com/prompt/cd10dfb8254-seedream-4-seedream-45-a-woman-with-long-red-hair-in-a-gold-painting-in-the-style-of-charlie-bowater-dark-blue-and-dark)
 
 ---
 
-<a id="prompthero-489903fef50"></a>
+<a id="prompthero-cfe30751643"></a>
 
-## extremely detailed 4k digital painting of lady Dra\.\.\.
+## stunning half body portrait of a beautiful young l\.\.\.
 
-<a href="https://cdn.prompthero.com/ivp4n8usiozm5g0ss01qifc922zb-stable-diffusion-xl-base-09-extremely-detailed-4k-digital-painting-of-lady-dracula-face-cute-but-mischievous-half-body-shot-teeth-sharp-blonde-short-hair.png"><img src="https://cdn.prompthero.com/ivp4n8usiozm5g0ss01qifc922zb-stable-diffusion-xl-base-09-extremely-detailed-4k-digital-painting-of-lady-dracula-face-cute-but-mischievous-half-body-shot-teeth-sharp-blonde-short-hair.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/ckp6mo954wzq2q5hlw3xmb89vikb-stable-diffusion-xl-base-09-stunning-half-body-portrait-of-a-beautiful-young-lady-elegant-black-and-red-colors-minimalism-delicate-ink-lines-intricate-details.png"><img src="https://cdn.prompthero.com/ckp6mo954wzq2q5hlw3xmb89vikb-stable-diffusion-xl-base-09-stunning-half-body-portrait-of-a-beautiful-young-lady-elegant-black-and-red-colors-minimalism-delicate-ink-lines-intricate-details.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-extremely detailed 4k digital painting of lady Dracula, face cute but mischievous, ((half body shot)), teeth sharp, blonde short hair, intricate headgear, uhd, 4k, standing, centered, (lots of fine details), trending on vampire horror movie style, Coppola's Dracula movie, artgerm, greg rutkowski, artstation, pinterest, highly detailed, insanely realistic, ornate, epic realistic, uhd, 4k, award winning photograph, standing, concept art, cinematic lighting, hyper realistic, focused, extreme details, real shadow, dark setting, ultra detailed, highest detail quality, overcast reflection mapping, ultraphotorealistic, movie quality, vfx post production, dramatic shadows, rim light, High detail RAW color art, uhd 8k,  tx ray tracing lighting, spotlight, cinematic shot on Nikon Z9, unreal engine 5, redshift render, 8k
+stunning half body portrait of a beautiful young lady, elegant, black and red colors, minimalism, delicate ink lines, intricate details, 4k, absurdres, high resolution, high quality, oblique angle, by Milo Manara and Russ Mills, unforgettable, detailed illustration, 8k, very intricate
 ```
 
-[Source](https://prompthero.com/prompt/489903fef50-stable-diffusion-xl-base-09-extremely-detailed-4k-digital-painting-of-lady-dracula-face-cute-but-mischievous-half-body-shot-teeth-sharp-blonde-short-hair)
+By [@ArtEnthusiast](https://prompthero.com/prompt/cfe30751643-stable-diffusion-xl-base-09-stunning-half-body-portrait-of-a-beautiful-young-lady-elegant-black-and-red-colors-minimalism-delicate-ink-lines-intricate-details)
 
 ---
 
-<a id="prompthero-833521a8ea8"></a>
+<a id="prompthero-d06c45ad838"></a>
 
-## Wolf, white wolf, in forest setting, snowy forest,\.\.\.
+## Retro-Futuristic, Art Nouveau, Cyberpunk, double e\.\.\.
 
-<a href="https://cdn.prompthero.com/whnwmv7pp4ppo0q228opsnvywol4-midjourney-niji-mode-wolf-white-wolf-in-forest-setting-snowy-forest-concept-art-anime-2d-painting-portrait-full-body-image-dynamic-pose-dynamic.png"><img src="https://cdn.prompthero.com/whnwmv7pp4ppo0q228opsnvywol4-midjourney-niji-mode-wolf-white-wolf-in-forest-setting-snowy-forest-concept-art-anime-2d-painting-portrait-full-body-image-dynamic-pose-dynamic.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/aet5brscouxh98arrr1vk6oi7byf-stable-diffusion-xl-base-09-retro-futuristic-art-nouveau-cyberpunk-double-exposure-two-parts-in-one-art-detailed-splatter-digital-painting-lines-art-acrylic-dynamic.jpg"><img src="https://cdn.prompthero.com/aet5brscouxh98arrr1vk6oi7byf-stable-diffusion-xl-base-09-retro-futuristic-art-nouveau-cyberpunk-double-exposure-two-parts-in-one-art-detailed-splatter-digital-painting-lines-art-acrylic-dynamic.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-Wolf, white wolf, in forest setting, snowy forest, concept art, anime, 2D, painting, portrait, full body image, dynamic pose, dynamic background, --ar 4:7 --s 500 --style expressive --q 2 --niji 5
+Retro-Futuristic, Art Nouveau, Cyberpunk, double exposure. Two parts in one art. Detailed splatter digital painting , lines art,  acrylic, dynamic on a cracked paper, close up. Cyberdemonic old male white-haired Santa and Snow maiden woman close together, portrait, detailed demon face, dynamic pose, light on face shadow play, perfect face, sharp  glowing eyes, in the style of James Jean, Craola, Andy Kehoe, Dorian Vallejo, Damian Lechoszest, Todd Lockwood, DamShelma, stained glass,  storybook illustration, unusual beautiful details, intricated, tiny details masterpiece, high quality, intricated lighting, luminism,
 ```
 
-[Source](https://prompthero.com/prompt/833521a8ea8-midjourney-niji-mode-wolf-white-wolf-in-forest-setting-snowy-forest-concept-art-anime-2d-painting-portrait-full-body-image-dynamic-pose-dynamic)
+[Source](https://prompthero.com/prompt/d06c45ad838-stable-diffusion-xl-base-09-retro-futuristic-art-nouveau-cyberpunk-double-exposure-two-parts-in-one-art-detailed-splatter-digital-painting-lines-art-acrylic-dynamic)
 
 ---
 
-<a id="prompthero-1369399ceae"></a>
+<a id="prompthero-d7f6a76861f"></a>
 
-## A lone red-haired warrior woman with braided hair \.\.\.
+## Santa with rudolph
 
-<a href="https://cdn.prompthero.com/fy487uadvtiir5ylby7hzcho3p7o-flux-flux-11-pro-a-lone-red-haired-warrior-woman-with-braided-hair-and-facial-scars-wearing-soft-hand-drawn-medieval-armor-infused-with.jpg"><img src="https://cdn.prompthero.com/fy487uadvtiir5ylby7hzcho3p7o-flux-flux-11-pro-a-lone-red-haired-warrior-woman-with-braided-hair-and-facial-scars-wearing-soft-hand-drawn-medieval-armor-infused-with.jpg" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/x6yg5kyknjxegaep86vh1k6uzhvw-midjourney-6-santa-with-rudolph.png"><img src="https://cdn.prompthero.com/x6yg5kyknjxegaep86vh1k6uzhvw-midjourney-6-santa-with-rudolph.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-A lone red-haired warrior woman with braided hair and facial scars, wearing soft, hand-drawn medieval armor infused with organic, velvety textures. She walks alongside a fully visible camel across dreamlike dunes made of misty, powdery patterns. The entire scene is illustrated in a hand-drawn style with pastel tones — soft lavender, ivory, and pale silver — interwoven with cloudy, ethereal motifs. Gentle light diffuses throughout the image, creating a luminous glow that wraps the characters in a supernatural calm. The camel is adorned with delicate, symbolic trappings that shimmer faintly in the silver haze. The atmosphere is serene and poetic, with soft contrasts, carefully placed highlights and shadows evoking elegance, reverence, and mystery. The setting is timeless — a quiet, endless desert at dawn or dusk, where silence itself seems sacred. Visual language: refined, spiritual, and dreamlike. Signature: “MorganaPictures”
+artistic illustration art piece, flat, featuring of gorgeous stained glass expression, santa with rudolph of christmas concept, golden ratio, perfection composition, simplify bold line, master piece, matte black with christmas mood background --ar 9:16 --quality 2 --style raw --personalize ue2yzjl --stylize 500 --v 6.1
 ```
 
-[Source](https://prompthero.com/prompt/1369399ceae-flux-flux-11-pro-a-lone-red-haired-warrior-woman-with-braided-hair-and-facial-scars-wearing-soft-hand-drawn-medieval-armor-infused-with)
+By [@Grayve](https://prompthero.com/prompt/d7f6a76861f-midjourney-6-santa-with-rudolph)
 
 ---
 
-<a id="prompthero-2128694b2f1"></a>
+<a id="prompthero-d9fec3a2500"></a>
 
-## Anime-style illustration of a girl with short redd\.\.\.
+## \(masterpiece\), best quality, centered, 2D illustra\.\.\.
 
-<a href="https://cdn.prompthero.com/v1_dbb37adbbfff8d9443b879ff23-chatgpt-image-gpt-image-2-anime-style-illustration-of-a-girl-with-short-reddish-brown-hair-bangs-freckles-and-light-green-eyes-sitting-on-a.jpeg"><img src="https://cdn.prompthero.com/v1_dbb37adbbfff8d9443b879ff23-chatgpt-image-gpt-image-2-anime-style-illustration-of-a-girl-with-short-reddish-brown-hair-bangs-freckles-and-light-green-eyes-sitting-on-a.jpeg" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/73c2e53cztsxzldhcq3zx0cn4pxb-dreamshaper-5-baked-vae-masterpiece-best-quality-centered-2d-illustration-anime-style-expressive-eyes-perfect-face-full-body-cinematic-shot-instagram-able-dynamic-pose.jpg"><img src="https://cdn.prompthero.com/73c2e53cztsxzldhcq3zx0cn4pxb-dreamshaper-5-baked-vae-masterpiece-best-quality-centered-2d-illustration-anime-style-expressive-eyes-perfect-face-full-body-cinematic-shot-instagram-able-dynamic-pose.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-Anime-style illustration of a girl with short reddish-brown hair, bangs, freckles, and light green eyes sitting on a rocky outcropping by the sea, a small open book in her lap. She wears a loose black hoodie and comfortable jeans, her hair gently blowing in the evening breeze. The sun is setting behind distant mountains, casting a golden rim-light around her. The water reflects a rich crimson and gold sunset. Digital painting, magical realism, sharp focus.
+(masterpiece), best quality, centered, 2D illustration, anime style, expressive eyes, perfect face, full body, cinematic shot, instagram able, dynamic pose, clockwork, robot, cybernetic, gears, fix, cybernetic biochemical steampunk 1girl, orange hair, lots of gears background, (epic composition, epic proportion), intricate, professional work, soft shadow, volumetric lighting, ghost in the shell inspired,
 ```
 
-[Source](https://prompthero.com/prompt/2128694b2f1-chatgpt-image-gpt-image-2-anime-style-illustration-of-a-girl-with-short-reddish-brown-hair-bangs-freckles-and-light-green-eyes-sitting-on-a)
+[Source](https://prompthero.com/prompt/d9fec3a2500-dreamshaper-5-baked-vae-masterpiece-best-quality-centered-2d-illustration-anime-style-expressive-eyes-perfect-face-full-body-cinematic-shot-instagram-able-dynamic-pose)
 
 ---
 
-<a id="prompthero-06186649d6e"></a>
+<a id="prompthero-d271b5f9306"></a>
 
-## wallpaper portrait of a legendary ghost knight, po\.\.\.
+## a japanese woman in a raincoat standing on a city \.\.\.
 
-<a href="https://cdn.prompthero.com/2shjriqmjo2jeg8mprjcbud6550m-stable-diffusion-xl-base-09-wallpaper-portrait-of-a-legendary-ghost-knight-powerful-invincible-unstoppable-brutal-epic-composition-digital-painting-expressionism11-dramatic-gloomy-emotionally-profound.png"><img src="https://cdn.prompthero.com/2shjriqmjo2jeg8mprjcbud6550m-stable-diffusion-xl-base-09-wallpaper-portrait-of-a-legendary-ghost-knight-powerful-invincible-unstoppable-brutal-epic-composition-digital-painting-expressionism11-dramatic-gloomy-emotionally-profound.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/khkw8j0wmakt9162as0a6pe3k3oh-flux-flux-11-pro-a-japanese-woman-in-a-raincoat-standing-on-a-city-street-in-anime-style-detailed-symmetric-features-anime-cyberpunk-art.jpg"><img src="https://cdn.prompthero.com/khkw8j0wmakt9162as0a6pe3k3oh-flux-flux-11-pro-a-japanese-woman-in-a-raincoat-standing-on-a-city-street-in-anime-style-detailed-symmetric-features-anime-cyberpunk-art.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-wallpaper portrait of a legendary ghost knight, powerful, invincible, unstoppable, brutal, epic composition, digital painting, (expressionism:1.1), dramatic, gloomy, emotionally profound, volumetric lighting, intense and brooding dark tones, leaving an indelible and haunting impression on psyche, high quality, highres
+a japanese woman in a raincoat standing on a city street in anime style| detailed symmetric features| anime cyberpunk art| cyberpunk 2077| full color manga visual style| anime key visual style| <lora:novelaiLoraForWD15_v10:0.3>| InkPunk768
 ```
 
-By [@ArtEnthusiast](https://prompthero.com/prompt/06186649d6e-stable-diffusion-xl-base-09-wallpaper-portrait-of-a-legendary-ghost-knight-powerful-invincible-unstoppable-brutal-epic-composition-digital-painting-expressionism11-dramatic-gloomy-emotionally-profound)
+[Source](https://prompthero.com/prompt/d271b5f9306-flux-flux-11-pro-a-japanese-woman-in-a-raincoat-standing-on-a-city-street-in-anime-style-detailed-symmetric-features-anime-cyberpunk-art)
 
 ---
 
-<a id="prompthero-9741211c4bc"></a>
+<a id="prompthero-da5f6d3e559"></a>
 
-## Envision a fully body portrait of a very blond hai\.\.\.
+## a vibrant stained glass art piece of one Chinese d\.\.\.
 
-<a href="https://cdn.prompthero.com/ip0w7z9jn6jn82u67t5vx35cmdkv-flux-flux-11-pro-envision-a-fully-body-portrait-of-a-very-blond-haired-richie-rich-male-from-the-comics-and-cadbury-butlein-butler.jpg"><img src="https://cdn.prompthero.com/ip0w7z9jn6jn82u67t5vx35cmdkv-flux-flux-11-pro-envision-a-fully-body-portrait-of-a-very-blond-haired-richie-rich-male-from-the-comics-and-cadbury-butlein-butler.jpg" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/m6oqwhlzdh5891zywjg5ywcsbvep-deliberate-v2-a-vibrant-stained-glass-art-piece-of-one-chinese-dragon-rays-of-sunlight-shine-through-the-window-tiffany-style-day.png"><img src="https://cdn.prompthero.com/m6oqwhlzdh5891zywjg5ywcsbvep-deliberate-v2-a-vibrant-stained-glass-art-piece-of-one-chinese-dragon-rays-of-sunlight-shine-through-the-window-tiffany-style-day.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-Envision a fully body portrait of a very blond haired   Richie rich male from the comics ,    and Cadbury butle(in butler super hero suit) from comics, characters as    super heroes  rising from the ashes, standing on rocky ground  villain, stern look,burning, sharp focus, intricate details, muted colors, looking at viewer, photography, realistic, emotionally profound, highly detailed, soft lighting, 8k, extreme detail, digital painting
+a vibrant stained glass art piece of one Chinese dragon, Rays of sunlight shine through the window, ((Tiffany style)), day lighting, intricate, elegant, dynamic pose, highly detailed, highest quality, 8k, digital painting, sharp focus, cinematic, ultra-high resolution, (brightful colors), <lora:more_details:0.6> <lora:add_detail:0.7>
 ```
 
-[Source](https://prompthero.com/prompt/9741211c4bc-flux-flux-11-pro-envision-a-fully-body-portrait-of-a-very-blond-haired-richie-rich-male-from-the-comics-and-cadbury-butlein-butler)
+[Source](https://prompthero.com/prompt/da5f6d3e559-deliberate-v2-a-vibrant-stained-glass-art-piece-of-one-chinese-dragon-rays-of-sunlight-shine-through-the-window-tiffany-style-day)
 
 ---
 
-<a id="prompthero-9972204c7a2"></a>
+<a id="prompthero-de02ba4bd0e"></a>
 
-## Two young girls \(ethnicity:1\.1\), \(age:1\.0\), \(detai\.\.\.
+## Minimalist and bustling
 
-<a href="https://cdn.prompthero.com/50vpr8x0ed2v3ewhvxbnvxhga4b8-flux-flux-11-pro-two-young-girls-ethnicity11-age10-detailed-clothing13-accessories12-hair-style12-expression11-in-light-colored-pastel-dresses-walking-hand-in-hand.jpg"><img src="https://cdn.prompthero.com/50vpr8x0ed2v3ewhvxbnvxhga4b8-flux-flux-11-pro-two-young-girls-ethnicity11-age10-detailed-clothing13-accessories12-hair-style12-expression11-in-light-colored-pastel-dresses-walking-hand-in-hand.jpg" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/64lg3p1s4fxkcw8jgnsw9g1v0la2-midjourney-niji-mode-minimalist-and-bustling.png"><img src="https://cdn.prompthero.com/64lg3p1s4fxkcw8jgnsw9g1v0la2-midjourney-niji-mode-minimalist-and-bustling.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-Two young girls (ethnicity:1.1), (age:1.0), (detailed clothing:1.3), (accessories:1.2), (hair style:1.2), (expression:1.1)  in light-colored pastel dresses, walking hand-in-hand, along a lightly textured path.  They are surrounded by a meadow bursting with wildflowers of various pastel colors and shades (details:1.2), (color palette:1.2). A light-orange tabby cat is being led by one of the girls, its leash crossing in front of the other girl (detailed fur:1.1), positioned just right behind.  (perspective:1.1) The girls are wearing detailed, flowing dresses; the dresses have delicate patterns and light, muted colors. Their hair is styled in pigtails. The lighting is soft and diffused consistent with an outdoor setting.  (atmospheric lighting: 1.2); The scene is serene (calm atmosphere:1.2), painted in soft pastel oil colors, (style:1.2); oil painting, delicate brush strokes, rich color palette (color palette:1.2), (portrait painting:1.1); photorealistic, detailed; (high detail:1.2) (composition: 1.1), (light and shadow:1.2).
+a gorgerous girl with delicate features, pale white skin, in a fashion suit and colorful fun intricate embellishments and geometric patterns and designs, with a minimalist style of painting, only Chelsea Yellow as the background, the color matching is mainly Chelsea Yellow, white black and red, flat illustrations, minimalist fashion illustration in Memphis --ar 3:4 --niji 5
 ```
 
-[Source](https://prompthero.com/prompt/9972204c7a2-flux-flux-11-pro-two-young-girls-ethnicity11-age10-detailed-clothing13-accessories12-hair-style12-expression11-in-light-colored-pastel-dresses-walking-hand-in-hand)
+[Source](https://prompthero.com/prompt/de02ba4bd0e-midjourney-niji-mode-minimalist-and-bustling)
 
 ---
 
-<a id="prompthero-58601456f31"></a>
+<a id="prompthero-ded17c94d45"></a>
 
-## adorable summerween skull clipart, cute round ivor\.\.\.
+## Tiny miniature workers in uniforms are painting an\.\.\.
 
-<a href="https://cdn.prompthero.com/d54536yio8tcq5ctnai6j387x9-chatgpt-image-gpt-image-2-adorable-summerween-skull-clipart-cute-round-ivory-skull-head-pink-heart-sunglasses-oversized-pink-bow-pastel-beach-halloween-aesthetic-tiny.jpeg"><img src="https://cdn.prompthero.com/d54536yio8tcq5ctnai6j387x9-chatgpt-image-gpt-image-2-adorable-summerween-skull-clipart-cute-round-ivory-skull-head-pink-heart-sunglasses-oversized-pink-bow-pastel-beach-halloween-aesthetic-tiny.jpeg" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/kq8dsi37hhxjbw4dr902dqq58595-flux-flux-11-pro-ultra-tiny-miniature-workers-in-uniforms-are-painting-and-drawing-super-cute-ombre-cute-pink-dragon-on-the-fingernails-maintaining-the.png"><img src="https://cdn.prompthero.com/kq8dsi37hhxjbw4dr902dqq58595-flux-flux-11-pro-ultra-tiny-miniature-workers-in-uniforms-are-painting-and-drawing-super-cute-ombre-cute-pink-dragon-on-the-fingernails-maintaining-the.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-adorable summerween skull clipart, cute round ivory skull head, pink heart sunglasses, oversized pink bow, pastel beach halloween aesthetic, tiny gold sparkles, sweet spooky style, soft watercolor illustration, blush pink aqua and cream palette, kawaii coquette style, isolated on pure white background, transparent PNG look, skull head only, no body, no text
+Tiny miniature workers in uniforms are painting and drawing super cute ombre cute pink dragon on the fingernails, maintaining the nails oversized paint brushes, others polishing with cloths, . They are positioned on ladders and small platforms, working meticulously as if performing dental maintenance on a giant structure. The background is a bold, vibrant red, creating a striking contrast. The scene is surreal yet photorealistic, with cinematic depth of field, ultra-detailed textures, and a whimsical yet professional aesthetic.
 ```
 
-By [@chorlo](https://prompthero.com/prompt/58601456f31-chatgpt-image-gpt-image-2-adorable-summerween-skull-clipart-cute-round-ivory-skull-head-pink-heart-sunglasses-oversized-pink-bow-pastel-beach-halloween-aesthetic-tiny)
+[Source](https://prompthero.com/prompt/ded17c94d45-flux-flux-11-pro-ultra-tiny-miniature-workers-in-uniforms-are-painting-and-drawing-super-cute-ombre-cute-pink-dragon-on-the-fingernails-maintaining-the)
 
 ---
 
-<a id="prompthero-83650132e9d"></a>
+<a id="prompthero-dfc09524286"></a>
 
-## Young Sorceress
+## tarot card with intricate detailed frame around th\.\.\.
 
-<a href="https://cdn.prompthero.com/i5c4ddwlix3g4rq2n3y366f9sjod-stable-diffusion-15-young-sorceress.png"><img src="https://cdn.prompthero.com/i5c4ddwlix3g4rq2n3y366f9sjod-stable-diffusion-15-young-sorceress.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/8m4pqm8re7gnz6kwo60tpcfq44ho-rev-animated-122-tarot-card-with-intricate-detailed-frame-around-the-outside-portrait-of-cyberpunk-head-with-jester-hat-cyberpunk-styled-in-art.png"><img src="https://cdn.prompthero.com/8m4pqm8re7gnz6kwo60tpcfq44ho-rev-animated-122-tarot-card-with-intricate-detailed-frame-around-the-outside-portrait-of-cyberpunk-head-with-jester-hat-cyberpunk-styled-in-art.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-watercolor Illustration of a single girl, young sorceress, from afar, from above, isometric view, ultra detailed, masterpiece, best quality, intricated details, dynamic lighting, Golden Hour, ocean, Cinematic , <lora:add_detail:1>, UHD, HDR, 8K, (Masterpiece:1.5), (best quality:1.5)
+tarot card with intricate detailed frame around the outside, portrait of cyberpunk head with jester hat, cyberpunk, styled in Art Nouveau, insanely detailed, embellishments, high definition, concept art, digital art, vibrant, intricate detailed frame around the outside, detailed, 4K, details, focus, tarot card, detailed, <lora:openjourneyLora_v1:0. 75>| <lora:synthwavepunkLora300:0. 25>| neon light sign in design of face | of gorgeous goddess | detailed gorgeous face | precise lineart | intricate | realistic | studio quality | cinematic | luminescence | character design | concept art | highly detailed | illustration | digital art | digital painting
 ```
 
-By [@ScArecrow23](https://prompthero.com/prompt/83650132e9d-stable-diffusion-15-young-sorceress)
+[Source](https://prompthero.com/prompt/dfc09524286-rev-animated-122-tarot-card-with-intricate-detailed-frame-around-the-outside-portrait-of-cyberpunk-head-with-jester-hat-cyberpunk-styled-in-art)
 
 ---
 
-<a id="prompthero-47839786104"></a>
+<a id="prompthero-e02e8fc8584"></a>
 
-## naruto anime wallpaper, naruto wallpaper, in the s\.\.\.
+## a masterpiece, batgirl/supergirl from dc comic wea\.\.\.
 
-<a href="https://cdn.prompthero.com/61ch67cc7pttc8ndu8uykmp2xr47-midjourney-niji-mode-naruto-anime-wallpaper-naruto-wallpaper-in-the-style-of-cyberpunk-dystopia-light-yellow-and-dark-orange-realistic-oil-paintings-associated.png"><img src="https://cdn.prompthero.com/61ch67cc7pttc8ndu8uykmp2xr47-midjourney-niji-mode-naruto-anime-wallpaper-naruto-wallpaper-in-the-style-of-cyberpunk-dystopia-light-yellow-and-dark-orange-realistic-oil-paintings-associated.png" width="480" alt="After"></a>
+<a href="https://cdn.prompthero.com/erklkhk7nw0k92x16xzhmye4utuv-stable-diffusion-xl-base-09-bat-girl-a-masterpiece-batgirlsupergirl-from-dc-comic-wearing-alternate-yellow-costume-coy-and-alluring-full-body-kim-jung-gi-freedom-soul.jpg"><img src="https://cdn.prompthero.com/erklkhk7nw0k92x16xzhmye4utuv-stable-diffusion-xl-base-09-bat-girl-a-masterpiece-batgirlsupergirl-from-dc-comic-wearing-alternate-yellow-costume-coy-and-alluring-full-body-kim-jung-gi-freedom-soul.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-naruto anime wallpaper, naruto wallpaper, in the style of cyberpunk dystopia, light yellow and dark orange, realistic oil paintings, associated press photo, zigzags, cartoon mis-en-scene, gadgetpunk --ar 9:16 --s 750 --niji 5
+a masterpiece, batgirl/supergirl from dc comic wearing alternate yellow costume, coy and alluring, full body, Kim Jung gi, freedom, soul, digital illustration, comic style, cyberpunk, perfect anatomy, centered, approaching perfection, dynamic, highly detailed, watercolor painting, artstation, concept art, smooth, sharp focus, illustration, art by Carne Griffiths and Wadim Kashin, unique, award winning, masterpiece
 ```
 
-By [@NorthmoorAI](https://prompthero.com/prompt/47839786104-midjourney-niji-mode-naruto-anime-wallpaper-naruto-wallpaper-in-the-style-of-cyberpunk-dystopia-light-yellow-and-dark-orange-realistic-oil-paintings-associated)
+[Source](https://prompthero.com/prompt/e02e8fc8584-stable-diffusion-xl-base-09-bat-girl-a-masterpiece-batgirlsupergirl-from-dc-comic-wearing-alternate-yellow-costume-coy-and-alluring-full-body-kim-jung-gi-freedom-soul)
 
 ---
 
-[1](illustrations.md) · [2](illustrations-2.md) · [3](illustrations-3.md) · [4](illustrations-4.md) · [5](illustrations-5.md) · [6](illustrations-6.md) · **7** · [8](illustrations-8.md) · [9](illustrations-9.md) · [10](illustrations-10.md)
+<a id="prompthero-e7a7e5774c5"></a>
+
+## painting style, illustration of a muscular young m\.\.\.
+
+<a href="https://cdn.prompthero.com/d54qu2aintl40rstxqmw47afh1ad-dalle-3-boxer-painting-style-illustration-of-a-muscular-young-man-with-short-brown-hair-a-tough-and-intense-gaze-and-strong-calloused.jfif"><img src="https://cdn.prompthero.com/d54qu2aintl40rstxqmw47afh1ad-dalle-3-boxer-painting-style-illustration-of-a-muscular-young-man-with-short-brown-hair-a-tough-and-intense-gaze-and-strong-calloused.jfif" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+painting style, illustration of a muscular young man with short brown hair, a tough and intense gaze, and strong, calloused hands, white dragon hoodie. He looks like a seasoned fighter with scars and marks of fight on his face and body. sweat, speed and blur effect, in a dynamic epic action pose, dark boxing club background, in the middle of a fierce battle. in the style of Prokoko, with a focus on bold, expressive brushstrokes and vivid colors. The background can be left to the artist\'s interpretation. The modifier is CarnageStyle, the color is blood_red, and the intensity is 1.6, the lighting is cinematic, the angle is dynamic, the details are extreme
+```
+
+[Source](https://prompthero.com/prompt/e7a7e5774c5-dalle-3-boxer-painting-style-illustration-of-a-muscular-young-man-with-short-brown-hair-a-tough-and-intense-gaze-and-strong-calloused)
+
+---
+
+[1](illustrations.md) · [2](illustrations-2.md) · [3](illustrations-3.md) · [4](illustrations-4.md) · [5](illustrations-5.md) · [6](illustrations-6.md) · **7** · [8](illustrations-8.md)
 
 [← Home](../README.md)

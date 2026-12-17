@@ -6,38 +6,6 @@
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
-<a id="prompthero-696fc7e543a"></a>
-
-## Scene Capsule Night-drenched high-rise vanishes in\.\.\.
-
-<a href="https://cdn.prompthero.com/kgofmr9jf6uvvyvbr1cuv9lelikv-flux-flux-11-pro-scene-capsule-night-drenched-high-rise-vanishes-in-burgundy-fog-a-single-emerald-green-window-up-near-the-cantilevered-penthouse.jpg"><img src="https://cdn.prompthero.com/kgofmr9jf6uvvyvbr1cuv9lelikv-flux-flux-11-pro-scene-capsule-night-drenched-high-rise-vanishes-in-burgundy-fog-a-single-emerald-green-window-up-near-the-cantilevered-penthouse.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-Scene Capsule Night-drenched high-rise vanishes in burgundy fog. A single emerald-green window up near the cantilevered penthouse beams volumetric green light from its insights like an light house, hinting at life long after abandonment. Camera Block Sony A1 | 135 mm f/1.8 GM | ISO 3200 1⁄80 s handheld to keep slight micro-blur Framed low to mid-tower for looming scale; focus locked on green pane. Lighting Block Ambient: deep red sodium haze from street lights below. Key: interior CRT glow (~540 nm) spills through blinds, painting vertical bars on mist. No other sources. Motion & Capture Feel Slow slider creep-in; 24 fps; subtle vertical gate weave to mimic old print scan. Post & Colour Dual tone—Ox-blood reds & toxic-green accents. Blacks crushed to 0 IRE; halation bloom around window; fine 35 mm grain. Vibe Tagline “Uplink confirmed—tower heartbeat after twenty silent years.”
-```
-
-By [@chorlo](https://prompthero.com/prompt/696fc7e543a-flux-flux-11-pro-scene-capsule-night-drenched-high-rise-vanishes-in-burgundy-fog-a-single-emerald-green-window-up-near-the-cantilevered-penthouse)
-
----
-
-<a id="prompthero-715acae1929"></a>
-
-## A squared white eraser in an isometric environment\.\.\.
-
-<a href="https://cdn.prompthero.com/sihyiss4ve9h6ig4atnmg2ext6ab-flux-flux-11-pro-ultra-a-squared-white-eraser-in-an-isometric-environment-resembling-a-massive-rock-formation-tiny-micro-figures-of-people-similar-to.jpg"><img src="https://cdn.prompthero.com/sihyiss4ve9h6ig4atnmg2ext6ab-flux-flux-11-pro-ultra-a-squared-white-eraser-in-an-isometric-environment-resembling-a-massive-rock-formation-tiny-micro-figures-of-people-similar-to.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-A squared white eraser in an isometric environment, resembling a massive rock formation. Tiny micro figures of people, similar to construction workers or miners, are actively working on it. Some are using pickaxes and chisels, carving away small pieces. A few workers are climbing ropes attached to the eraser, and one is standing on scaffolding, directing the operation. The scene has a detailed, miniature city-building aesthetic with a playful yet realistic touch.
-```
-
-[Source](https://prompthero.com/prompt/715acae1929-flux-flux-11-pro-ultra-a-squared-white-eraser-in-an-isometric-environment-resembling-a-massive-rock-formation-tiny-micro-figures-of-people-similar-to)
-
----
-
 <a id="prompthero-778e2e6c341"></a>
 
 ## hyper-realistic \(fabled character tale\) from the d\.\.\.
@@ -323,6 +291,38 @@ High resolution photography interior design, dreamy sunken living room conversat
 ```
 
 By [@robiness](https://prompthero.com/prompt/e8415bd8a23-realistic-vision-v20-v20-high-resolution-photography-interior-design-dreamy-sunken-living-room-conversation-pit-wooden-floor-small-windows-opening-onto-the-garden-bauhaus)
+
+---
+
+<a id="prompthero-f0df67413c5"></a>
+
+## architectural photography, striking architectural \.\.\.
+
+<a href="https://cdn.prompthero.com/fefv5d13nroia49d3uanwp66e1bg-midjourney-6-architectural-photography-striking-architectural-space-interplay-of-geometry-and-light-creates-a-visual-symphony-warm-toned-transparent-panels-cascade-intersecting.png"><img src="https://cdn.prompthero.com/fefv5d13nroia49d3uanwp66e1bg-midjourney-6-architectural-photography-striking-architectural-space-interplay-of-geometry-and-light-creates-a-visual-symphony-warm-toned-transparent-panels-cascade-intersecting.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+architectural photography, striking architectural space interplay of geometry and light creates a visual symphony, warm-toned transparent panels cascade, intersecting with robust wooden steps that double as seating, lending a sense of modernity infused with warmth, the space feels open yet intimate, industrial with exposed ceilings and a blend of raw and polished surfaces that converse in harmony, used camera is Sony α7R IV, paired with a Sony FE 24-70mm f/2.8 GM lens, set to an aperture of f/8 for optimal depth of field and sharpness, shutter speed of 1/125 to freeze the ambient light play, keeping ISO at 100 for the finest image quality, RTX 4090 shader, unreal engine 5, realistic lights, hyper detail, high contrast and highlights, ultra realistic, 16K UHD --ar 9:16 --style raw --stylize 750
+```
+
+By [@Grayve](https://prompthero.com/prompt/f0df67413c5-midjourney-6-architectural-photography-striking-architectural-space-interplay-of-geometry-and-light-creates-a-visual-symphony-warm-toned-transparent-panels-cascade-intersecting)
+
+---
+
+<a id="prompthero-f1e0328b52d"></a>
+
+## very atractive Bulgarian queen, super exposing que\.\.\.
+
+<a href="https://cdn.prompthero.com/eobdawh3mtsjoxnkwg0dswnknawh-imagen-imagen-4-very-atractive-bulgarian-queen-super-exposing-queen-clothes-young-natural-necklace-high-heels-hyper-realistic-8k-skin-imperfections-skin-texture.jpg"><img src="https://cdn.prompthero.com/eobdawh3mtsjoxnkwg0dswnknawh-imagen-imagen-4-very-atractive-bulgarian-queen-super-exposing-queen-clothes-young-natural-necklace-high-heels-hyper-realistic-8k-skin-imperfections-skin-texture.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+very atractive Bulgarian queen, super exposing queen clothes, young, natural, necklace, high heels, hyper realistic, 8k, skin imperfections, skin texture, flirty eyes, in a greek palace, UHD, ULTRA DETAILS . Hyper-realistic.
+```
+
+[Source](https://prompthero.com/prompt/f1e0328b52d-imagen-imagen-4-very-atractive-bulgarian-queen-super-exposing-queen-clothes-young-natural-necklace-high-heels-hyper-realistic-8k-skin-imperfections-skin-texture)
 
 ---
 

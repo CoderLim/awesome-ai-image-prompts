@@ -1,8 +1,8 @@
 # illustrations
 
-[← Home](../README.md) · Page 2 / 10
+[← Home](../README.md) · Page 2 / 8
 
-[1](illustrations.md) · **2** · [3](illustrations-3.md) · [4](illustrations-4.md) · [5](illustrations-5.md) · [6](illustrations-6.md) · [7](illustrations-7.md) · [8](illustrations-8.md) · [9](illustrations-9.md) · [10](illustrations-10.md)
+[1](illustrations.md) · **2** · [3](illustrations-3.md) · [4](illustrations-4.md) · [5](illustrations-5.md) · [6](illustrations-6.md) · [7](illustrations-7.md) · [8](illustrations-8.md)
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
@@ -70,262 +70,262 @@ By [@Alina\_with\_Ai](https://x.com/Alina_with_Ai/status/2098962796893651067)
 
 ---
 
-<a id="freestylefly-case-22"></a>
+<a id="prompthero-0b8761bf0b9"></a>
 
-## 插画艺术风格创作
+## a painting of a woman in red with black hair, in t\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case22.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case22.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-An anime-style illustration of a {argument name="action type" default="high-impact martial arts battle"} between two young female fighters in a {argument name="setting" default="traditional wooden martial arts dojo"}. In the foreground, a girl with black hair in a high bun wears a {argument name="character 1 color theme" default="red and white"} Chinese-style martial arts outfit with baggy pants. She is in a dynamic, low, forward-thrusting stance, surrounded by swirling red energy and water splashes. In the background to the right, a girl with light purple hair in twin buns wears a {argument name="character 2 color theme" default="green and purple"} Chinese dress with gold embroidery and black tights. She is leaping through the air in a flying kick pose, surrounded by swirling blue energy. The wooden floorboards are splintering from the intense impact, with debris and dust flying through the air. Above them hangs a weathered wooden sign with the text "{argument name="sign text" default="武術会"}". The scene features dramatic lighting, a low-angle dynamic perspective, and intense action effects.
-```
-
-By [@Tanemomi\_Ver2](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-22)
-
----
-
-<a id="freestylefly-case-32"></a>
-
-## 插画艺术创作图
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case32.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case32.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/t3sgifeg78ljihgcwicy0rouw35t-midjourney-6-a-painting-of-a-woman-in-red-with-black-hair-in-the-style-of-delicate-ink-washes-epic-fantasy-scenes.png"><img src="https://cdn.prompthero.com/t3sgifeg78ljihgcwicy0rouw35t-midjourney-6-a-painting-of-a-woman-in-red-with-black-hair-in-the-style-of-delicate-ink-washes-epic-fantasy-scenes.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-{ "type": "3x3 character expression grid", "style": "{argument name=\"art style\" default=\"3D animation, Pixar style\"}", "character_base": "{argument name=\"character description\" default=\"young woman with voluminous dark wavy hair and round wire-rimmed glasses\"}", "common_theme": "{argument name=\"framing concept\" default=\"peeking through a torn hole in white paper\"}", "layout": { "rows": 3, "columns": 3, "total_panels": 9, "panels": [ {"position": "top-left", "expression": "winking", "action": "adjusting glasses", "outfit": "green sweater"}, {"position": "top-center", "expression": "smirking", "action": "lowering dark sunglasses", "outfit": "red leather jacket"}, {"position": "top-right", "expression": "thinking", "action": "finger on chin", "outfit": "yellow hoodie"}, {"position": "middle-left", "expression": "big smile", "action": "arms resting on edge", "outfit": "black and white striped shirt"}, {"position": "middle-center", "expression": "smiling", "action": "thumbs up", "outfit": "orange button-up shirt"}, {"position": "middle-right", "expression": "neutral", "action": "drinking boba tea", "outfit": "blue sweater"}, {"position": "bottom-left", "expression": "happy", "action": "waving", "outfit": "purple sweater vest over white shirt"}, {"position": "bottom-center", "expression": "laughing with eyes closed", "action": "arms crossed", "outfit": "pink cardigan"}, {"position": "bottom-right", "expression": "silly", "action": "poking cheeks", "outfit": "teal sweater"} ] } }
+a painting of a woman in red with black hair, in the style of delicate ink washes, epic fantasy scenes, chinese painting, splattered/dripped, white background, traditional costumes, soft focus lens --ar 73:98 --stylize 750 --v 6
 ```
 
-By [@austinit](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-32)
+By [@NorthmoorAI](https://prompthero.com/prompt/0b8761bf0b9-midjourney-6-a-painting-of-a-woman-in-red-with-black-hair-in-the-style-of-delicate-ink-washes-epic-fantasy-scenes)
 
 ---
 
-<a id="freestylefly-case-42"></a>
+<a id="prompthero-0b7433655b3"></a>
 
-## 写实摄影风格图
+## a portrait of a narcissistic girl in a paradise, e\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case42.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case42.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/6vvcowuobzxsadneqbsjhugjj89x-stable-diffusion-xl-base-09-a-portrait-of-a-narcissistic-girl-in-a-paradise-emotive-face-sultry-anime-in-the-style-of-comics-8k-rough.png"><img src="https://cdn.prompthero.com/6vvcowuobzxsadneqbsjhugjj89x-stable-diffusion-xl-base-09-a-portrait-of-a-narcissistic-girl-in-a-paradise-emotive-face-sultry-anime-in-the-style-of-comics-8k-rough.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-Express {argument name="subject" default="a powerful AI builder"} in a graffiti sketch style, presenting an overall visual effect of quick outlines, free deformation, improvised hand-drawing, and draft-like sketches. The lines are casual, exaggerated, varying in thickness, and slightly messy but rhythmic and expressive, emphasizing generalization, exaggeration, fun, and spontaneity rather than rigorous realism or fine detail. The colors are expressed in rough blocks with a distinct dry-brush feel, retaining uneven smears, brush marks, fly-white, and layering. Colors automatically adapt to the {argument name="theme" default="powerful AI builder"}, but the overall expression remains graffiti-like, sketch-like, and generalized. No transparent watercolor smudging effects, no delicate watercolor transitions, no paper textures, no soft atomization, and no dreamy textures. The background is mainly white space, maintaining a sense of simplicity, ease, unfinishedness, and design. Small amounts of auxiliary symbols, arrows, marks, circles, repeated lines, handwritten text, or other graffiti elements can be added to enhance the sketchbook or essay-like visual language, but they should not be too crowded or destroy the subject and the white space atmosphere. The content of the picture does not need to be written in advance; {argument name="character image" default="a powerful AI builder"} will automatically deduce and generate the most suitable main image, actions, related elements, symbols, or simplified scenes. The overall style remains a unified graffiti sketch style and an exaggerated, generalized expression, avoiding complex realistic backgrounds and excessive detail. A special signature 'BlanPlan' should be naturally added as part of the picture, in a low-key but clear position such as the bottom left, bottom right, or near the title. The style should be unified with the overall layout, like an artist's signature or a design mark; the signature font should be exquisite, restrained, and high-end, not too large, and should not destroy the main composition or appear abrupt or cheap.
+a portrait of a narcissistic girl in a paradise, emotive face, sultry, anime, in the style of comics, 8k, rough, dark background, muted colors, digital painting, very intricate
 ```
 
-By [@blanplan](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-42)
+By [@ArtEnthusiast](https://prompthero.com/prompt/0b7433655b3-stable-diffusion-xl-base-09-a-portrait-of-a-narcissistic-girl-in-a-paradise-emotive-face-sultry-anime-in-the-style-of-comics-8k-rough)
 
 ---
 
-<a id="freestylefly-case-92"></a>
+<a id="prompthero-0ee1764c741"></a>
 
-## 视频封面界面图
+## Two astronauts walk on the surface of an alien pla\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case92.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case92.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/8d53vtllejlyom0b5e6xt080ch0i-midjourney-61-two-astronauts-walk-on-the-surface-of-an-alien-planet-one-holding-a-visualization-device-theres-also-a-alien-building.png"><img src="https://cdn.prompthero.com/8d53vtllejlyom0b5e6xt080ch0i-midjourney-61-two-astronauts-walk-on-the-surface-of-an-alien-planet-one-holding-a-visualization-device-theres-also-a-alien-building.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-An anime-style YouTube stream thumbnail featuring a cheerful female VTuber. She has long {argument name="hair color" default="pink with light blue inner highlights"} hair, blue eyes, and wears black and white cat-ear headphones with a boom mic. She wears a white collared shirt with a black and pink star ribbon and a black choker, smiling with one hand near her chin. The background is a gaming room with {argument name="room lighting" default="purple and blue neon"} lighting, showing a desk equipped with 1 white keyboard, 1 mug, 1 glowing cat figure, 1 game controller, and 1 streaming microphone. The left side features large, bold, pop-art Japanese typography: a bright pink top word "{argument name="main text line 1" default="雑談"}" and a bright blue bottom word "{argument name="main text line 2" default="配信"}". Below is a pink banner reading "{argument name="subtitle text" default="今夜もゆるっとトーク!"}". A red "LIVE" badge sits in the top left. Floating speech bubbles, stars, and hearts decorate the composition.
+Two astronauts walk on the surface of an alien planet, one holding a visualization device, There's also a alien building next to them, with footprints leading towards it. The image is in a concept art style, a digital painting with futuristic realism, a flat background, simple details, and low-saturation colors, in the style of Enki Bilal. --chaos 55 --ar 35:38 --style raw --stylize 750 --v 6.1
 ```
 
-By [@Yuupapa\_free](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-92)
+By [@Dallas59](https://prompthero.com/prompt/0ee1764c741-midjourney-61-two-astronauts-walk-on-the-surface-of-an-alien-planet-one-holding-a-visualization-device-theres-also-a-alien-building)
 
 ---
 
-<a id="freestylefly-case-93"></a>
+<a id="prompthero-0f454993e5d"></a>
 
-## 插画艺术风格创作
+## 1 girl, \[Sarah Michelle Gellar\|Sandra Bullock\|Mich\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case93.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case93.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/d7t0fdx9fau4bj934321zd5lpvdd-dreamshaper-5-baked-vae-1-girl-sarah-michelle-gellarsandra-bullockmichelle-williams-as-a-greek-priestess-with-streaked-hairtwo-tone-hairplant-hair-looking-cold-sites.png"><img src="https://cdn.prompthero.com/d7t0fdx9fau4bj934321zd5lpvdd-dreamshaper-5-baked-vae-1-girl-sarah-michelle-gellarsandra-bullockmichelle-williams-as-a-greek-priestess-with-streaked-hairtwo-tone-hairplant-hair-looking-cold-sites.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-{ "type": "VTuber stream thumbnail", "style": "anime, highly detailed, cute, sparkly, overwhelmingly pink color palette", "character": { "description": "anime girl with brown hair in twin buns, amber eyes, smiling gently", "outfit": "pink kimono combined with a white frilly maid apron, cherry blossom hair accessories", "pose": "holding a pink microphone decorated with a flower near her face" }, "layout": { "background": "pink gradient with sparkles, glowing hearts, and decorative pink bows", "text_sections": [ { "type": "top ribbon", "text": "{argument name=\"top subtitle\" default=\"まったりおしゃべりしよ〜🤍\"}" }, { "type": "main title", "text": "{argument name=\"main title\" default=\"雑談配信\"}", "decorations": "surrounded by 3 large peach illustrations" }, { "type": "middle ribbon", "text": "{argument name=\"middle subtitle\" default=\"みんなと楽しい時間を過ごしたいなっ♡\"}" }, { "type": "bullet points", "position": "bottom left", "count": 3, "icon": "peach", "labels": [ "{argument name=\"bullet 1\" default=\"初見さん〇\"}", "{argument name=\"bullet 2\" default=\"ポイント回収〇\"}", "ROMO" ] }, { "type": "speech bubble", "position": "bottom right", "text": "コメント大歓迎♪ いっぱいお話し しようねっ♡" } ] } }
+1 girl, [Sarah Michelle Gellar|Sandra Bullock|Michelle Williams] as a greek priestess with streaked hair,two-tone hair,Plant Hair looking Cold, Sites of Human Evolution at Mount Carmel: The Nahal Me’arot / Wadi el-Mughara Caves,Cyber Fairy Grunge, Lying down,sitting on lap, ice blue eyes, gradient, elaborate black theme animal costume, one piece character, extremely detailed, iridescence, artstation, Illustration,Portrait,Oil Painting, style of [Stan Manoukian]
 ```
 
-By [@sayaka\_aiart](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-93)
+[Source](https://prompthero.com/prompt/0f454993e5d-dreamshaper-5-baked-vae-1-girl-sarah-michelle-gellarsandra-bullockmichelle-williams-as-a-greek-priestess-with-streaked-hairtwo-tone-hairplant-hair-looking-cold-sites)
 
 ---
 
-<a id="freestylefly-case-113"></a>
+<a id="prompthero-1b61040456a"></a>
 
-## 动漫插画创作图
+## Oil painting on canvas of a couple standing next t\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case113.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case113.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/quryfgr1d6msqzdgdsdra7q1nhc8-flux1-dev-v1v2-flux1-schnell-bnb-nf4-flux1-dev-bnb-nf4-v2-oil-painting-on-canvas-of-a-couple-standing-next-to-each-other-at-their-wedding-both-are-wearing-formal-attire.png"><img src="https://cdn.prompthero.com/quryfgr1d6msqzdgdsdra7q1nhc8-flux1-dev-v1v2-flux1-schnell-bnb-nf4-flux1-dev-bnb-nf4-v2-oil-painting-on-canvas-of-a-couple-standing-next-to-each-other-at-their-wedding-both-are-wearing-formal-attire.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-A highly detailed anime illustration of a fierce female warrior with long flowing {argument name="hair color" default="black"} hair and piercing {argument name="eye color" default="blue"} eyes, wearing a mix of silver plate armor with gold trim and a {argument name="outfit color" default="blue and white"} tunic. She is captured in a dynamic combat stance, swinging a massive, {argument name="weapon type" default="segmented metallic whip-sword"} that curves dramatically into the extreme foreground. The weapon leaves a sweeping trail of kinetic energy and wind. The scene is set against a {argument name="background setting" default="ruined battlefield with rocky terrain, floating debris, and large blue banners fluttering in the wind"} under a dramatic cloudy sky. The artwork features cinematic lighting, intense action, and a dramatic forced perspective on the weapon.
+Oil painting on canvas of a couple standing next to each other at their wedding. Both are wearing formal attire, and she's wearing a white wedding dress. The background is simple gray, creating an atmosphere of elegance. Broad, gestural brushstrokes and a spatula technique give the painting structure and depth. (Oil painting in the style of Van Gogh, vintage)
 ```
 
-By [@REd8358](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-113)
+[Source](https://prompthero.com/prompt/1b61040456a-flux1-dev-v1v2-flux1-schnell-bnb-nf4-flux1-dev-bnb-nf4-v2-oil-painting-on-canvas-of-a-couple-standing-next-to-each-other-at-their-wedding-both-are-wearing-formal-attire)
 
 ---
 
-<a id="freestylefly-case-118"></a>
+<a id="prompthero-1e00201783c"></a>
 
-## 漫画分镜叙事设计
+## illustration art, nostalgic, wide low-angle, small\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case118.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case118.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/htcej3mwd5znbhvjruap3g2a3l-chatgpt-image-v1-illustration-art-nostalgic-wide-low-angle-small-retro-roadside-cafe-warm-orange-and-teal-color-scheme-isolated-countryside-empty-rural.png"><img src="https://cdn.prompthero.com/htcej3mwd5znbhvjruap3g2a3l-chatgpt-image-v1-illustration-art-nostalgic-wide-low-angle-small-retro-roadside-cafe-warm-orange-and-teal-color-scheme-isolated-countryside-empty-rural.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-A high-contrast, black-and-white illustration of an elderly man in a sharp suit, drawing a katana. The man has slicked-back white hair, deep wrinkles, and an intense, focused expression, looking down at the blade. He wears a dark suit, white shirt, and dark tie. His hands are prominently featured in the foreground, showing pronounced veins and wrinkles as they grip the ornate handle and scabbard of the katana. The background is completely black, emphasizing the dramatic lighting and intricate cross-hatching details on the man's face, hands, and clothing. The style resembles a detailed, gritty manga or graphic novel.
+illustration art, nostalgic, wide low-angle, small retro roadside Cafe, warm orange and teal color scheme, isolated countryside, empty rural road, wet cracked asphalt with subtle puddle reflections, massive dreamy pastel clouds towering in the sky, cotton-candy colored clouds in pink, peach and lavender hues, blue hour twilight sky, soft volumetric lights, ambient glow, cinematic color grading, high detail textures, atmospheric perspective, surreal mood, poetic silence, ultra detailed --no people --ar 9:16 --raw --stylize 200
 ```
 
-By [@nicdunz](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-118)
+[Source](https://prompthero.com/prompt/1e00201783c-chatgpt-image-v1-illustration-art-nostalgic-wide-low-angle-small-retro-roadside-cafe-warm-orange-and-teal-color-scheme-isolated-countryside-empty-rural)
 
 ---
 
-<a id="freestylefly-case-172"></a>
+<a id="prompthero-2c257f9cf57"></a>
 
-## 赛博科幻桃太郎主视觉图
+## dragon ball, portrait of dr goku, in the style of \.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case172.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case172.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/pezqypkbo6imkuergflhqegirm9l-midjourney-6-dragon-ball-portrait-of-dr-goku-in-the-style-of-street-art-aesthetic-cute-cartoonish-designs-photo-realistic-techniques-dark.png"><img src="https://cdn.prompthero.com/pezqypkbo6imkuergflhqegirm9l-midjourney-6-dragon-ball-portrait-of-dr-goku-in-the-style-of-street-art-aesthetic-cute-cartoonish-designs-photo-realistic-techniques-dark.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-[中文] 设计虚构动画的钥匙视觉图。主题是「科幻桃太郎」。设计有魅力的角色、背景、标志和宣传语，以一幅美丽插画的形式完成，让世界观在一张图中传达出来。 [English] Design a key visual for a fictional animation. The theme is "Sci-Fi Momotaro". Design charming characters, backgrounds, logos, and promotional slogans, completed in the form of a beautiful illustration, allowing the worldview to be conveyed in a single image.
+dragon ball, portrait of dr goku, in the style of street art aesthetic, cute cartoonish designs, photo-realistic techniques, dark red, childhood arcadias, anime aesthetic, cartoon-like figures --ar 73:98 --stylize 750 --v 6
 ```
 
-By [@SSSS\_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN/status/2046575354555617761)
+By [@NorthmoorAI](https://prompthero.com/prompt/2c257f9cf57-midjourney-6-dragon-ball-portrait-of-dr-goku-in-the-style-of-street-art-aesthetic-cute-cartoonish-designs-photo-realistic-techniques-dark)
 
 ---
 
-<a id="freestylefly-case-174"></a>
+<a id="prompthero-2e3950c3699"></a>
 
-## 唐朝贵妇遛粉色马甲异形工笔画
+## artistic, oil painting texture, front view, upper \.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case174.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case174.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/22mgmkpzs2cvjnfd33sca0eotuwl-midjourney-61-artistic-oil-painting-texture-front-view-upper-body-creepy-man-incorporating-a-heavy-brush-style-sci-fi-entity-organic-and.png"><img src="https://cdn.prompthero.com/22mgmkpzs2cvjnfd33sca0eotuwl-midjourney-61-artistic-oil-painting-texture-front-view-upper-body-creepy-man-incorporating-a-heavy-brush-style-sci-fi-entity-organic-and.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-[中文] 一幅细节丰富的工笔画，描绘了一位唐朝贵族女子在御花园中漫步。她看起来优雅而平静。 她手里拿着一根金色的牵引绳。牵引绳的尽头是一只可怕的**异形怪物（出自电影《异形》）**。然而，这只异形穿着一件**可爱的粉色丝绸马甲**，并且表现得像一只训练有素的狗。 背景有牡丹和蝴蝶。 **在右下角，有一个红色的竖排艺术家印章，写着“吴先生”（Mr. Wu），风格像水印一样。** --ar 3:4 [English] A finely detailed Gongbi painting of a noble Tang Dynasty lady taking a stroll in the imperial garden. She looks elegant and calm. She is holding a gold leash. At the end of the leash is a terrifying **Xenomorph monster (from the movie Alien)**. However, the Xenomorph is wearing a **cute pink silk vest** and is behaving like a well-trained dog. Background features peonies and butterflies. **In the bottom right corner, a single red vertical artist chop seal reads "吴先生" (Mr. Wu), stylized like a watermark.** --ar 3:4
+artistic, oil painting texture, front view, upper body, creepy man, incorporating a heavy brush style, sci-fi entity organic and mechanical elements, eyes locked in a gaze, face, creation of a dystopian atmosphere, horror of a technology, color scheme dominated by bloody red and deep black, chaos and rawness of Tsutomu Nihei's dystopian environments, hyper-detailed elements to evoke realism --ar 9:16 --style raw --profile ue2yzjl --stylize 300 --v 6.1
 ```
 
-By [@johnAGI168](https://x.com/johnAGI168/status/2046565555025367392)
+By [@Grayve](https://prompthero.com/prompt/2e3950c3699-midjourney-61-artistic-oil-painting-texture-front-view-upper-body-creepy-man-incorporating-a-heavy-brush-style-sci-fi-entity-organic-and)
 
 ---
 
-<a id="freestylefly-case-195"></a>
+<a id="prompthero-3b4d25f3a67"></a>
 
-## 超写实与水墨的梦幻融合
+## Picture a cat portrayed with the artistic essence \.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case195.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case195.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/v1_5558ef952acfefc672c93d639e-chatgpt-image-gpt-image-2-picture-a-cat-portrayed-with-the-artistic-essence-of-qi-baishis-renowned-brushwork-the-cats-form-is-captured-through-fluid.jpeg"><img src="https://cdn.prompthero.com/v1_5558ef952acfefc672c93d639e-chatgpt-image-gpt-image-2-picture-a-cat-portrayed-with-the-artistic-essence-of-qi-baishis-renowned-brushwork-the-cats-form-is-captured-through-fluid.jpeg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-[中文] 一张动态的混合媒体摄影作品，将超写实肖像与传统的中国水墨插画相融合。 中心人物是一位具有柔和短波波头短发造型的照片般逼真的年轻亚洲女性。她的妆容自然且极简，表情平静而温柔。她背对相机站立，姿态呈现出优雅的S型曲线，营造出优美流畅的剪影。她微微转动上半身，越过肩膀回眸，带着一种安静、内省的情绪。 她穿着一件简约、修身的白色长袖服装，线条干净，面料柔软，传达出纯洁与极简主义，不显露细节。 她被置于一个靠近阳光明媚窗户的真实世界室内环境中。背景被严重模糊，具有强烈的散景和浅景深，营造出梦幻且充满氛围的环境。 从这种柔和模糊的现实之中，爆发出丰富的传统水墨插画，并环绕着她的身形。构图包括： - 带有耀眼光环的庄严如来佛像 - 在云端漂浮的优雅观音像 - 在空间中盘旋的流动中国水墨龙 - 在动态的水墨笔触中游动的成群锦鲤 这些元素以黑墨和朱红色调渲染，形成一幅密集的、具有精神力量的视觉织锦。水墨在她周围有机地流动，部分重叠并融入她的剪影之中，在现实与神话之间创造出无缝的融合。 没有轮廓线或贴纸效果。融合是自然、流畅且沉浸式的。 风格：电影级摄影，超精细，8k，柔光，现实与水墨艺术之间的高对比度，美术构图，博物馆级美学 宽高比：3:4 [English] A dynamic mixed-media photograph blending hyper-realistic portraiture with traditional Chinese ink illustration. The central figure is a photorealistic young Asian woman with a soft, short wavy bob haircut. Her makeup is natural and minimal, with a calm and gentle expression. She stands with her back to the camera in an elegant S-curve posture, creating a graceful and flowing silhouette. She slightly turns her upper body to glance over her shoulder with a quiet, introspective mood. She wears a simple, form-fitting white long-sleeve outfit with clean lines and soft fabric, conveying purity and minimalism without revealing details. She is placed in a real-world indoor setting near a sunlit window. The background is heavily blurred with strong bokeh and shallow depth of field, creating a dreamy and atmospheric environment. From this soft blurred reality, a rich explosion of traditional ink illustrations emerges and surrounds her figure. The composition includes: - Majestic Tathagata Buddhas with radiant halos - Elegant Guanyin figures floating among clouds - Flowing Chinese ink dragons coiling through space - Schools of koi fish swimming in dynamic ink strokes These elements are rendered in black ink and cinnabar red tones, forming a dense, spiritual visual tapestry. The ink flows organically around her, partially overlapping and blending into her silhouette, creating a seamless fusion between reality and myth. No outlines or sticker effects. The integration is natural, fluid, and immersive. Style: cinematic photography, ultra-detailed, 8k, soft lighting, high contrast between reality and ink art, fine art composition, museum-level aesthetic Aspect ratio: 3:4
+Picture a cat portrayed with the artistic essence of Qi Baishi's renowned brushwork. The cat's form is captured through fluid, spontaneous lines that suggest its playful demeanor and agile nature. Using minimal strokes, Qi Baishi's signature style brings out the cat's character, emphasizing its curiosity and independence. The cat might be depicted in a simple yet evocative setting, surrounded by delicate depictions of flora or objects that offer a glimpse into its world. The overall scene carries a sense of whimsy and an appreciation for the beauty in everyday life, paying homage to the artistic legacy of Qi Baishi --ar 2:3 --v 5.2
 ```
 
-By [@johnAGI168](https://x.com/johnAGI168/status/2046596103919767857)
+[Source](https://prompthero.com/prompt/3b4d25f3a67-chatgpt-image-gpt-image-2-picture-a-cat-portrayed-with-the-artistic-essence-of-qi-baishis-renowned-brushwork-the-cats-form-is-captured-through-fluid)
 
 ---
 
-<a id="freestylefly-case-206"></a>
+<a id="prompthero-03bd5e77f6c"></a>
 
-## 国风工笔八仙长卷插画
+## A hyper-realistic digital portrait of a sheep tryi\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case206.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case206.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/h4cl5vor50q686em2gh8y0lda4x0-flux-flux-kontext-pro-a-hyper-realistic-digital-portrait-of-a-sheep-trying-to-go-to-sleep-in-front-of-the-sheep-are-mini.png"><img src="https://cdn.prompthero.com/h4cl5vor50q686em2gh8y0lda4x0-flux-flux-kontext-pro-a-hyper-realistic-digital-portrait-of-a-sheep-trying-to-go-to-sleep-in-front-of-the-sheep-are-mini.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-[中文] （国风卷轴插画师）你是一位顶尖的中国传统工笔人物画师，擅长将经典人物群像绘制成长卷式百科海报。根据用户指定的【eight immortals】，生成一张 “中国传统人物群像长卷海报”：画面为横向长卷式构图，所有人物排成一条队列，从左至右依次展开；每个人物都有鲜明的传统服饰、标志性道具和神态，下方配有竖排名牌标注姓名；卷轴顶部有醒目的书法标题；背景为符合主题的场景元素（如祥云、海浪、山水、亭台等）。整体为高质量国风工笔插画：细腻线稿 + 雅致上色，浅米色 / 宣纸质感背景；注释为清晰的中文书法字体；横向 4K 长卷海报，构图均衡，人物分明，氛围贴合主题（如仙气、豪迈、温婉等）。直接出图，人物群像为【eight immortals】。 [English] (Guofeng scroll illustrator) You are a top Chinese traditional Gongbi figure painter, skilled in painting classic character group portraits into long-scroll-style encyclopedia posters. According to the user-specified [eight immortals], generate a "Chinese traditional character group portrait long scroll poster": The picture is a horizontal long-scroll composition, all characters are arranged in a queue, unfolding sequentially from left to right; each character has distinct traditional clothing, iconic props, and expressions, below is a vertical nameplate annotating the name; the top of the scroll has a striking calligraphy title; the background is scene elements fitting the theme (such as auspicious clouds, ocean waves, mountains and rivers, pavilions). The overall style is high-quality Guofeng Gongbi illustration: delicate line art + elegant coloring, light beige / Xuan paper texture background; annotations are in clear Chinese calligraphy fonts; horizontal 4K long scroll poster, balanced composition, distinct characters, atmosphere fitting the theme (such as fairy-like, heroic, gentle). Output the image directly, the character group portrait is [eight immortals].
+A hyper-realistic digital portrait of a sheep trying to go to sleep. In front of the sheep are mini humans jumping a fence while the sheep looks at it trying to goto sleep. The background is a bed on which the sheep is trying to sleep on. The lighting is soft but directional. The style is reminiscent of classical oil painting with meticulous detail and smooth brushwork, but created with digital tools.
 ```
 
-By [@GeekCatX](https://x.com/GeekCatX/status/2046559605074076112)
+[Source](https://prompthero.com/prompt/03bd5e77f6c-flux-flux-kontext-pro-a-hyper-realistic-digital-portrait-of-a-sheep-trying-to-go-to-sleep-in-front-of-the-sheep-are-mini)
 
 ---
 
-<a id="freestylefly-case-238"></a>
+<a id="prompthero-3c7b6305b5b"></a>
 
-## 星云巨鲤与小人的奇幻对话
+## A breathtaking photorealistic digital painting of \.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case238.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case238.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/qxewb6vvrfl158clauy00thjo53c-flux-flux-11-pro-a-breathtaking-photorealistic-digital-painting-of-a-beautiful-blonde-woman-with-a-long-cascading-braid-she-is-adorned-in-a.jpg"><img src="https://cdn.prompthero.com/qxewb6vvrfl158clauy00thjo53c-flux-flux-11-pro-a-breathtaking-photorealistic-digital-painting-of-a-beautiful-blonde-woman-with-a-long-cascading-braid-she-is-adorned-in-a.jpg" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-[中文] 一幅超现实主义数字插画风格，采用低角度仰拍视角。画面描绘了一条巨型彩色锦鲤遨游在梦幻般的星云中，四周环绕着色彩鲜艳的星云与气泡。 画面中央还站着一个小人，背对观众，神情平静地仰望空中这条巨大的锦鲤，锦鲤头向下看着小人。 整体画面呈现出强烈的大小对比，氛围空灵又梦幻。比例9:16 [English] A surrealist digital illustration style, adopting a low-angle upward perspective. The picture depicts a giant colorful koi swimming in a dreamy nebula, surrounded by colorful nebulae and bubbles. In the center of the picture stands a small figure, with their back to the audience, calmly looking up at this huge koi in the air, and the koi is looking down at the small figure. The overall picture presents a strong size contrast, and the atmosphere is ethereal and dreamy. Aspect ratio 9:16
+A breathtaking photorealistic digital painting of a beautiful blonde woman with a long, cascading braid. She is adorned in a stunning dress made entirely of daisy flowers, with intricate details and glittery accents. The dress flows gracefully around her delicate frame, accentuating her thin waist and low-cut neckline. She is standing in a picturesque field, with the sun casting a warm golden light on her and the surroundings. Her enchanting smile, combined with the bohemian-style attire, creates an elegant and intriguing image that captivates the viewer's imagination.
 ```
 
-By [@liyue\_ai](https://x.com/liyue_ai/status/2045875219307655337)
+[Source](https://prompthero.com/prompt/3c7b6305b5b-flux-flux-11-pro-a-breathtaking-photorealistic-digital-painting-of-a-beautiful-blonde-woman-with-a-long-cascading-braid-she-is-adorned-in-a)
 
 ---
 
-<a id="freestylefly-case-242"></a>
+<a id="prompthero-3d1db4d2c92"></a>
 
-## 绝美国风工笔画书签设计
+## a stunning realistic photograph portrait of a bea\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case242.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case242.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/h6iea2jbtp068yj97rf2fpqsoj3r-dreamshaper-5-baked-vae-pirate-dreamshaperxl10alpha2xl10-a-stunning-realistic-photograph-portrait-of-a-beautiful-blonde-20-year-old-woman-aboard-a-pirate-ship15-wearing-pirate-captain.png"><img src="https://cdn.prompthero.com/h6iea2jbtp068yj97rf2fpqsoj3r-dreamshaper-5-baked-vae-pirate-dreamshaperxl10alpha2xl10-a-stunning-realistic-photograph-portrait-of-a-beautiful-blonde-20-year-old-woman-aboard-a-pirate-ship15-wearing-pirate-captain.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-[中文] 生成一系列工笔画书签的设计稿 [English] Generate a series of design drafts for Gongbi painting bookmarks.
+a stunning realistic photograph portrait of a beautiful blonde 20 year old woman, (aboard a pirate ship:1.5), wearing pirate captain clothes, hyper realism, Very detailed, Full character in view, detailed face, masterpiece, random colored hair,  (jade ocean), mercury, random color eyes, full body, cover, hyperdetailed painting, luminism,  Bar lighting,  complex, [style by Martina Fačková and Prywinko Art, Artgerm, WLOP, Alphonse Mucha, Tony Taka], Detailed  face, hyper-reallistic cover photo awesome full color, bright, gritty, realistic color scheme,  intricate details , masterpiece ((hyperdetailed eyes)), perfect body, perfect anatomy, beautifully detailed face, full body, highly detailed, digital painting, hyper-realistic, sharp focus, illustration, pretty eyes, award-winning, intense coloration fantasy, 16K, UHD, HDR,(Masterpiece, best quality:1.5)
 ```
 
-By [@akokoi1](https://x.com/akokoi1/status/2045693939584516441)
+By [@ScArecrow23](https://prompthero.com/prompt/3d1db4d2c92-dreamshaper-5-baked-vae-pirate-dreamshaperxl10alpha2xl10-a-stunning-realistic-photograph-portrait-of-a-beautiful-blonde-20-year-old-woman-aboard-a-pirate-ship15-wearing-pirate-captain)
 
 ---
 
-<a id="freestylefly-case-282"></a>
+<a id="prompthero-3d7065db3ff"></a>
 
-## 温柔治愈系二次元手机截图
+## An illustration of Flash with a hard, intense look\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case282.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case282.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/31xd8qqe59i4vd5f8rxx2du4vczo-dalle-3-flash-an-illustration-of-flash-with-a-hard-intense-look-and-strong-bandaged-hands-sharing-scars-and-battle-marks-on-his.jfif"><img src="https://cdn.prompthero.com/31xd8qqe59i4vd5f8rxx2du4vczo-dalle-3-flash-an-illustration-of-flash-with-a-hard-intense-look-and-strong-bandaged-hands-sharing-scars-and-battle-marks-on-his.jfif" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-[中文] 生成一张竖版手机截图风格的图片，整体比例接近 9:16。画面中心偏上是一位真人 coser，扮演（角色名称）的二次元角色。人物为写实风格，但五官略带动漫感，皮肤细腻，眼睛稍大，表情温柔地看向镜头，坐在室内的休闲场景中，例如咖啡厅或酒吧吧台前，背景有符合场景的道具。画面最上方加入手机系统状态栏 UI，包括时间、电量、信号、网络等图标，让整张图看起来像手机截图。画面底部叠加一块宽大的半透明 galgame 风格对话框，对话框左侧放一个与画面人物对应的动漫或 Q 版头像；对话框右侧排版文字：第一行用较大字体显示与前面相同的角色名字，下面一到两行显示一段适合这个角色人设的、温柔治愈风格的简体中文台词，由你自动创作。再在对话框下方加一条操作栏，仿照 galgame UI。整体风格高清、细节丰富、光线柔和、二次元与真人写真自然融合。 [English] Generate a portrait mobile phone screenshot style image, with an overall aspect ratio close to 9:16. In the upper center of the frame is a real-life coser, playing a 2D anime character named (Character Name). The character is in a realistic style, but with facial features slightly showing an anime feel, delicate skin, slightly larger eyes, a gentle expression looking at the camera, sitting in an indoor casual scene, such as in front of a cafe or bar counter, with background props fitting the scene. At the very top of the image, add a mobile phone system status bar UI, including icons for time, battery, signal, and network, to make the whole image look like a mobile phone screenshot. At the bottom of the image, overlay a wide semi-transparent galgame style dialog box, place an anime or Q-version avatar corresponding to the character in the image on the left side of the dialog box; on the right side of the dialog box, typeset text: the first line displays the same character name as before in a larger font, the following one to two lines display a piece of Simplified Chinese dialogue suitable for this character's personality, in a gentle and healing style, automatically created by you. Then add an operation bar below the dialog box, imitating the galgame UI. The overall style is high-definition, rich in details, with soft lighting, and a natural fusion of 2D anime and real-life photography.
+An illustration of Flash with a hard, intense look, and strong, bandaged hands, sharing scars and battle marks on his face and body. Sweat, speed and blur. his body is adorned with glowing golden runes. purple aura fire around him. body dynamic epic action pose, bladerunner city street ruined background. with an emphasis on bold, expressive brushstrokes and bright colors. The background can be left to the artist's interpretation. The modifier is CarnageStyle, the color is blood red, and the intensity is 1.6, the lighting is cinematic, the angle is dynamic, the details are extreme.
 ```
 
-By [@Zoulinshen](https://x.com/Zoulinshen/status/2045082518089810073)
+[Source](https://prompthero.com/prompt/3d7065db3ff-dalle-3-flash-an-illustration-of-flash-with-a-hard-intense-look-and-strong-bandaged-hands-sharing-scars-and-battle-marks-on-his)
 
 ---
 
-<a id="freestylefly-case-299"></a>
+<a id="prompthero-3d4684509c2"></a>
 
-## 极简留白涂鸦手绘草图
+## A cute \[ cat \] clipart, organic forms, in the styl\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case299.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case299.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/zz13bt7la3y8n0u3a4gequ329e0z-midjourney-6-a-cute-cat-clipart-organic-forms-in-the-style-of-jon-klassen-desaturated-light-and-airy-pastel-color-palette-nursery.png"><img src="https://cdn.prompthero.com/zz13bt7la3y8n0u3a4gequ329e0z-midjourney-6-a-cute-cat-clipart-organic-forms-in-the-style-of-jon-klassen-desaturated-light-and-airy-pastel-color-palette-nursery.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-[中文] 以涂鸦速写风表现【主题/主体】，整体呈现快速勾勒、自由变形、即兴手绘与草稿式的视觉效果。线条随手、夸张、可粗细不一，略显凌乱但具有节奏和表现力，强调概括、夸张、趣味和随性，而不是严谨写实或精细刻画。 颜色采用粗糙、干刷感明显的块面表现，可保留不均匀的涂抹痕迹、刷痕、飞白与覆盖感，色彩根据【主题/主体】自动适配，但整体保持涂鸦式、速写式、概括式的表达。不要透明水彩晕染效果，不要细腻水彩过渡，不要纸纹理，不要柔和雾化，不要梦幻质感。 背景以留白为主，保持简洁、轻松、未完成感和设计感，可加入少量辅助性符号、箭头、记号、圈画、重复线、随手写的文字或其他涂鸦元素，以增强速写本或随笔式视觉语言，但不可过于拥挤，不可破坏主体和留白气质。 画面内容不需要预先写清楚，由【主题/主体】自动推演并生成最适合的主体形象、动作、相关元素、符号或简化场景，整体保持统一的涂鸦速写风和夸张概括的表现方式，避免复杂写实背景和过度铺陈。 画面中需自然加入专属签名“voxcat”，作为画面的一部分，位置低调但清晰，可放在左下角、右下角或标题附近，风格需与整体版式统一，像作品署名或设计落款；签名字体精致、克制、高级，不可过大，不可破坏主体构图，不可显得突兀或廉价。 [English] Express [Subject/Theme] in a graffiti sketch style, presenting an overall visual effect of quick outlining, free deformation, impromptu hand-drawing, and draft-like appearance. The lines are casual, exaggerated, and can vary in thickness, slightly messy but rhythmic and expressive, emphasizing generalization, exaggeration, playfulness, and spontaneity, rather than rigorous realism or detailed rendering. Colors are expressed in rough blocks with a distinct dry-brush feel, retaining uneven smearing traces, brush strokes, dry-brush effects, and a sense of coverage. Colors automatically adapt to [Subject/Theme], but the overall expression remains graffiti-style, sketch-style, and generalized. Do not use transparent watercolor blooming effects, do not use delicate watercolor transitions, do not use paper textures, do not use soft atomization, and do not use dreamy textures. The background is mainly left blank, maintaining a sense of simplicity, relaxation, incompleteness, and design. A small number of auxiliary symbols, arrows, marks, circled areas, repeated lines, casually written text, or other graffiti elements can be added to enhance the visual language of a sketchbook or jotting style, but it must not be too crowded, and must not destroy the subject and the blank space temperament. The image content does not need to be written out in advance; the most suitable subject image, actions, related elements, symbols, or simplified scenes are automatically deduced and generated by [Subject/Theme], keeping the overall unified graffiti sketch style and exaggerated generalized expression, avoiding complex realistic backgrounds and over-elaboration. The exclusive signature "voxcat" needs to be naturally added to the image as a part of the picture. The position should be low-key but clear, and can be placed in the bottom left corner, bottom right corner, or near the title. The style must be consistent with the overall layout, like an artwork signature or a design sign-off; the signature font should be exquisite, restrained, and high-end, must not be too large, must not destroy the subject composition, and must not appear abrupt or cheap.
+A cute [ cat ] clipart, organic forms, in the style of Jon Klassen, desaturated light and airy pastel color palette, nursery art, white background --ar 9:16 --style raw --v 6
 ```
 
-By [@VoxcatAI](https://x.com/VoxcatAI/status/2045131503001342302)
+[Source](https://prompthero.com/prompt/3d4684509c2-midjourney-6-a-cute-cat-clipart-organic-forms-in-the-style-of-jon-klassen-desaturated-light-and-airy-pastel-color-palette-nursery)
 
 ---
 
-<a id="freestylefly-case-346"></a>
+<a id="prompthero-3eb4c8c95af"></a>
 
-## 立体刺绣小鸟花枝
+## digital wallpaper portrait of brutal cyberpunk sam\.\.\.
 
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case346.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case346.jpg" width="480" alt="Source example"></a>
+<a href="https://cdn.prompthero.com/wz8nf9ypkl8egx83rjhty75l2yc3-stable-diffusion-xl-base-09-digital-wallpaper-portrait-of-brutal-cyberpunk-samurai-anime-in-the-style-of-marvel-comics-dark-muted-colors-brutal-epic-composition.png"><img src="https://cdn.prompthero.com/wz8nf9ypkl8egx83rjhty75l2yc3-stable-diffusion-xl-base-09-digital-wallpaper-portrait-of-brutal-cyberpunk-samurai-anime-in-the-style-of-marvel-comics-dark-muted-colors-brutal-epic-composition.png" width="480" alt="After"></a>
 
 **Prompt**
 
 ```text
-精致立体刺绣风插画，浅浮雕纤维艺术效果，纯净「蚕丝白 + 奶白」底色，细腻丝线质感。画面为数只小鸟停在蜿蜒花枝上，周围点缀粉白、浅桃、珊瑚粉、淡金色花朵与叶片，构图轻盈雅致、留白充足。鸟儿羽毛以奶白、浅蓝、淡粉、浅金丝线刺绣表现，花枝纤细自然，花朵层层叠线，整体呈现高级手工刺绣、丝线堆绣、柔和光影、细节丰富、温柔清新的艺术效果。
+digital wallpaper portrait of brutal cyberpunk samurai, anime, in the style of marvel comics, dark, muted colors, brutal epic composition, dramatic, digital painting, very intricate
 ```
 
-By [@dotey](https://x.com/dotey/status/2048529821706195442)
+By [@ArtEnthusiast](https://prompthero.com/prompt/3eb4c8c95af-stable-diffusion-xl-base-09-digital-wallpaper-portrait-of-brutal-cyberpunk-samurai-anime-in-the-style-of-marvel-comics-dark-muted-colors-brutal-epic-composition)
 
 ---
 
-[1](illustrations.md) · **2** · [3](illustrations-3.md) · [4](illustrations-4.md) · [5](illustrations-5.md) · [6](illustrations-6.md) · [7](illustrations-7.md) · [8](illustrations-8.md) · [9](illustrations-9.md) · [10](illustrations-10.md)
+<a id="prompthero-4a26619479c"></a>
+
+## vivid red tomatoes with simple green leaves arrang\.\.\.
+
+<a href="https://cdn.prompthero.com/iv7nufakxxdtr1zelwh1hwauqs-chatgpt-image-gpt-image-2-vivid-red-tomatoes-with-simple-green-leaves-arranged-organically-sliced-tomatoes-and-whole-tomatoes-mixed-bold-flat-colors-risograph-print.jpeg"><img src="https://cdn.prompthero.com/iv7nufakxxdtr1zelwh1hwauqs-chatgpt-image-gpt-image-2-vivid-red-tomatoes-with-simple-green-leaves-arranged-organically-sliced-tomatoes-and-whole-tomatoes-mixed-bold-flat-colors-risograph-print.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+vivid red tomatoes with simple green leaves arranged organically, sliced tomatoes and whole tomatoes mixed, bold flat colors, risograph print style, textured halftone grain, imperfect ink spread, soft paper texture, retro screen-printing aesthetic, minimalistic illustration, no text, clean white background, playful composition, high contrast, vintage print poster vi
+```
+
+[Source](https://prompthero.com/prompt/4a26619479c-chatgpt-image-gpt-image-2-vivid-red-tomatoes-with-simple-green-leaves-arranged-organically-sliced-tomatoes-and-whole-tomatoes-mixed-bold-flat-colors-risograph-print)
+
+---
+
+[1](illustrations.md) · **2** · [3](illustrations-3.md) · [4](illustrations-4.md) · [5](illustrations-5.md) · [6](illustrations-6.md) · [7](illustrations-7.md) · [8](illustrations-8.md)
 
 [← Home](../README.md)

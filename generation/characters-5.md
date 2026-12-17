@@ -1,90 +1,10 @@
 # characters
 
-[← Home](../README.md) · Page 5 / 6
+[← Home](../README.md) · Page 5 / 5
 
-[1](characters.md) · [2](characters-2.md) · [3](characters-3.md) · [4](characters-4.md) · **5** · [6](characters-6.md)
+[1](characters.md) · [2](characters-2.md) · [3](characters-3.md) · [4](characters-4.md) · **5**
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
-
-<a id="prompthero-bb9e5b3bb0d"></a>
-
-## digital wallpaper, a brutal cyborg samurai in cybe\.\.\.
-
-<a href="https://cdn.prompthero.com/lfjzyl0e9upcbm2wvzy1h7kkuyvx-stable-diffusion-xl-base-09-digital-wallpaper-a-brutal-cyborg-samurai-in-cyberpunk-armor-alone-glowing-elements-intricate-armor-night-rainy-epic-scene-fearless-proud.png"><img src="https://cdn.prompthero.com/lfjzyl0e9upcbm2wvzy1h7kkuyvx-stable-diffusion-xl-base-09-digital-wallpaper-a-brutal-cyborg-samurai-in-cyberpunk-armor-alone-glowing-elements-intricate-armor-night-rainy-epic-scene-fearless-proud.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-digital wallpaper, a brutal cyborg samurai in cyberpunk armor, alone, glowing elements, intricate armor, night, rainy, epic scene, fearless, proud pose, digital art, painting style, by Milo Manara and Russ Mills, dramatic lighting, emotionally profound, unforgettable, very intricate
-```
-
-By [@ArtEnthusiast](https://prompthero.com/prompt/bb9e5b3bb0d-stable-diffusion-xl-base-09-digital-wallpaper-a-brutal-cyborg-samurai-in-cyberpunk-armor-alone-glowing-elements-intricate-armor-night-rainy-epic-scene-fearless-proud)
-
----
-
-<a id="prompthero-bd55618b5d3"></a>
-
-## Hyperdetailed cyborg half body shot, feminine andr\.\.\.
-
-<a href="https://cdn.prompthero.com/bzfmnit3d3vuse6td86jdzgh0gnb-flux-flux1-dev-hyperdetailed-cyborg-half-body-shot-feminine-android-with-glossy-white-porcelain-skin-sleek-black-bob-haircut-ultra-realistic-eyes-with.png"><img src="https://cdn.prompthero.com/bzfmnit3d3vuse6td86jdzgh0gnb-flux-flux1-dev-hyperdetailed-cyborg-half-body-shot-feminine-android-with-glossy-white-porcelain-skin-sleek-black-bob-haircut-ultra-realistic-eyes-with.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-Hyperdetailed cyborg half body shot, feminine android with glossy white porcelain skin, sleek black bob haircut, ultra-realistic eyes with long lashes, intricate mechanical components in silver and chrome, glowing red LED accents and power circuits, detailed hydraulic tubes and biomechanical connections, translucent white polymer armor with subtle iridescent sheen, holographic interface elements, ancient techno-hieroglyphics etched into armor plating, key lighting from front right angle, professional studio lighting, 8k resolution, octane render, hyper-realistic texturing, precision mechanical details, clean white background, cyberpunk aesthetic, inspired by Japanese sci-fi art, ultra sharp focus, ray traced reflections on metallic surfaces, photorealistic skin textures blending into mechanical elements
-```
-
-By [@AkiraS](https://prompthero.com/prompt/bd55618b5d3-flux-flux1-dev-hyperdetailed-cyborg-half-body-shot-feminine-android-with-glossy-white-porcelain-skin-sleek-black-bob-haircut-ultra-realistic-eyes-with)
-
----
-
-<a id="prompthero-be5860618aa"></a>
-
-## An imposing, close-up shot of a towering Evangelio\.\.\.
-
-<a href="https://cdn.prompthero.com/mses1z98x18d61iy1ujx0qepfr0b-nano-banana-nano-banana-an-imposing-close-up-shot-of-a-towering-evangelion-unit-01-head-rendered-in-vibrant-hard-surface-detail-against-a.jpeg"><img src="https://cdn.prompthero.com/mses1z98x18d61iy1ujx0qepfr0b-nano-banana-nano-banana-an-imposing-close-up-shot-of-a-towering-evangelion-unit-01-head-rendered-in-vibrant-hard-surface-detail-against-a.jpeg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-An imposing, close-up shot of a towering Evangelion Unit-01 head, rendered in vibrant, hard-surface detail against a deep, crimson red backdrop. The mech's angular head, a striking blend of purple armor plating accented with sharp, emerald green details and black shadows, dominates the frame. Its distinctive horn, a long, conical structure, rises prominently, catching the light and casting subtle shadows. The mouth of the unit is open, revealing what appears to be a metallic 'jaw' with a sharp, aggressive design. The lighting is dramatic, with the red background creating a stark contrast against the machine's metallic surfaces. The composition is from a medium-low angle, giving a sense of the Evangelion's imposing size. The overall mood is one of power and intensity, enhanced by the sharp lines and bold color choices, reminiscent of anime aesthetics, and high-quality modeling, ultra-realistic, octane render.
-```
-
-[Source](https://prompthero.com/prompt/be5860618aa-nano-banana-nano-banana-an-imposing-close-up-shot-of-a-towering-evangelion-unit-01-head-rendered-in-vibrant-hard-surface-detail-against-a)
-
----
-
-<a id="prompthero-c83306f05de"></a>
-
-## Hyper detailed goddess with skin made of liquid me\.\.\.
-
-<a href="https://cdn.prompthero.com/v1_d80c97d2def4b486e7e338d21f-stable-diffusion-35-large-hyper-detailed-goddess-with-skin-made-of-liquid-metal-cyberpunk-style-on-a-futuristic-beach-a-golden-glowing-core-beating.jpeg"><img src="https://cdn.prompthero.com/v1_d80c97d2def4b486e7e338d21f-stable-diffusion-35-large-hyper-detailed-goddess-with-skin-made-of-liquid-metal-cyberpunk-style-on-a-futuristic-beach-a-golden-glowing-core-beating.jpeg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-Hyper detailed goddess with skin made of liquid metal (Cyberpunk style) on a futuristic beach, a golden glowing core beating inside the chest sending energy to whole body,  her hair is made of glass and glowing fiber optics,  facing viewer. 35mm shot,  f4.6,  sharp focus,  bokeh,  glow_in_the_dark,  eye_glow,  luminescence,  perfect composition. Lumen,  RTX,  reflections
-```
-
-By [@userebk82](https://prompthero.com/prompt/c83306f05de-stable-diffusion-35-large-hyper-detailed-goddess-with-skin-made-of-liquid-metal-cyberpunk-style-on-a-futuristic-beach-a-golden-glowing-core-beating)
-
----
-
-<a id="prompthero-cbaca975052"></a>
-
-## photorealistic, lotr, rain of giant fire meteors c\.\.\.
-
-<a href="https://cdn.prompthero.com/ovo3b93kguh4ug84y1pxxpefk4sb-stable-diffusion-xl-base-09-photorealistic-lotr-rain-of-giant-fire-meteors-causing-complete-chaos-on-earth-the-skies-tear-apart-from-the-mouth-of.png"><img src="https://cdn.prompthero.com/ovo3b93kguh4ug84y1pxxpefk4sb-stable-diffusion-xl-base-09-photorealistic-lotr-rain-of-giant-fire-meteors-causing-complete-chaos-on-earth-the-skies-tear-apart-from-the-mouth-of.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-photorealistic, lotr, rain of giant fire meteors causing complete chaos on earth, the skies tear apart, from the mouth of red dragon, soothing tones, background Cinematic Hollywood Film Style, shallow depth of field, (Soft Focus), (f_stop 2.8), (focal_length 50mm) macro lens f/2.8, captured with a (Canon EOS R5), highlighting (serene) comfort, medieval, dnd, rpg, 3d, 16K, 8K, <lora:add-detail-xl:1.3>
-```
-
-[Source](https://prompthero.com/prompt/cbaca975052-stable-diffusion-xl-base-09-photorealistic-lotr-rain-of-giant-fire-meteors-causing-complete-chaos-on-earth-the-skies-tear-apart-from-the-mouth-of)
-
----
 
 <a id="prompthero-cbbb1714405"></a>
 
@@ -328,6 +248,38 @@ full body elite enforcer sharpshooter woman inspired by Caitlyn, tall and slende
 
 ---
 
-[1](characters.md) · [2](characters-2.md) · [3](characters-3.md) · [4](characters-4.md) · **5** · [6](characters-6.md)
+<a id="prompthero-fb17473170e"></a>
+
+## A highly detailed astronaut in a realistic, well-t\.\.\.
+
+<a href="https://cdn.prompthero.com/e4cv2tkq3yag41wnqgugm567v3iq-flux-flux-11-pro-a-highly-detailed-astronaut-in-a-realistic-well-textured-space-suit-standing-at-the-center-of-a-vast-field-of.jpg"><img src="https://cdn.prompthero.com/e4cv2tkq3yag41wnqgugm567v3iq-flux-flux-11-pro-a-highly-detailed-astronaut-in-a-realistic-well-textured-space-suit-standing-at-the-center-of-a-vast-field-of.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A highly detailed astronaut in a realistic, well-textured space suit standing at the center of a vast field of pink cosmos flowers on Mars. The astronaut's suit appears natural, with visible fabric folds, reflections on the visor, and subtle signs of wear. The cosmos flowers are lush and tall, reaching up to the astronaut’s chest, swaying gently in the Martian breeze. The scene is captured from a high aerial perspective, showing the astronaut immersed in the sea of pink flowers against the reddish Martian soil. The sky is clear and bright, with soft sunlight streaming down, casting warm and diffused shadows, creating a dreamy yet realistic atmosphere.
+```
+
+By [@chorlo](https://prompthero.com/prompt/fb17473170e-flux-flux-11-pro-a-highly-detailed-astronaut-in-a-realistic-well-textured-space-suit-standing-at-the-center-of-a-vast-field-of)
+
+---
+
+<a id="prompthero-fded9c1b182"></a>
+
+## A broken humanoid ninja turtle in battle, samurai \.\.\.
+
+<a href="https://cdn.prompthero.com/td6t55bptqcnyjo3okpm60953dgn-stable-diffusion-xl-base-09-a-broken-humanoid-ninja-turtle-in-battle-samurai-armor-dark-fantasy-illustration-dark-tones-epic-battle-scene-brutal-gloomy-rainy.png"><img src="https://cdn.prompthero.com/td6t55bptqcnyjo3okpm60953dgn-stable-diffusion-xl-base-09-a-broken-humanoid-ninja-turtle-in-battle-samurai-armor-dark-fantasy-illustration-dark-tones-epic-battle-scene-brutal-gloomy-rainy.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A broken humanoid ninja turtle in battle, samurai armor, dark fantasy illustration, dark tones, epic battle scene, brutal, gloomy, rainy, Akira Toriyama, oblique angle, by Milo Manara and Russ Mills, unforgettable, detailed illustration, 8k, very intricate
+```
+
+By [@ArtEnthusiast](https://prompthero.com/prompt/fded9c1b182-stable-diffusion-xl-base-09-a-broken-humanoid-ninja-turtle-in-battle-samurai-armor-dark-fantasy-illustration-dark-tones-epic-battle-scene-brutal-gloomy-rainy)
+
+---
+
+[1](characters.md) · [2](characters-2.md) · [3](characters-3.md) · [4](characters-4.md) · **5**
 
 [← Home](../README.md)

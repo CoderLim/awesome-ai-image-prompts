@@ -6,150 +6,6 @@
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
-<a id="prompthero-1b9ce410a6c"></a>
-
-## cinematic seascape, warm color grading, long-lens \.\.\.
-
-<a href="https://cdn.prompthero.com/m4n05u4o7cwbdqsrponsny9ctiqw-midjourney-7-cinematic-seascape-warm-color-grading-long-lens-compression-straight-horizon-large-sun-near-upper-third-low-vantage-from-wet-sand.png"><img src="https://cdn.prompthero.com/m4n05u4o7cwbdqsrponsny9ctiqw-midjourney-7-cinematic-seascape-warm-color-grading-long-lens-compression-straight-horizon-large-sun-near-upper-third-low-vantage-from-wet-sand.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-cinematic seascape, warm color grading, long-lens compression, straight horizon, large sun near upper third, low vantage from wet sand, gentle shoreline leading lines, full-frame mirrorless, 200-300mm telephoto lens, f/4, 1/800s, ISO100, single-point AF on subject, slight background motion blur on waves, woman seated on a folding beach chair, side-profile silhouette, windswept hair in sea breeze, relaxed posture, subtle rim light on edges, ocean shore with breaking surf and reflective wet sand, sun color bleeding on wet sand, intense orange-red golden-hour backlight, soft atmospheric haze, crisp horizon, delicate water-droplet bokeh, vermilion-to-amber sky gradient --ar 9:16 --raw --stylize 200
-```
-
-By [@Grayve](https://prompthero.com/prompt/1b9ce410a6c-midjourney-7-cinematic-seascape-warm-color-grading-long-lens-compression-straight-horizon-large-sun-near-upper-third-low-vantage-from-wet-sand)
-
----
-
-<a id="prompthero-3cec4ee8308"></a>
-
-## A small bird perched on a branch, rain falling sof\.\.\.
-
-<a href="https://cdn.prompthero.com/n7nlb1r3w8k6qosbt08vdzed7ovd-flux-flux1-dev-a-small-bird-perched-on-a-branch-rain-falling-softly-everything-around-covered-in-moss-captured-with-a-professional-camera.jpg"><img src="https://cdn.prompthero.com/n7nlb1r3w8k6qosbt08vdzed7ovd-flux-flux1-dev-a-small-bird-perched-on-a-branch-rain-falling-softly-everything-around-covered-in-moss-captured-with-a-professional-camera.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-A small bird perched on a branch, rain falling softly, everything around covered in moss, captured with a professional camera. The scene is tranquil and serene, with earthy tones of greens and browns. The bird’s delicate feathers are detailed, and raindrops gently fall, creating a soft, diffused light. The branch and surrounding area are richly textured with lush moss, adding to the natural and slightly melancholic atmosphere. Dark forest in background 200mm lens, f/4 aperture, ISO 800, shutter speed 1/500s, white balance set to cloudy.
-```
-
-[Source](https://prompthero.com/prompt/3cec4ee8308-flux-flux1-dev-a-small-bird-perched-on-a-branch-rain-falling-softly-everything-around-covered-in-moss-captured-with-a-professional-camera)
-
----
-
-<a id="prompthero-3d44215c718"></a>
-
-## End-of-day rush hour on a Los Angeles freeway, POV\.\.\.
-
-<a href="https://cdn.prompthero.com/ph38h2sehoei52fp3ia9a33nxl-nano-banana-nano-banana-2-end-of-day-rush-hour-on-a-los-angeles-freeway-pov-from-the-drivers-seat-lower-frame-shows-a-slightly.jpeg"><img src="https://cdn.prompthero.com/ph38h2sehoei52fp3ia9a33nxl-nano-banana-nano-banana-2-end-of-day-rush-hour-on-a-los-angeles-freeway-pov-from-the-drivers-seat-lower-frame-shows-a-slightly.jpeg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-End-of-day rush hour on a Los Angeles freeway, POV from the driver’s seat; lower frame shows a slightly out-of-focus steering wheel and a man’s hands; multi-lane red taillights form streams of light extending into the distance, with the Los Angeles skyline as a hazy silhouette; the sky transitions from warm dusk to blue hour; subtle directional motion smear resembling a 1/30s shutter; fine windshield reflections with a faint dashboard glow. Lighting: mixed tungsten cabin spill with sodium/LED streetlights; optional heat-shimmer-like wet specular highlights (not rain). Lens/Focus: 24-28mm wide; deep focus on traffic, foreground interior slightly soft. Composition: the brightest taillight streams stack along the vertical axis; overhead freeway signs present but unreadable. Look: desaturated neons, anamorphic-style flares, anxious and tense atmosphere.
-```
-
-By [@p8258](https://prompthero.com/prompt/3d44215c718-nano-banana-nano-banana-2-end-of-day-rush-hour-on-a-los-angeles-freeway-pov-from-the-drivers-seat-lower-frame-shows-a-slightly)
-
----
-
-<a id="prompthero-5ff6d2dcd16"></a>
-
-## hyper-realistic photo, jaguar in the wild, close-u\.\.\.
-
-<a href="https://cdn.prompthero.com/oc0srnjrq5x5bz43xhlbih9unfkf-midjourney-6-hyper-realistic-photo-jaguar-in-the-wild-close-up-in-the-style-of-nature-photography-photo-realistic-shot-on-a.png"><img src="https://cdn.prompthero.com/oc0srnjrq5x5bz43xhlbih9unfkf-midjourney-6-hyper-realistic-photo-jaguar-in-the-wild-close-up-in-the-style-of-nature-photography-photo-realistic-shot-on-a.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-hyper-realistic photo, jaguar in the wild, close-up, in the style of nature photography, photo-realistic, shot on a Sony A7III, UHD, natural lighting --ar 1:2 --stylize 750 --weird 1500
-```
-
-By [@NorthmoorAI](https://prompthero.com/prompt/5ff6d2dcd16-midjourney-6-hyper-realistic-photo-jaguar-in-the-wild-close-up-in-the-style-of-nature-photography-photo-realistic-shot-on-a)
-
----
-
-<a id="prompthero-7a358eab688"></a>
-
-## a blond woman with long hair is standing in the be\.\.\.
-
-<a href="https://cdn.prompthero.com/voxbihngoyy6816c3gxf8gc1fiq4-midjourney-52-a-blond-woman-with-long-hair-is-standing-in-the-beach-in-the-style-of-dark-gold-and-light-bronze.jpeg"><img src="https://cdn.prompthero.com/voxbihngoyy6816c3gxf8gc1fiq4-midjourney-52-a-blond-woman-with-long-hair-is-standing-in-the-beach-in-the-style-of-dark-gold-and-light-bronze.jpeg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-a blond woman with long hair is standing in the beach, in the style of dark gold and light bronze, radiant clusters, flattering lighting, modern jewelry, french countryside, youthful energy, unique and one-of-a-kind pieces
-```
-
-[Source](https://prompthero.com/prompt/7a358eab688-midjourney-52-a-blond-woman-with-long-hair-is-standing-in-the-beach-in-the-style-of-dark-gold-and-light-bronze)
-
----
-
-<a id="prompthero-7dec66e5d22"></a>
-
-## 3D render of photorealistic image Disney Pixar sty\.\.\.
-
-<a href="https://cdn.prompthero.com/ofop528sdc1jo342qsml82c9bnom-flux-flux-11-pro-3d-render-of-photorealistic-image-disney-pixar-style-snowy-forest-made-of-ice-ice-fairytale-sculptures-of-santa-in-an.jpg"><img src="https://cdn.prompthero.com/ofop528sdc1jo342qsml82c9bnom-flux-flux-11-pro-3d-render-of-photorealistic-image-disney-pixar-style-snowy-forest-made-of-ice-ice-fairytale-sculptures-of-santa-in-an.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-3D render of photorealistic image Disney Pixar style. Snowy forest made of ice. Ice fairytale sculptures of Santa in an ice sleigh pulled by ice deer, ice funny snowman. Squirrel on a Christmas tree. Ice figures with complex details and perfect shapes, creating a breathtaking visual effect. The effect of movement, dynamic. Light shimmers on the snow, casting playful shadows from the figures on the snowy ground. The atmosphere is serene and idyllic, mystical, fabulous, creating ideal conditions for a holiday, where everything is made of ice.
-```
-
-[Source](https://prompthero.com/prompt/7dec66e5d22-flux-flux-11-pro-3d-render-of-photorealistic-image-disney-pixar-style-snowy-forest-made-of-ice-ice-fairytale-sculptures-of-santa-in-an)
-
----
-
-<a id="prompthero-7e6790663a2"></a>
-
-## Black and white street photography of an attractiv\.\.\.
-
-<a href="https://cdn.prompthero.com/54xz2e9g2xcdm3f28xc308ocfug4-midjourney-6-black-and-white-street-photography-of-an-attractive-woman-in-leather-jacket-with-headscarf-sitting-inside-vintage-convertible-car-on.png"><img src="https://cdn.prompthero.com/54xz2e9g2xcdm3f28xc308ocfug4-midjourney-6-black-and-white-street-photography-of-an-attractive-woman-in-leather-jacket-with-headscarf-sitting-inside-vintage-convertible-car-on.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-Black and white street photography of an attractive woman in leather jacket with headscarf sitting inside vintage convertible car, on the streets of London, shot by arriflex 35 BL Camera Canon K35 Prime Lenses --ar 1:2 --stylize 750
-```
-
-By [@NorthmoorAI](https://prompthero.com/prompt/7e6790663a2-midjourney-6-black-and-white-street-photography-of-an-attractive-woman-in-leather-jacket-with-headscarf-sitting-inside-vintage-convertible-car-on)
-
----
-
-<a id="prompthero-7fdf6b34517"></a>
-
-## Did Kim know about his future?
-
-<a href="https://cdn.prompthero.com/r0qkzh87vgg3d6usqaghrqkf2obu-midjourney-51-did-kim-know-about-his-future.png"><img src="https://cdn.prompthero.com/r0qkzh87vgg3d6usqaghrqkf2obu-midjourney-51-did-kim-know-about-his-future.png" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-A 5 year old Kim Jong-un with a northkorean scout uniform and a dirty face from playing with friends, next to him his proud father Kim Jong-il , in the background some of his friends also in uniforms in front of a typical north korean residential street. The scene is captured with a 200mm medium format lens, emulating the artistic style of Elizabeth Messina --v 5.1 --s 750
-```
-
-[Source](https://prompthero.com/prompt/7fdf6b34517-midjourney-51-did-kim-know-about-his-future)
-
----
-
-<a id="prompthero-8d65fa95b3c"></a>
-
-## Hot Rod Vibing
-
-<a href="https://cdn.prompthero.com/c0kwyyb5jazcatsiuu4onxfiq3vf-sd-xl-v10-refiner-vae-fix-hot-rod-vibing.jpg"><img src="https://cdn.prompthero.com/c0kwyyb5jazcatsiuu4onxfiq3vf-sd-xl-v10-refiner-vae-fix-hot-rod-vibing.jpg" width="480" alt="After"></a>
-
-**Prompt**
-
-```text
-A vibrant custom illustration featuring a vintage hot rod, cruising along a sunny street lined with palm trees. The retro cityscape in the background showcases colorful buildings, a neon sign, and a bustling crowd of people. The text 'Summer Vibes' is displayed in a retro, distressed style, with each letter in a different color, exuding a sense of nostalgia. The design is perfect for a t-shirt print, with an isolated white background.
-```
-
-By [@Atheist](https://prompthero.com/prompt/8d65fa95b3c-sd-xl-v10-refiner-vae-fix-hot-rod-vibing)
-
----
-
 <a id="prompthero-9b78cef82fb"></a>
 
 ## Futuristic Military Jet
@@ -323,6 +179,150 @@ Black and white street photography of an attractive woman on the streets of Lond
 ```
 
 By [@NorthmoorAI](https://prompthero.com/prompt/79812e8afe4-midjourney-6-black-and-white-street-photography-of-an-attractive-woman-on-the-streets-of-london-shot-by-arriflex-35-bl-camera)
+
+---
+
+<a id="prompthero-289466f3660"></a>
+
+## minimalist sci-fi, solitary figure in tattered clo\.\.\.
+
+<a href="https://cdn.prompthero.com/dzg81p661t20xg19f1wxlw3razdm-flux-flux-11-pro-ultra-minimalist-sci-fi-solitary-figure-in-tattered-cloak-stands-atop-barren-hill-holding-glowing-energy-staff-silhouetted-against-vast-starfield.png"><img src="https://cdn.prompthero.com/dzg81p661t20xg19f1wxlw3razdm-flux-flux-11-pro-ultra-minimalist-sci-fi-solitary-figure-in-tattered-cloak-stands-atop-barren-hill-holding-glowing-energy-staff-silhouetted-against-vast-starfield.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+minimalist sci-fi, solitary figure in tattered cloak stands atop barren hill, holding glowing energy staff, silhouetted against vast starfield, empty planet surface stretches to horizon, single figure centered, stark landscape, expansive sky, stark contrasts, clean lines, negative space, minimalism, wide angle view, distant stars and nebulae in background, rocky outcropping and figure in foreground, night, thin hazy atmosphere, foreboding mood, rim lighting blue and white stark shadows lighting, monochromatic color palette
+```
+
+[Source](https://prompthero.com/prompt/289466f3660-flux-flux-11-pro-ultra-minimalist-sci-fi-solitary-figure-in-tattered-cloak-stands-atop-barren-hill-holding-glowing-energy-staff-silhouetted-against-vast-starfield)
+
+---
+
+<a id="prompthero-449482c0bc0"></a>
+
+## high-resolution photography, upper-body compositio\.\.\.
+
+<a href="https://cdn.prompthero.com/5n4mxvl0gkxoncxe9v7y0p3kyq0c-midjourney-7-high-resolution-photography-upper-body-composition-front-shot-on-85mm-portrait-lens-depth-of-field-snowboarder-wearing-a-black-ribbed.png"><img src="https://cdn.prompthero.com/5n4mxvl0gkxoncxe9v7y0p3kyq0c-midjourney-7-high-resolution-photography-upper-body-composition-front-shot-on-85mm-portrait-lens-depth-of-field-snowboarder-wearing-a-black-ribbed.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+high-resolution photography, upper-body composition, front shot on 85mm portrait lens, depth of field, snowboarder wearing a black ribbed knit beanie and a black balaclava covering the lower face, large and rimless snowboard goggles with iridescent teal green reflective lenses, reflection in the goggles subtly shows a snowy mountain landscape, blurred snowy environment with cool blue sky tones, bokeh effect, bright natural daylight, sharp focus on the eyewear, realistic fabric textures --ar 9:16 --raw --stylize 200
+```
+
+By [@Grayve](https://prompthero.com/prompt/449482c0bc0-midjourney-7-high-resolution-photography-upper-body-composition-front-shot-on-85mm-portrait-lens-depth-of-field-snowboarder-wearing-a-black-ribbed)
+
+---
+
+<a id="prompthero-a4a8b00b493"></a>
+
+## Elf, warrior woman in chainmail armor wielding a s\.\.\.
+
+<a href="https://cdn.prompthero.com/wjxnlg8l2j63ifmgkrdhou9l2iw5-midjourney-6-elf-warrior-woman-in-chainmail-armor-wielding-a-sword-she-is-a-fierce-warrior-on-the-battlefield-street-photography-low.jpeg"><img src="https://cdn.prompthero.com/wjxnlg8l2j63ifmgkrdhou9l2iw5-midjourney-6-elf-warrior-woman-in-chainmail-armor-wielding-a-sword-she-is-a-fierce-warrior-on-the-battlefield-street-photography-low.jpeg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Elf, warrior woman in chainmail armor wielding a sword. She is a fierce warrior on the battlefield, Street photography, Low angle, Natural lighting --no mutations, bad anatomy, bad hands --s 658 --ar 1:2 --v 6.0
+```
+
+[Source](https://prompthero.com/prompt/a4a8b00b493-midjourney-6-elf-warrior-woman-in-chainmail-armor-wielding-a-sword-she-is-a-fierce-warrior-on-the-battlefield-street-photography-low)
+
+---
+
+<a id="prompthero-c5c9ad44fff"></a>
+
+## Perfekt\! Deine Vorstellung ist sehr stark – eine M\.\.\.
+
+<a href="https://cdn.prompthero.com/tmktzx1fxveyvvv7occhqbzwobzd-flux-flux-kontext-pro-perfekt-deine-vorstellung-ist-sehr-stark-eine-mischung-aus-futuristischem-horror-und-dunklem-engel-mythos-im-cyberpunk-stil-hier-ist.png"><img src="https://cdn.prompthero.com/tmktzx1fxveyvvv7occhqbzwobzd-flux-flux-kontext-pro-perfekt-deine-vorstellung-ist-sehr-stark-eine-mischung-aus-futuristischem-horror-und-dunklem-engel-mythos-im-cyberpunk-stil-hier-ist.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+Perfekt! Deine Vorstellung ist sehr stark – eine Mischung aus futuristischem Horror und dunklem Engel-Mythos im Cyberpunk-Stil. Hier ist ein detaillierter Prompt in Deutsch und Englisch, der auf fotorealistische Darstellung, Boshaftigkeit und mächtige, schwarze Flügel ausgelegt ist. --- 🧾 Prompt (Deutsch) – Cyberpunk-Dämon, fotorealistisch: „Ein fotorealistischer Cyberpunk-Dämon steht in den Schatten einer futuristischen Stadt bei Nacht. Im Hintergrund ist die Stadt nur schemenhaft sichtbar – konturenhaft leuchten sanfte, neonfarbene Akzente in Blau, Violett und Pink. Der Dämon ist humanoid, aber seine Haut wirkt wie flüssige Lava – glänzend, strukturiert, unheimlich lebendig, mit brodelnden Rissen und glühenden Adern, die in kaltem Licht pulsieren. Seine Augen strahlen Boshaftigkeit aus, sein Blick ist durchdringend und bedrohlich. Aus seinem Rücken ragen zwei gigantische, tiefschwarze Flügel – massiv, wuchtig, mit texturierten Oberflächen, die an gefaltetes Metall oder verbrannte Federn erinnern. Sie wirken wie ein Schatten, der die Szenerie verschlingt. Der Dämon hat leicht menschliche Züge, was seine Erscheinung noch unheimlicher macht – als wäre er ein gefallener Engel aus der digitalen Apokalypse. Die Szene ist dunkel, atmosphärisch, intensiv und technisch perfekt ausgeleuchtet.“ --- 🧾 Prompt (English) – Cyberpunk Demon, Photorealistic: "A photorealistic cyberpunk demon stands in the shadows of a futuristic city at night. The cityscape in the background is barely visible, only hinted at with soft neon glows in blue, purple, and pink. The demon appears humanoid but unnerving – his skin resembles molten lava, glossy and alive, covered in cracks and glowing veins pulsing with cold light. His expression is twisted with malice; his eyes glow with pure malevolence. Towering from his back are two enormous black wings – massive, heavy, textured like scorched feathers or folded dark steel, casting an imposing shadow over the environment. The demon retains subtle human features, making him disturbingly familiar, as if a fallen angel born from a digital hell. The image is dark, moody, cinematic, and highly detailed – a fusion of futuristic dystopia and infernal mythology." --- Stilhinweise (für Bildgeneratoren): Rendering-Stil: Fotorealistisch, kinoreif, düster. Licht: Kalt und akzentuiert, Umgebungsneon als Randbeleuchtung. Details: Fokus auf Texturen – Haut, Flügel, Augen. Vergleichbar mit: Diablo 4 x Cyberpunk 2077 x Prometheus (Giger-inspiriert). --- Wenn du möchtest, kann ich dir jetzt basierend auf diesem Prompt ein Bild generieren. Möchtest du das? Der cyberpunk Dämon und cyberpunk angel sollen wie reale Menschen aussehen modern gestellt...beide sind tätowiert
+```
+
+[Source](https://prompthero.com/prompt/c5c9ad44fff-flux-flux-kontext-pro-perfekt-deine-vorstellung-ist-sehr-stark-eine-mischung-aus-futuristischem-horror-und-dunklem-engel-mythos-im-cyberpunk-stil-hier-ist)
+
+---
+
+<a id="prompthero-c73f0816357"></a>
+
+## photography, action sports shooting, dynamic range\.\.\.
+
+<a href="https://cdn.prompthero.com/bffaunf80r53ghq97wtmm3tr8c2d-midjourney-6-photography-action-sports-shooting-dynamic-range-professional-snowboarder-in-the-snowboard-park-used-camera-is-canon-eos-1d-x-mark.png"><img src="https://cdn.prompthero.com/bffaunf80r53ghq97wtmm3tr8c2d-midjourney-6-photography-action-sports-shooting-dynamic-range-professional-snowboarder-in-the-snowboard-park-used-camera-is-canon-eos-1d-x-mark.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+photography, action sports shooting, dynamic range, professional snowboarder, in the snowboard park, used camera is Canon EOS-1D X Mark III with Canon EF 70-200mm f/2.8L IS III USM lens, depth of field, a clear picture, realism sunlight, fluttering snow, dramatic landscape, rich detail --ar 9:16 --style raw --personalize ue2yzjl --stylize 500 --v 6.1
+```
+
+By [@Grayve](https://prompthero.com/prompt/c73f0816357-midjourney-6-photography-action-sports-shooting-dynamic-range-professional-snowboarder-in-the-snowboard-park-used-camera-is-canon-eos-1d-x-mark)
+
+---
+
+<a id="prompthero-cc42b878792"></a>
+
+## \{ &quot;genre&quot;: &quot;cinematic urban realism&quot;, &quot;moo\.\.\.
+
+<a href="https://cdn.prompthero.com/v1_b176f50fb4be263ad9ab05fcab-hero-10-genre-cinematic-urban-realism-mood-tense-cold-isolated-quiet-intensity-theme-a-man-caught-in-a-moment-of-silence-inside.jpg"><img src="https://cdn.prompthero.com/v1_b176f50fb4be263ad9ab05fcab-hero-10-genre-cinematic-urban-realism-mood-tense-cold-isolated-quiet-intensity-theme-a-man-caught-in-a-moment-of-silence-inside.jpg" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+{ "genre": "cinematic urban realism", "mood": ["tense", "cold", "isolated", "quiet intensity"], "theme": "a man caught in a moment of silence inside a sterile industrial elevator" }, "subject": { "description": "young man with calm intense expression", "face": { "skin": "natural pores, realistic texture, slight under-eye shadow, no retouching", "beard": "short trimmed beard, natural density", "expression": "neutral but intimidating, relaxed jaw, eyes locked on camera" }, "hair": { "style": "messy short crop", "detail": "slight volume on top, natural uneven strands, not styled too clean" }, "pose": { "body_language": "still and grounded, subtle confidence", "hands": "one arm folded across torso, other arm relaxed downward", "stance": "centered, shoulders slightly forward, minimal movement" } }, "wardrobe": { "top": "oversized black hoodie, heavy fabric, matte texture", "layering": "dark graphic tee slightly visible below the hoodie hem", "bottom": "dark cargo pants with stitched pockets", "styling_notes": "streetwear minimal, clean silhouette, no bright branding" }, "environment": { "location": "metal elevator interior", "materials": ["brushed stainless steel walls", "reflective panels", "subtle fingerprints and smudges"], "lighting_elements": "overhead fluorescent light panels", "atmosphere": "thin mist/smoke floating around subject, faint haze near corners", "background": "no extra people, no clutter, clean symmetrical elevator geometry" }, "cinematography": { "shot_type": "medium-full portrait", "framing": "perfect symmetrical centered composition", "camera_angle": "slightly low angle for dominance and tension", "lens": { "focal_length": "35mm", "look": "cinematic wide portrait with depth", "distortion_control": "minimal distortion, straight vertical elevator lines" }, "depth_of_field": { "aperture": "f/2.8", "focus": "sharp focus on eyes and face", "falloff": "soft background blur but still readable environment" } }, "lighting": { "type": "overhead harsh fluorescent top-light", "contrast": "medium-high with deep shadows under jaw and hoodie folds", "highlights": "soft bloom on metallic walls, controlled, not blown out", "fill": "very subtle ambient bounce to keep facial details visible", "notes": "keep lighting realistic and slightly underexposed for cinematic tension" }, "color_grade": { "style": "dark cinematic teal-green industrial grade", "shadows": "cool teal tint", "highlights": "neutral to slightly cold", "saturation": "muted low saturation", "contrast": "clean but gritty", "black_levels": "slightly crushed blacks, not fully clipped" }, "texture_details": { "skin": "realistic pores and micro texture", "fabric": "hoodie fleece texture visible, natural folds and weight", "metal": "subtle reflections, tiny scratches, elevator realism", "grain": "subtle film grain throughout" }, "post_processing": { "sharpness": "sharp only on face, not over-sharpened", "vignette": "soft vignette around corners", "haze": "light haze for depth separation", "final_finish": "cinematic, grounded, documentary realism" }, "negative_prompt": [ "plastic skin", "beauty retouch", "anime", "cartoon", "overly smooth face", "HDR glow", "over-saturated colors", "extreme bokeh", "warped elevator walls", "extra fingers", "distorted hands", "unrealistic reflections", "text", "logos", "watermark" ], "output_settings": { "aspect_ratio": "3:4 vertical portrait", "resolution": "high detail", "quality": "photorealistic", "style": "cinematic realism" } }
+```
+
+[Source](https://prompthero.com/prompt/cc42b878792-hero-10-genre-cinematic-urban-realism-mood-tense-cold-isolated-quiet-intensity-theme-a-man-caught-in-a-moment-of-silence-inside)
+
+---
+
+<a id="prompthero-da2a7513b28"></a>
+
+## A topographical contour map made entirely from lay\.\.\.
+
+<a href="https://cdn.prompthero.com/9gi0d7gzsqz9ppc5kp3ll8wasx7h-flux-flux-kontext-pro-a-topographical-contour-map-made-entirely-from-layers-of-canterbury-cloth-each-contour-line-is-a-precisely-cut-layer-of.png"><img src="https://cdn.prompthero.com/9gi0d7gzsqz9ppc5kp3ll8wasx7h-flux-flux-kontext-pro-a-topographical-contour-map-made-entirely-from-layers-of-canterbury-cloth-each-contour-line-is-a-precisely-cut-layer-of.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A topographical contour map made entirely from layers of Canterbury cloth. Each contour line is a precisely cut layer of soft, textured wool fabric, with traditional Canterbury cloth patterns subtly visible in the weave. The layers are stacked with delicate spacing to create a rich sense of depth and elevation, as if carved from folded textiles. Light casts soft shadows between the cut-outs, emphasizing the topography. Earthy tones—muted greens, browns, and greys—evoke the English countryside. Shot from a top-down angle, studio lighting, high detail, textile art, realistic fabric textures.
+```
+
+[Source](https://prompthero.com/prompt/da2a7513b28-flux-flux-kontext-pro-a-topographical-contour-map-made-entirely-from-layers-of-canterbury-cloth-each-contour-line-is-a-precisely-cut-layer-of)
+
+---
+
+<a id="prompthero-e5a1d833fff"></a>
+
+## stunning fiminine body, commercial image, lucinda \.\.\.
+
+<a href="https://cdn.prompthero.com/uhl86d12ek1q6sg6zumttgp16218-midjourney-52-stunning-fiminine-body-commercial-image-lucinda-lafleur-holographic-photography-shoots-in-the-style-of-tanya-shatseva-daz3d-street-pop-luminous.png"><img src="https://cdn.prompthero.com/uhl86d12ek1q6sg6zumttgp16218-midjourney-52-stunning-fiminine-body-commercial-image-lucinda-lafleur-holographic-photography-shoots-in-the-style-of-tanya-shatseva-daz3d-street-pop-luminous.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+stunning fiminine body, commercial image, lucinda lafleur | holographic photography shoots, in the style of tanya shatseva, daz3d, street pop, luminous palette, close up, realistic impressionism, shiny/glossy --ar 51:91 --s 750
+```
+
+[Source](https://prompthero.com/prompt/e5a1d833fff-midjourney-52-stunning-fiminine-body-commercial-image-lucinda-lafleur-holographic-photography-shoots-in-the-style-of-tanya-shatseva-daz3d-street-pop-luminous)
+
+---
+
+<a id="prompthero-e6ba46b3ee8"></a>
+
+## A desolate, post-apocalyptic Golden Gate Bridge, r\.\.\.
+
+<a href="https://cdn.prompthero.com/aevibag9rur6zqz768q4wgmmgp8k-sora-v1-a-desolate-post-apocalyptic-golden-gate-bridge-rendered-in-a-muted-painterly-style-with-visible-brushstrokes-the-iconic-red-orange.png"><img src="https://cdn.prompthero.com/aevibag9rur6zqz768q4wgmmgp8k-sora-v1-a-desolate-post-apocalyptic-golden-gate-bridge-rendered-in-a-muted-painterly-style-with-visible-brushstrokes-the-iconic-red-orange.png" width="480" alt="After"></a>
+
+**Prompt**
+
+```text
+A desolate, post-apocalyptic Golden Gate Bridge, rendered in a muted, painterly style with visible brushstrokes. The iconic red-orange is faded to a dusty gray. The roadway is heavily littered with decaying and rusted vehicles – cars, vans, and a bus – all showing signs of significant damage and disuse. Debris and dust cover the bridge's surface. The background features a hazy, indistinct cityscape and calm, somewhat lifeless water with a large, wrecked ship listing to one side. The overall atmosphere should evoke a sense of stark emptiness and the remnants of a lost civilization, with a painterly texture emphasizing the decay and stillness.
+```
+
+[Source](https://prompthero.com/prompt/e6ba46b3ee8-sora-v1-a-desolate-post-apocalyptic-golden-gate-bridge-rendered-in-a-muted-painterly-style-with-visible-brushstrokes-the-iconic-red-orange)
 
 ---
 

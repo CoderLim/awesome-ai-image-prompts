@@ -1,8 +1,8 @@
 # characters
 
-[← Home](../README.md) · Page 1 / 2
+[← Home](../README.md) · Page 1 / 1
 
-**1** · [2](characters-2.md)
+**1**
 
 Source examples are not independently reproduced. Copy a prompt from its code block; original formatting is preserved in JSON.
 
@@ -150,86 +150,6 @@ By [@Mayz1169](https://x.com/Mayz1169/status/2104568538694611150)
 
 ---
 
-<a id="freestylefly-case-123"></a>
-
-## 插画艺术创作图
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case123.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case123.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-{ "type": "anime character reference sheet", "character": { "name": "{argument name=\"character name\" default=\"真田大助\"}", "appearance": "young warrior with long brown hair, wearing samurai-inspired armor, {argument name=\"main color\" default=\"red\"} chest plate and guards, {argument name=\"secondary color\" default=\"navy blue\"} pleated hakama, white short cape" }, "layout": { "header": { "title": "{argument name=\"character name\" default=\"真田大助\"}", "subtitle": "{argument name=\"character concept\" default=\"戦国時代を舞台にした物語の主人公。日英クォーターの若き武将。\"}", "badge": "設定資料" }, "right_side": { "main_portrait": "large full-body standing pose, confident smile", "background_elements": { "emblem": "six-coin crest", "quote": "{argument name=\"catchphrase\" default=\"この国を守る。その誇りと共に。\"}", "scenery": "monochrome Japanese castle with army banners at the bottom right" } }, "sections": [ { "title": "プロフィール", "position": "top-left", "content": "table with 6 rows and descriptive text" }, { "title": "三面図", "position": "mid-left", "count": 3, "labels": ["正面", "側面", "背面"] }, { "title": "表情差分", "position": "top-center", "count": 6, "labels": ["通常", "微笑み", "真剣", "怒り", "驚き", "考え中"] }, { "title": "衣装・装備詳細", "position": "bottom-left", "count": 9, "labels": ["胸当て", "肩当て", "腕甲(籠手)", "脚甲(脛当て・膝当て)", "革靴", "白マント(短)", "帯", "袴/着物部分", "打刀"] }, { "title": "カラーパレット", "position": "bottom-center", "count": 8, "labels": ["真田赤", "濃紺", "金", "白", "茶", "茶褐色", "肌色", "銀"] }, { "title": "世界観", "position": "bottom-center-right", "content": "paragraph of text describing the setting" } ] } }
-```
-
-By [@Luvune](https://github.com/freestylefly/awesome-gpt-image-2/blob/0999cbfa1f860086db384602ee5ee5485671cb58/docs/gallery-part-1.md#case-123)
-
----
-
-<a id="freestylefly-case-372"></a>
-
-## 可爱角色设定表
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case372.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case372.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-Create a cute female character design sheet inspired by the uploaded image. Style: warm, soft, semi-realistic cartoon illustration with a cozy Japanese kawaii vibe (pastel tones, smooth shading, clean lineart). Make it a clean character concept poster layout including: One large main female portrait (front view, detailed) Facial expression set (happy, shy, annoyed, sleepy, surprised, excited) 2–3 full-body poses (standing, walking/running, playful pose) Small accessory/object icons that match her personality (hair clip, cute bag, phone charm, coffee cup, keychain) A simple color palette section (skin, hair, outfit, accent colors) A profile info box with: name, age range, personality traits, likes/dislikes, short description Overall look should feel charming, cozy, feminine, and professionally arranged like an animation character design sheet. High quality, clean background, soft lighting.
-```
-
-By [@xRahultripathi](https://x.com/xRahultripathi/status/2050152865566708134)
-
----
-
-<a id="freestylefly-case-439"></a>
-
-## 赛博黑客角色设定表
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case439.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case439.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-Ultra-detailed cyberpunk anime character design sheet of a teenage genius hacker girl named “NEO // RIN”, full body turnaround (front, side, back) plus close-up portrait and accessory callouts. Short silver-white bob haircut with neon cyan and magenta gradient streaks, glowing translucent cyber visor over one eye, pale skin, sharp violet eyes, calm confident expression. Oversized techwear jacket with black tactical cargo pants, belts, straps, dangling utility tags, cropped top, futuristic sneakers, holographic accessories, barcode decals, warning symbols, “BYTE//NULL” typography, hacker aesthetic. Color palette: matte black, dark gray, white, neon cyan, neon pink. Style inspired by high-end Japanese concept art, futuristic streetwear, cyberpunk fashion, Akira + Ghost in the Shell + modern anime key visual aesthetics. Include clean character reference sheet layout with labeled details, logo designs, UI graphics, gadget closeups, and color palette on white background. Highly polished cel shading, crisp lineart, soft glow effects, intricate clothing folds, layered accessories, dynamic fashion silhouette, professional game concept art quality, 4k, ultra detailed.
-```
-
-By [@Kashberg\_0](https://x.com/Kashberg_0/status/2055865126335762902)
-
----
-
-<a id="freestylefly-case-487"></a>
-
-## 法式药妆商业分镜封面
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case487.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case487.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-35mm anamorphic, 2.39:1, no flares. Ultra-realistic international French pharmacy skincare commercial for La Roche-Posay Anthelios UVMune 400 Hydrating Cream SPF50+. Soft premium music plus tactile realistic sound effects throughout. Rich warm natural grain, premium but not over-polished. Palette: warm ivory whites, soft stone neutrals, signature La Roche-Posay orange, subtle clinical cyan-blue, sunlit beige, realistic warm skin tones. The tube is iconic. The skin is the proof. Every shot builds toward the moment the product disappears into real skin and protection becomes confidence. Fast cuts, macro intimacy, tactile realism, one quiet transformation that feels earned: sunscreen that looks invisible, breathable, and real. MODEL / WARDROBE Use the same female model consistently across all shots, matching the approved character sheet: slim natural model proportions, warm medium skin tone, dark brown hair in a clean low bun, refined oval face, natural brows, realistic under-eye detail, subtle lips, minimal makeup. Same face, same hairstyle, same body structure, same skin tone, same wardrobe continuity throughout. Wardrobe must be modest, elegant, and fully covered. No exposed body, no tank top, no fitted clothing, no cleavage, no bare shoulders, no body-hugging silhouette. Wardrobe: loose cream linen button-up shirt, full sleeves, fully buttoned or layered over a high-neck white inner top, soft beige trousers only if visible, minimal jewelry, refined French pharmacy skincare styling. Clothing should feel premium, breathable, clean, and international, never sensual, revealing, or fashion-body-focused. The camera may show hands, face, neck-up portrait, shoulders, waist-up, mirror shots, bathroom ritual shots, and outdoor walking lifestyle shots, but the body must not be emphasized. Keep attention on skin texture, hands applying sunscreen, product packaging, morning ritual, and confident protected face. SKIN REALISM Skin must look human and unfiltered: visible pores, peach fuzz, tiny fine lines, slight under-eye texture, natural skin tone variation, realistic facial micro texture, matte-hydrated finish. No glossy skin, no oily shine, no wet-look face, no waxy AI skin, no porcelain smoothing, no glam beauty filter, no fake glow. PRODUCT REFERENCE Use the exact La Roche-Posay Anthelios UVMune 400 Hydrating Cream SPF50+ product reference: white tube, orange square logo, black La Roche-Posay typography, orange SPF50+ panel, light blue hydrating cream band, orange lower panel, white pump-cap base. Product shape and color blocking must remain consistent. MUSIC DIRECTION Soft elegant premium skincare music throughout: gentle piano, airy ambient pads, subtle low-end warmth, very light modern electronic pulse, calm emotional lift. Music should feel expensive, dermatological, trustworthy, and international. Never loud, never dramatic, never trailer-like, never distracting. The music should support the tactile sound design without overpowering it.
-```
-
-By [@AIwithSynthia](https://x.com/AIwithSynthia/status/2061300623530942922)
-
----
-
-<a id="freestylefly-case-512"></a>
-
-## Brutalist Freestyle 角色设定表
-
-<a href="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case512.jpg"><img src="https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/0999cbfa1f860086db384602ee5ee5485671cb58/data/images/case512.jpg" width="480" alt="Source example"></a>
-
-**Prompt**
-
-```text
-Use the uploaded reference image as the primary character design reference, preserving the overall silhouette, proportions, futuristic apparel layering, helmet geometry, visor shape, stone-like brutalist armor surfaces, black hooded coat, tactical streetwear construction, gloves, boots, utility belt, and monochrome industrial aesthetic. Create a premium production character sheet for a 2D stylized futuristic freestyle road soccer protagonist inspired by Brutalist architecture, industrial concrete textures, geometric forms, and minimalist sci-fi design language.  The presentation should resemble a AAA game character turnaround sheet mixed with a Nike commercial concept presentation. The character should feel agile, stylish, confident, athletic, and built for urban freestyle football.  Maintain the concrete-textured helmet with glowing orange visor, oversized hood, tactical long coat, mechanical gauntlets, armored boots, and industrial detailing exactly as the design language.  The football should be integrated naturally into the presentation.  Minimal off-white background (#F7F5F0). Professional production sheet layout.  Extremely clean linework.  Cinematic concept art.  Premium graphic design.  No photorealism.  High-end stylized illustration.  CHARACTER ANGLES Front View  Neutral hero pose.  Left Side View Right Side View Back View 3/4 Front View Dynamic Freestyle Pose  Standing on one foot while balancing the football.  Hero Pose  Football under foot.  Long coat flowing.  Confident posture.  CLOSE-UP CALLOUTS  Helmet Design  Orange illuminated visor  Concrete brutalist surface  Industrial wear  Panel breakdown  Upper Body  Coat construction  Buckles  Fabric folds  Armor integration  Mechanical Gloves  Finger articulation  Industrial joints  Material breakdown  Utility Belt  Equipment  Fasteners  Soccer accessory pouch  Boot Design  Heavy brutalist geometry  Street football grip  Orange illuminated sole accents  Football Design  Minimal futuristic street football  Concrete-inspired panel graphics  Orange accent details  MATERIAL CALLOUTS  Concrete Composite Armor  Carbon Tactical Fabric  Matte Black Nylon  Industrial Rubber  Forged Titanium Components  Orange Energy Lighting  COLOR PALETTE  Concrete White  Matte Black  Graphite Gray  Charcoal  Burnt Orange Glow  Dark Steel  EXPRESSION SHEET  Neutral  Focused  Competitive  Confident Smile  Game Face  Victory Expression  ACTION SILHOUETTES  Ball Juggle  Around The World  Elastico  Rainbow Flick  Backheel  Crossover  Street Sprint  Ball Stall  CAMERA CALLOUTS  Hero Shot Low Angle  Turnaround Orthographic  Close-up Macro Lens  Dynamic Pose 35mm Tracking Camera  Hero Pose 24mm Cinematic Lens  SFX LABELS  WHOOSH  SWISH  TAP  BOUNCE  THUD  ZIP  SPIN  SKRT  VROOM  RUSH  MUSIC HIT  CROWD CHEER  SLOW MOTION LABELS  120 FPS  240 FPS  Freeze Frame  Motion Trails  Speed Ramping  GUIDELINES  Maintain consistent proportions across all views.  Keep the brutalist design language consistent.  Emphasize concrete-inspired hard surfaces contrasted with flexible tactical fabrics.  Preserve the glowing orange visor as the primary focal point.  Use clean production callouts with arrows and labels.  Include measurement guides, material notes, and design annotations.  Keep presentation minimal and premium.  Avoid clutter.  Professional concept art quality suitable for AAA game development, cinematic production, and advertising pitch decks.  LAYOUT  16:9 Landscape  Top Center: MAIN TITLE STREET FLOW // BRUTALIST FREESTYLE  Below: Production Character Sheet  Center: Large Hero Character  Left: Front • Side • Back Views  Right: 3/4 View • Action Pose • Hero Pose  Bottom: Close-ups • Materials • Color Palette • Equipment • Football Design • Expressions • Camera Notes • SFX • Slow Motion • Production Annotations  Minimal off-white background with subtle grid guides, technical drawing arrows, clean typography, and premium commercial presentation quality.
-```
-
-By [@ShamsAmin56](https://x.com/ShamsAmin56/status/2071590431725670517)
-
----
-
 <a id="prompthero-379a7460b08"></a>
 
 ## A lone desert scout riding a robotic reptile-like \.\.\.
@@ -326,6 +246,22 @@ By [@joaquin1991](https://prompthero.com/prompt/e9f803c891c-hero-10-ultra-detail
 
 ---
 
-**1** · [2](characters-2.md)
+<a id="sipteaandcoffee-2052996112559280337"></a>
+
+## One Piece inspired character profile from a portrait
+
+<a href="https://pbs.twimg.com/media/HH21FXwb0AAwFcf.jpg"><img src="https://pbs.twimg.com/media/HH21FXwb0AAwFcf.jpg" width="480" alt="Source example"></a>
+
+**Prompt**
+
+```text
+Use attached image as exact face/identity reference. Create 8K Cinematic original One Piece anime character in authentic Eiichiro Oda style with matching facial features adapted naturally into One Piece proportions. Include pirate outfit, bounty poster, pirate crew or personal ship, unique Devil Fruit name, powers, weaknesses, taste, and short One Piece-world explanation. Add cinematic anime composition, bold colors, manga shading, dynamic pose, and detailed pirate aesthetic.
+```
+
+By [@sipteaandcoffee](https://x.com/sipteaandcoffee/status/2052996112559280337)
+
+---
+
+**1**
 
 [← Home](../README.md)
